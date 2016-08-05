@@ -8,7 +8,7 @@ Call details are here: [[TSC Weekly Meeting Call Info](https://github.com/openhp
 
 ***
 * August 02, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20160802agenda) [MP4](http://bit.ly/ohpctsc20160802video)
-** Note the audio recording began after the start of the meeting. No substantive business occurred before the recording began.
+* * Note the audio recording began after the start of the meeting. No substantive business occurred before the recording began.
 * July 26, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20160726agenda) | [MP4](http://bit.ly/ohpctsc20160726video) 
 * _Cancelled_ July 19, 2016 Meeting: Cancelled to accommodate member vacation travel schedules.
 * July 12, 2016 Meeting: [PDF](http://bit.ly/OHPCTSC20160712) | Contribute to the creation of the [Vision | Values](bit.ly/OHPCTSCVizVal) document!
