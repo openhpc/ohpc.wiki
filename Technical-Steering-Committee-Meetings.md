@@ -7,6 +7,7 @@ The Technical Steering Committee (TSC) for OpenHPC meets every Tuesday at 8am Pa
 Call details are here: [[TSC Weekly Meeting Call Info](https://github.com/openhpc/ohpc/wiki/TSC-Weekly-Meeting-Call-Info:)]
 
 ***
+* August 29, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20160829agenda) | [MP4](http://bit.ly/ohpctsc20160829video)
 * _Cancelled_ Aug 16, 2016 Meeting: Cancelled to accommodate a scheduling conflict.
 * August 09, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20160809agenda) | [MP4](http://bit.ly/ohpctsc20160809video)
 * August 02, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20160802agenda) | [MP4](http://bit.ly/ohpctsc20160802video)
