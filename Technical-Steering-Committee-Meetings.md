@@ -11,6 +11,7 @@ The roster of roles and individuals granted voting rights for the OpenHPC TSC ca
 ***
 * Sept. 6, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20160906agenda) | 
 * August 30, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20160830agenda) | [MP4](http://bit.ly/ohpctsc20160830video)
+* August 30, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20160823agenda) 
 * _Cancelled_ Aug 16, 2016 Meeting: Cancelled to accommodate a scheduling conflict.
 * August 09, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20160809agenda) | [MP4](http://bit.ly/ohpctsc20160809video)
 * August 02, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20160802agenda) | [MP4](http://bit.ly/ohpctsc20160802video)
