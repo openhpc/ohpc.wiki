@@ -10,4 +10,4 @@ This page houses presentations/talks related to OpenHPC.
 * [ISC 2016 - BoF Session](http://www.isc-hpc.com/isc16_ap/sessiondetails.htm?t=session&o=367&a=select) [06/22/2016]
   * OpenHPC Birds of a Feather Session - [\[slides\]](https://github.com/openhpc/ohpc/files/358034/OpenHPC-ISC-2016-BoF.pdf)
 * [MVAPICH User Group Meeting](http://mug.mvapich.cse.ohio-state.edu) [08/17/2016]
-  * OpenHPC Overview
+  * OpenHPC Overview - [\[slides\]](https://github.com/openhpc/ohpc/files/474943/OpenHPC-overview-mug-final-2016.pdf)
