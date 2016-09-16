@@ -7,8 +7,8 @@ You can also dial in using your phone.
 United States : +1 (510) 224-9559
 
 
+***
 
-Access Code: No Pin Needed for Regular TSC Weekly meetings
 
 More phone numbers: [https://www.uberconference.com/international](International)
 
