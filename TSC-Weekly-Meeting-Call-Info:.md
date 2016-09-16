@@ -4,7 +4,7 @@ Please join the TSC meeting from your computer, tablet or smartphone.
 
 
 You can also dial in using your phone.
-United States : +1 (646) 749-3129
+United States : +1 (510) 224-9559
 
 
 
