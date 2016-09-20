@@ -1,5 +1,4 @@
 
-**NOTE:** The 8/16 TSC meeting has been cancelled.
 
 ***
 The Technical Steering Committee (TSC) for OpenHPC meets every Tuesday at 8am Pacific. To stay up-to-date, subscribe to the TSC [mailing list](https://lists.openhpc.community/mailman/listinfo/openhpc-tsc). 
