@@ -1,3 +1,5 @@
+The OpenHPC TSC meets every Tuesday at 8am Pacific.
+
 
 Please join the TSC meeting from your computer, tablet or smartphone.
 [https://www.uberconference.com/jeff_ef](https://www.uberconference.com/jeff_ef) - No pin required for regular TSC meetings.
