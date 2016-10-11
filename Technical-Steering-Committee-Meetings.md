@@ -10,6 +10,7 @@ The rules establishing the proceedings of the TSC can be found [[here](http://bi
 The roster of roles and individuals granted voting rights for the OpenHPC TSC can be found [[here](http://bit.ly/OpenHPCVotingRoster)].
 
 ***
+* _Cancelled_ Oct 11, 2016 Meeting: Cancelled to accommodate more time to consider component selections.
 * _Cancelled_ Oct 4, 2016 Meeting: Cancelled to accommodate a scheduling conflict.
 * Sept. 27, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20160927agenda) | [MP3](http://bit.ly/ohpctsc20160927video)
 * Sept. 20, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20160920agenda) | [MP3](http://bit.ly/ohpctsc20160920video)
