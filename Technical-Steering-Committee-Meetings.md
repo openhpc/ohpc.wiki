@@ -3,13 +3,12 @@
 ***
 The Technical Steering Committee (TSC) for OpenHPC meets **every Tuesday at 8am Pacific.** To stay up-to-date, subscribe to the TSC [mailing list](https://lists.openhpc.community/mailman/listinfo/openhpc-tsc). 
 
-### NOTE: The 10/4 meeting has been cancelled
-
 Call details are here: [[TSC Weekly Meeting Call Info](https://github.com/openhpc/ohpc/wiki/TSC-Weekly-Meeting-Call-Info:)]
 The rules establishing the proceedings of the TSC can be found [[here](http://bit.ly/ohpctsccharter)]. These rules are established in the charter of the OpenHPC.
 The roster of roles and individuals granted voting rights for the OpenHPC TSC can be found [[here](http://bit.ly/OpenHPCVotingRoster)].
 
 ***
+* Oct. 18, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20161018agenda) | [MP3](http://bit.ly/ohpctsc20161018video)
 * _Cancelled_ Oct 11, 2016 Meeting: Cancelled to accommodate more time to consider component selections.
 * _Cancelled_ Oct 4, 2016 Meeting: Cancelled to accommodate a scheduling conflict.
 * Sept. 27, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20160927agenda) | [MP3](http://bit.ly/ohpctsc20160927video)
