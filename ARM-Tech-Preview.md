@@ -44,7 +44,11 @@ The other thing to note is that while the ARM Architecture specifies a core set 
 
 ## Lustre
 
+Lustre client support has been available for a while on both the 32-bit and 64-bit ARM platforms.  However, since different ARM platforms require different kernels than the standard ones found in the SLES-12-SP1 and CentOS-7.2 distributions we couldn't easily build a lustre that would work for specific platform configurations.  As better ARM support is added to commercial distributions (like the support now in SLES-12-SP2), this will become easier.  For now, you'll have to build your own kernel if you want lustre support.
+
 ## Hypre & Superlu_dist
+
+While both of these libraries build, we discovered anomolies during testing that we have not yet been able to resolve.  Once we have a workaround we will include it here.
 
 ## mvapich
 
@@ -60,3 +64,5 @@ The other thing to note is that while the ARM Architecture specifies a core set 
 ## Xgene Mustang
 
 ## Softiron Seattle
+
+# Frequently Asked Questions
