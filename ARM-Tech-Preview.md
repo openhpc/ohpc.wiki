@@ -11,7 +11,7 @@ The information on this page is intended to suppliment the AARCH64 OpenHPC Insta
 * **PAPI**: hardware counter availability may not be available depending on the underlying ARM platform
 * **MPI**: available hardware for this Tech Preview release was ethernet only. The available MPI stacks reflect this test environment.
 * **mpiP**: appears to have trouble collecting certain information in certain scenarios causing it to fail integration tests
-* **Hypre** and **SuperLU-dist**: the libraries build, but when linking test applications unresolved symbols remain.
+* **Hypre** and **SuperLU-dist**: the libraries build, but when linking test applications unresolved symbols remain
 * **Nagios** and **Ganglia**: don't work on SLES-12-SP1 due to missing PHP5 dependencies
 * **Warewulf**: the ARM Standard Base Boot Requirements and Standard Base System Architecture requires specific UEFI support duirng the boot process which doesn't seem to be compatible with the way warewulf currently autoprovisions worker nodes.  There is a work-around, but it requires some manual intervention during installation and deployment of the nodes.
 
