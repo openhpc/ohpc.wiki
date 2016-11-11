@@ -29,6 +29,19 @@ SLES 12 SP1 AARCH64 support was a Beta release which has now been supersceded by
 
 ## PAPI
 
+On the three tested system configurations we found disparity with respect to the availability of performance counters.  Since all ARM 64-bit hardware has performance counters and PAPI has support for ARM64 performance counter hardware, this is likely a problem with either the kernel or the device tree passed to the kernel from the firmware.  You can determine whether or not you have access on your platform's configuration by running _papi_avail(1)_:
+
+    # module load papi
+    # papi_avail
+      ...
+    Number Hardware Counters : 0  (Xgene Mustang)
+      -- or --
+    Number Hardware Counters : 6  (Softiron Seattle)
+      -- or --
+    Number Hardware Counters : 0  (Cavium ThunderX)
+
+The other thing to note is that while the ARM Architecture specifies a core set of performance counters, many more may be available depending on the microarchitecture.  We are in the process of working with the various silicon partners to make sure support for these is available in PAPI.  As we discover work arounds enabling additional counter support for various platforms we will include them here.
+
 ## Lustre
 
 ## Hypre & Superlu_dist
