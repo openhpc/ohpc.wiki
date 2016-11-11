@@ -4,7 +4,7 @@ _DRAFT IN PROGRESS_
 This area houses the latest info/tips regarding the ARM tech preview included in the OpenHPC 1.2 release from November 2016.
 The packages are targeted at 64-bit server platforms, it is being released as a _Tech Preview_ initially as there are some known issues around provisioning and a subset of development platforms on the target distributions versions and hardware platforms.
 
-The information on this page is intended to suppliment the AARCH64 OpenHPC Installation Guides for SLES-12-SP1 and CentOS-7.2, in particular the provisioning steps outlined with Warewulf (most of the steps in 4.3 thru 4.9), which are not directly usable without additional modification to the PXE boot configuration.
+The information on this page is intended to suppliment the AARCH64 OpenHPC Installation Guides for SLES-12-SP1 and CentOS-7.2, in particular the provisioning steps outlined with Warewulf (most of the steps in sections 4.3 thru 4.9), which are not directly usable without additional modification to the PXE boot configuration.
 
 # Specific Known Package Issues
 * GSL: a small subset of tests performed with the GSL library failed precision releated tests. This is currently attributed to the fact that the tests included in GSL are tuned for x86 which does 80-bit extended precision.
