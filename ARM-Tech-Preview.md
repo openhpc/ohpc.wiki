@@ -7,13 +7,13 @@ The packages are targeted at 64-bit server platforms, it is being released as a 
 The information on this page is intended to suppliment the AARCH64 OpenHPC Installation Guides for SLES-12-SP1 and CentOS-7.2, in particular the provisioning steps outlined with Warewulf (most of the steps in sections 4.3 thru 4.9), which are not directly usable without additional modification to the PXE boot configuration.
 
 # Specific Known Package Issues
-* GSL: a small subset of tests performed with the GSL library failed precision releated tests. This is currently attributed to the fact that the tests included in GSL are tuned for x86 which does 80-bit extended precision.
-* PAPI: hardware counter availability may not be available depending on the underlying ARM platform
-* MPI: available hardware for this Tech Preview release was ethernet only. The available MPI stacks reflect this test environment.
-* mpiP: appears to have trouble collecting certain information in certain scenarios causing it to fail integration tests
-* Hypre and SuperLU-dist: The libraries build but when linking test applications there are unresolved symbols.
-* Nagios and Ganglia: don't work on SLES-12-SP1 due to missing PHP5 dependencies
-* Warewulf: the ARM Standard Base Boot Requirements and Standard Base System Architecture requires specific UEFI support duirng the boot process which doesn't seem to be compatible with the way warewulf currently autoprovisions worker nodes.  There is a work-around, but it requires some manual intervention during installation and deployment of the nodes.
+* **GSL**: a small subset of tests performed with the GSL library failed precision releated tests. This is currently attributed to the fact that the tests included in GSL are tuned for x86 which does 80-bit extended precision.
+* **PAPI**: hardware counter availability may not be available depending on the underlying ARM platform
+* **MPI**: available hardware for this Tech Preview release was ethernet only. The available MPI stacks reflect this test environment.
+* **mpiP**: appears to have trouble collecting certain information in certain scenarios causing it to fail integration tests
+* **Hypre** and **SuperLU-dist**: The libraries build but when linking test applications there are unresolved symbols.
+* **Nagios** and **Ganglia**: don't work on SLES-12-SP1 due to missing PHP5 dependencies
+* **Warewulf**: the ARM Standard Base Boot Requirements and Standard Base System Architecture requires specific UEFI support duirng the boot process which doesn't seem to be compatible with the way warewulf currently autoprovisions worker nodes.  There is a work-around, but it requires some manual intervention during installation and deployment of the nodes.
 
 # Distro Notes
 
