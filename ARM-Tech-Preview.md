@@ -52,7 +52,11 @@ While both of these libraries build, we discovered anomolies during testing that
 
 ## mvapich
 
+mvapich packages compiled but we did not have infiniband hardware support in our testbeds at the time of these release to validate the packages and/or any instructions relating to them.  We are working with platform vendors to acquire sufficient hardware to test this in the future.  If you have working infiniband support on your ARM platform you may be able to get existing libraries to work on your own.
+
 ## Nagios & Ganglia
+
+SLES 12 SP1 did not contain PHP5 packages which were required for Nagios and Ganglia, CentOS-7.2 works fine.  You may be able to work around this by building PHP5 yourself, or finding a compatible PHP5 package that can be installed on SLES 12 SP1.
 
 ## Warewulf Provisioning
 
