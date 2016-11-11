@@ -64,28 +64,28 @@ Network booting is a bit different on ARM platforms
 
 # Platform Notes
 
-## Cavium ThunderX 2K CDK
+## [Cavium 2K CDK](http://www.cavium.com/newsevents-Cavium-Accelerates-Customers-Time-to-Market-with-ThunderX.html) CDK
 
 * Cavium ThunderX uArchitecture, armv8
-* Cavium ThunderX (version a1) (http://www.cavium.com/ThunderX_ARM_Processors.html)
+* [ThunderX]( (http://www.cavium.com/ThunderX_ARM_Processors.html)) (version a1)
 * 2 socket, 48-core, 128GB of Memory
 * Linux Version 4.4.21-64-default
 * Tested against SLES-12-SP1 install
 * EFI v2.40 by Cavium Thunder cn88xx EFI ThunderX-Firmware-Release-1.22.9-15-gcc66a09 Aug  4 2016 16:55:45
 
-## Xgene X-C1 Server Development Platform (Mustang)
+## [APM X-C1 Server Development Platform](https://www.apm.com/products/data-center/x-gene-family/x-c1-development-platform/) (Mustang)
 
-* APM Xgene uArchitecture, armv8
-* APM Xgene-1 (https://www.apm.com/products/data-center/x-gene-family/x-gene/)
+* APM X-Gene uArchitecture, armv8
+* APM X-Gene-1
 * 1 socket, 8 core, 16GB of memory
 * Linux Version 4.4.11-reference.135.aarch64
 * Tested against CentOS-7.2 install
 * EFI v2.40 by X-Gene Mustang Board EFI Nov 24 2015 13:22:41
 
-## Softiron Overdrive 1000 (AMD Seattle Processor) (http://softiron.com/products/overdrive-1000/technical-specifications/
+## [SoftIron Overdrive 1000]((http://softiron.com/products/overdrive-1000/technical-specification))
 
 * ARM Cortex-A57 uArchitecture, armv8
-* AMD Seattle (Rev.B0)
+* AMD Seattle Processor (Rev.B0)
 * 1 socket, 8 core, 16GB of Memory
 * Linux version 4.4.21-64-default
 * Tested against SLES-12-SP1 install
