@@ -60,13 +60,39 @@ SLES 12 SP1 did not contain PHP5 packages which were required for Nagios and Gan
 
 ## Warewulf Provisioning
 
+Network booting is a bit different on ARM platforms
 
 # Platform Notes
 
-## Cavium ThunderX
+## Cavium ThunderX 2K CDK
 
-## Xgene Mustang
+* Cavium ThunderX uArchitecture, armv8
+* Cavium ThunderX (version a1) (http://www.cavium.com/ThunderX_ARM_Processors.html)
+* 2 socket, 48-core, 128GB of Memory
+* Linux Version 4.4.21-64-default
+* Tested against SLES-12-SP1 install
+* EFI v2.40 by Cavium Thunder cn88xx EFI ThunderX-Firmware-Release-1.22.9-15-gcc66a09 Aug  4 2016 16:55:45
 
-## Softiron Seattle
+## Xgene X-C1 Server Development Platform (Mustang)
+
+* APM Xgene uArchitecture, armv8
+* APM Xgene-1 (https://www.apm.com/products/data-center/x-gene-family/x-gene/)
+* 1 socket, 8 core, 16GB of memory
+* Linux Version 4.4.11-reference.135.aarch64
+* Tested against CentOS-7.2 install
+* EFI v2.40 by X-Gene Mustang Board EFI Nov 24 2015 13:22:41
+
+## Softiron Overdrive 1000 (AMD Seattle Processor) (http://softiron.com/products/overdrive-1000/technical-specifications/
+
+* ARM Cortex-A57 uArchitecture, armv8
+* AMD Seattle (Rev.B0)
+* 1 socket, 8 core, 16GB of Memory
+* Linux version 4.4.21-64-default
+* Tested against SLES-12-SP1 install
+* EFI v2.40 by American Megatrends
 
 # Frequently Asked Questions
+
+Please email any questions on AARCH64 provisioning or configuration to the OpenHPC ARM Architecture Maintainer (Currently Eric Van Hensbergen <eric.vanhensbergen@arm.com>) and I will endeavor to answer them and include the response for others to benefit from.
+
+
