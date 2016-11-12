@@ -64,7 +64,7 @@ Network booting is a bit different on ARM platforms
 
 # Platform Notes
 
-## [Cavium 2K CDK](http://www.cavium.com/newsevents-Cavium-Accelerates-Customers-Time-to-Market-with-ThunderX.html) CDK
+## [Cavium 2K CDK](http://www.cavium.com/newsevents-Cavium-Accelerates-Customers-Time-to-Market-with-ThunderX.html)
 
 * Cavium ThunderX uArchitecture, armv8
 * [ThunderX]( (http://www.cavium.com/ThunderX_ARM_Processors.html)) (version a1)
