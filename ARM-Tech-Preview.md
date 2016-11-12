@@ -82,7 +82,7 @@ Network booting is a bit different on ARM platforms
 * Tested against CentOS-7.2 install
 * EFI v2.40 by X-Gene Mustang Board EFI Nov 24 2015 13:22:41
 
-## [SoftIron Overdrive 1000]((http://softiron.com/products/overdrive-1000/technical-specification))
+## [SoftIron Overdrive 1000](http://softiron.com/products/overdrive-1000/technical-specification)
 
 * ARM Cortex-A57 uArchitecture, armv8
 * AMD Seattle Processor (Rev.B0)
