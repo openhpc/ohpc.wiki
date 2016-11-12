@@ -23,7 +23,7 @@ SLES 12 SP1 AARCH64 support was a Beta release which has now been superseded by 
 
 ## CentOS 7.2
 
-64-bit ARM support has been made available as an altarch variation of the CentOS 7.2 release.  There is some information [here](https://wiki.centos.org/SpecialInterestGroup/AltArch/AArch64) and ISO images available [here](http://mirror.centos.org/altarch/7.2.1511/os/aarch64/).  You will also need to acquire access to certain EL7 packages in order to complete a full installation of OpenHPC.
+64-bit ARM support has been made available as an altarch variation of the CentOS 7.2 release.  There is some information [here](https://wiki.centos.org/SpecialInterestGroup/AltArch/AArch64) and ISO images available [here](http://mirror.centos.org/altarch/7.2.1511/os/aarch64/).  You will also need to acquire access to certain EL7 packages in order to complete a full installation of OpenHPC, these can be found [here](http://buildlogs.centos.org/c7-epel.a64/).
 
 # Package Notes
 
