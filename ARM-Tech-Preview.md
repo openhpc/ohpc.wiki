@@ -13,13 +13,13 @@ The information on this page is intended to supplement the `aarch64` OpenHPC Ins
 * **mpiP**: appears to have trouble collecting certain information in certain scenarios causing it to fail integration tests
 * **Hypre** and **SuperLU-dist**: the libraries build, but when linking test applications unresolved symbols remain
 * **Nagios** and **Ganglia**: don't work on SLES-12-SP1 due to missing PHP5 dependencies
-* **Warewulf**: the ARM Standard Base Boot Requirements and Standard Base System Architecture requires specific UEFI support duirng the boot process which doesn't seem to be compatible with the way warewulf currently autoprovisions worker nodes.  There is a work-around, but it requires some manual intervention during installation and deployment of the nodes.
+* **Warewulf**: the ARM Standard Base Boot Requirements and Standard Base System Architecture requires specific UEFI support during the boot process which doesn't seem to be compatible with the way warewulf currently provisions worker nodes.  There is a work-around, but it requires some manual intervention during installation and deployment of the nodes.
 
 # Distro Notes
 
 ## SLES 12 SP1
 
-SLES 12 SP1 AARCH64 support was a Beta release which has now been supersceded by the commercial release of 64-bit ARM support in SLES 12 SP2.  However, in order to match the x86_64 versions of the packages we built and tested against this beta for the 1.2 release of OpenHPC.  If you were not already part of the SLES 12 SP1 beta, you may have trouble getting access to the necessary base OS installation.  We are in the process of validating that these packages may be used on SLES 12 SP2 and hope to move to the commercially avaialble release in the next version of OpenHPC.
+SLES 12 SP1 AARCH64 support was a Beta release which has now been superseded by the commercial release of 64-bit ARM support in SLES 12 SP2.  However, in order to match the x86_64 versions of the packages we built and tested against this beta for the 1.2 release of OpenHPC.  If you were not already part of the SLES 12 SP1 beta, you may have trouble getting access to the necessary base OS installation.  We are in the process of validating that these packages may be used on SLES 12 SP2 and hope to move to the commercially available release in the next version of OpenHPC.
 
 ## CentOS 7.2
 
@@ -40,7 +40,7 @@ On the three tested system configurations we found disparity with respect to the
       -- or --
     Number Hardware Counters : 0  (Cavium ThunderX)
 
-The other thing to note is that while the ARM Architecture specifies a core set of performance counters, many more may be available depending on the microarchitecture.  We are in the process of working with the various silicon partners to make sure support for these is available in PAPI.  As we discover work arounds enabling additional counter support for various platforms we will include them here.
+The other thing to note is that while the ARM Architecture specifies a core set of performance counters, many more may be available depending on the microarchitecture.  We are in the process of working with the various silicon partners to make sure support for these is available in PAPI.  As we discover workarounds enabling additional counter support for various platforms we will include them here.
 
 ## Lustre
 
@@ -48,11 +48,11 @@ Lustre client support has been available for a while on both the 32-bit and 64-b
 
 ## Hypre & Superlu_dist
 
-While both of these libraries build, we discovered anomolies during testing that we have not yet been able to resolve.  Once we have a workaround we will include it here.
+While both of these libraries build, we discovered anomalies during testing that we have not yet been able to resolve.  Once we have a workaround we will include it here.
 
 ## MVAPICH2
 
-MVAPICH packages compiled but we did not have infiniband hardware support in our testbeds at the time of these release to validate the packages and/or any instructions relating to them.  We are working with platform vendors to acquire sufficient hardware to test this in the future.  If you have working infiniband support on your ARM platform you may be able to get existing libraries to work on your own.
+MVAPICH packages compiled but we did not have InfiniBand hardware support in our testbeds at the time of these release to validate the packages and/or any instructions relating to them.  We are working with platform vendors to acquire sufficient hardware to test this in the future.  If you have working InfiniBand support on your ARM platform you may be able to get existing libraries to work on your own.
 
 ## Nagios & Ganglia
 
