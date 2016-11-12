@@ -8,7 +8,7 @@ The information on this page is intended to supplement the `aarch64` OpenHPC Ins
 
 # Known Package Issues
 * **GSL**: a small subset of tests performed with the GSL library failed precision releated tests. This is currently attributed to the fact that the tests included in GSL are tuned for x86 which does 80-bit extended precision.
-* **PAPI**: hardware counter availability may not be available depending on the underlying ARM platform
+* **PAPI**: hardware counter availability may not be available depending on the underlying ARM platform.
 * **MPI**: available hardware for this Tech Preview release was ethernet only. The available MPI stacks reflect this test environment.
 * **mpiP**: appears to have trouble collecting certain information in certain scenarios causing it to fail integration tests
 * **Hypre** and **SuperLU-dist**: the libraries build, but when linking test applications unresolved symbols remain
