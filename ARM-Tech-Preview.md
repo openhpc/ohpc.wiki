@@ -50,7 +50,7 @@ Lustre client support has been available for a while on both the 32-bit and 64-b
 
 While both of these libraries build, we discovered anomolies during testing that we have not yet been able to resolve.  Once we have a workaround we will include it here.
 
-## mvapich
+## MVAPICH2
 
 mvapich packages compiled but we did not have infiniband hardware support in our testbeds at the time of these release to validate the packages and/or any instructions relating to them.  We are working with platform vendors to acquire sufficient hardware to test this in the future.  If you have working infiniband support on your ARM platform you may be able to get existing libraries to work on your own.
 
