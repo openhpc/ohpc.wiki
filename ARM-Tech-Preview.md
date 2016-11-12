@@ -101,5 +101,5 @@ _TODO: add detailed instructions for steps above_
 
 # Frequently Asked Questions
 
-Please email any questions on AARCH64 provisioning or configuration to the OpenHPC mailing list (OpenHPC-users@groups.io & https://groups.io/g/openhpc-users) and we will endeavor to answer them and include the response for others to benefit from.
+Please feel free to email any questions related to this Tech Preview to the OpenHPC mailing list (OpenHPC-users@groups.io & https://groups.io/g/openhpc-users) and we will endeavor to answer them and include the response for others to benefit from.
 
