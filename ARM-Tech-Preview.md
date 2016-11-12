@@ -60,7 +60,15 @@ SLES 12 SP1 did not contain PHP5 packages which were required for Nagios and Gan
 
 ## Warewulf Provisioning
 
-Network booting is a bit different on ARM platforms
+Network booting is a bit different on ARM platforms - ARM servers all must use UEFI firmware, so in order to network boot them at the moment you must netboot a GRUB2 EFI netboot image which then tftpboots kernel and RAMFS from the server.  It is also important to remember that current ARM servers may use a different kernel than the one provided by a distribution.  The best chance of success is to use the kernel and modules that come installed on the server and use those for network booting with a warewulf created ramdisk.  Basic PXE boot instructions can be found on the Linaro website: https://wiki.linaro.org/LEG/Engineering/Kernel/UEFI/UEFI_Network_Booting .  However, the Linaro instructions are specific to running on ARM emulators, specific instructions for the OpenHPC test platforms follow:
+
+1. Obtain kernel and modules from your current platform and place in <tftp>/warewulf/bootstrap directory and /lib/modules
+1. You'll need an Image kernel versus a vmlinuz kernel, if your current platform doesn't have one you'll need to build it from source.
+1. Obtain a bootnetaa64.efi GRUB2 image from your distribution or build it yourself and put in <tftp> directory
+1. Setup tftp/grub/grub.cfg on the SMS to point to the kernel, file system and kernel append arguments
+1. Configure your firmware to PXE boot from the SMS node - right now it doesn't appear ipmi pxe commands effect the UEFI boot configuration settings, so you'll have to interrupt boot on the serial console and configure PXE manually on each worker.
+
+_TODO: add detailed instructions for steps above_
 
 # Platform Notes
 
@@ -93,6 +101,6 @@ Network booting is a bit different on ARM platforms
 
 # Frequently Asked Questions
 
-Please email any questions on AARCH64 provisioning or configuration to the OpenHPC ARM Architecture Maintainer (Currently Eric Van Hensbergen <eric.vanhensbergen@arm.com>) and I will endeavor to answer them and include the response for others to benefit from.
+Please email any questions on AARCH64 provisioning or configuration to the OpenHPC mailing list (OpenHPC-users@groups.io & https://groups.io/g/openhpc-users) and we will endeavor to answer them and include the response for others to benefit from.
 
 
