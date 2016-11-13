@@ -71,11 +71,11 @@ Obtain a bootnetaa64.efi GRUB2 image from your distribution or build it yourself
 
 1. Install grub2 packages:
 
-    rpm -ihv http://build.openhpc.community/home:/eric/SLE_12_SP1/aarch64/grub2-2.02~beta3-1.1.aarch64.rpm http://build.openhpc.community/home:/eric/SLE_12_SP1/aarch64/grub2-arm64-efi-2.02~beta3-1.1.aarch64.rpm
+    % rpm -ihv http://build.openhpc.community/home:/eric/SLE_12_SP1/aarch64/grub2-2.02~beta3-1.1.aarch64.rpm http://build.openhpc.community/home:/eric/SLE_12_SP1/aarch64/grub2-arm64-efi-2.02~beta3-1.1.aarch64.rpm
 
 1. Create a working grub2 EFI binary and copy it into /srv/tftpboot/aarch64/grub.efi:
 
-    grub2-mkimage -O arm64-efi -o grub.efi -p /aarch64/boot/grub2 \`ls /usr/lib/grub2/arm64-efi/\*.mod | cut -d . -f 1\`
+    % grub2-mkimage -O arm64-efi -o grub.efi -p /aarch64/boot/grub2 \`ls /usr/lib/grub2/arm64-efi/\*.mod | cut -d . -f 1\`
 
 1. Edit /srv/tftpboot/aarch64/boot/grub2/grub.cfg, adjust bootstrap path to match your warewulf generated setup
 
@@ -86,6 +86,7 @@ Obtain a bootnetaa64.efi GRUB2 image from your distribution or build it yourself
     echo Loading initrd...  
     initrd (tftp)/warewulf/bootstrap/6/initfs.gz  
     echo Done!
+
 
 ### Setup TFTP to point to grub and configuration file by adding this line to dhcpd.conf
 
