@@ -73,26 +73,29 @@ Obtain a bootnetaa64.efi GRUB2 image from your distribution or build it yourself
 
 1. Install grub2 packages
 
-    $ rpm -ihv http://build.openhpc.community/home:/eric/SLE_12_SP1/aarch64/grub2-2.02~beta3-1.1.aarch64.rpm grub2-arm64-efi-2.02~beta3-1.1.aarch64.rpm
+    rpm -ihv http://build.openhpc.community/home:/eric/SLE_12_SP1/aarch64/grub2-2.02~beta3-1.1.aarch64.rpm http://build.openhpc.community/home:/eric/SLE_12_SP1/aarch64/grub2-arm64-efi-2.02~beta3-1.1.aarch64.rpm
 
 1. Create a working grub2 EFI binary and copy it into /srv/tftpboot/aarch64/grub.efi
 
-    $ grub2-mkimage -O arm64-efi -o grub.efi -p /aarch64/boot/grub2 `ls /usr/lib/grub2/arm64-efi/*.mod | cut -d . -f 1`
+    grub2-mkimage -O arm64-efi -o grub.efi -p /aarch64/boot/grub2 \`ls /usr/lib/grub2/arm64-efi/\*.mod | cut -d . -f 1\`
 
 1. Edit /srv/tftpboot/aarch64/boot/grub2/grub.cfg
 
-    echo Now booting ${net_efinet0_hostname} with Warewulf bootstrap
-    echo 'Loading kernel...'
-    linux (tftp)/warewulf/bootstrap/6/Image ro wwhostname=$net_efinet0_hostname quiet wwmaster=$net_default_server wwipaddr=$net_efinet0_ip wwnetmask=255.255.0.0 wwnetdev=eth0
-    echo 'Done!'
-    echo 'Loading initrd...'
-    initrd (tftp)/warewulf/bootstrap/6/initfs.gz
-    echo 'Done!'
+    echo Now booting ${net_efinet0_hostname} with Warewulf bootstrap  
+    echo Loading kernel...  
+    linux (tftp)/warewulf/bootstrap/6/Image ro wwhostname=$net_efinet0_hostname quiet wwmaster=$net_default_server \ wwipaddr=$net_efinet0_ip wwnetmask=255.255.0.0 wwnetdev=eth0  
+    echo Done!  
+    echo Loading initrd...  
+    initrd (tftp)/warewulf/bootstrap/6/initfs.gz  
+    echo Done!
 
-### Setup TFTP to point to grub and configuration file
+### Setup TFTP to point to grub and configuration file by adding this line to dhcpd.conf
 
-
-
+    # Override for ARM Servers
+    if substring (option vendor-class-identifier, 15, 5) = "00011" {
+        filename "aarch64/grub.efi";
+    }
+ 
 ### Configure your firmware to PXE boot from the SMS node - right now it doesn't appear ipmi pxe commands effect the UEFI boot configuration settings, so you'll have to interrupt boot on the serial console and configure PXE manually on each worker.
 
 # Platform Notes
