@@ -71,19 +71,16 @@ You'll need an Image kernel versus a vmlinuz kernel, if your current platform do
 
 Obtain a bootnetaa64.efi GRUB2 image from your distribution or build it yourself and put in <tftp> directory
 
-1. Install grub2 packages
+1. Install grub2 packages:
 
-    # Install grub2 build from my pre-built packages or build your own, default SLES 12 SP1 do not work
     rpm -ihv http://build.openhpc.community/home:/eric/SLE_12_SP1/aarch64/grub2-2.02~beta3-1.1.aarch64.rpm http://build.openhpc.community/home:/eric/SLE_12_SP1/aarch64/grub2-arm64-efi-2.02~beta3-1.1.aarch64.rpm
 
-1. Create a working grub2 EFI binary and copy it into /srv/tftpboot/aarch64/grub.efi
+1. Create a working grub2 EFI binary and copy it into /srv/tftpboot/aarch64/grub.efi:
 
-    # creates the net image with the default configuration paths
     grub2-mkimage -O arm64-efi -o grub.efi -p /aarch64/boot/grub2 \`ls /usr/lib/grub2/arm64-efi/\*.mod | cut -d . -f 1\`
 
-1. Edit /srv/tftpboot/aarch64/boot/grub2/grub.cfg
+1. Edit /srv/tftpboot/aarch64/boot/grub2/grub.cfg, adjust bootstrap path to match your warewulf generated setup
 
-    # adjust bootstrap path to match your warewulf generated setup
     echo Now booting ${net_efinet0_hostname} with Warewulf bootstrap  
     echo Loading kernel...  
     linux (tftp)/warewulf/bootstrap/6/Image ro wwhostname=$net_efinet0_hostname quiet wwmaster=$net_default_server \ wwipaddr=$net_efinet0_ip wwnetmask=255.255.0.0 wwnetdev=eth0  
