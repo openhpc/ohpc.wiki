@@ -1,5 +1,3 @@
-_DRAFT IN PROGRESS_
-
 # Introduction
 This area houses the latest info/tips regarding the ARM tech preview included in the OpenHPC 1.2 release (November 2016).
 The provided packages are targeted at 64-bit server platforms, however it is being released as a _Tech Preview_ initially as there are some known issues around provisioning and a subset of development libraries when exercised on the target OS distributions versions and tested hardware platforms.
@@ -96,7 +94,9 @@ Obtain a bootnetaa64.efi GRUB2 image from your distribution or build it yourself
         filename "aarch64/grub.efi";
     }
  
-### Configure your firmware to PXE boot from the SMS node - right now it doesn't appear ipmi pxe commands effect the UEFI boot configuration settings, so you'll have to interrupt boot on the serial console and configure PXE manually on each worker.
+### Configure your firmware to PXE boot
+
+Right now it doesn't appear ipmi pxe commands effect the UEFI boot configuration settings, so you'll have to interrupt boot on the serial console and configure PXE manually on each worker.  This is also a good time to capture the hardware MAC address to give to DHCP and warewulf if you don't know it already.
 
 # Platform Notes
 
