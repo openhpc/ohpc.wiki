@@ -62,13 +62,38 @@ SLES 12 SP1 did not contain PHP5 packages which were required for Nagios and Gan
 
 Network booting is a bit different on ARM platforms - ARM servers all must use UEFI firmware, so in order to network boot them at the moment you must netboot a GRUB2 EFI netboot image which then tftpboots kernel and RAMFS from the server.  It is also important to remember that current ARM servers may use a different kernel than the one provided by a distribution.  The best chance of success is to use the kernel and modules that come installed on the server and use those for network booting with a warewulf created ramdisk.  Basic PXE boot instructions can be found on the Linaro website: https://wiki.linaro.org/LEG/Engineering/Kernel/UEFI/UEFI_Network_Booting .  However, the Linaro instructions are specific to running on ARM emulators, specific instructions for the OpenHPC test platforms follow:
 
-1. Obtain kernel and modules from your current platform and place in <tftp>/warewulf/bootstrap directory and /lib/modules
-1. You'll need an Image kernel versus a vmlinuz kernel, if your current platform doesn't have one you'll need to build it from source.
-1. Obtain a bootnetaa64.efi GRUB2 image from your distribution or build it yourself and put in <tftp> directory
-1. Setup tftp/grub/grub.cfg on the SMS to point to the kernel, file system and kernel append arguments
-1. Configure your firmware to PXE boot from the SMS node - right now it doesn't appear ipmi pxe commands effect the UEFI boot configuration settings, so you'll have to interrupt boot on the serial console and configure PXE manually on each worker.
+### Kernel and Drivers
 
-_TODO: add detailed instructions for steps above_
+Obtain kernel and modules from your current platform and place in <tftp>/warewulf/bootstrap directory and /lib/modules
+You'll need an Image kernel versus a vmlinuz kernel, if your current platform doesn't have one you'll need to build it from source.
+
+### Obtain a net bootable grub2 instance & configure 
+
+Obtain a bootnetaa64.efi GRUB2 image from your distribution or build it yourself and put in <tftp> directory
+
+1. Install grub2 packages
+
+    $ rpm -ihv http://build.openhpc.community/home:/eric/SLE_12_SP1/aarch64/grub2-2.02~beta3-1.1.aarch64.rpm grub2-arm64-efi-2.02~beta3-1.1.aarch64.rpm
+
+1. Create a working grub2 EFI binary and copy it into /srv/tftpboot/aarch64/grub.efi
+
+    $ grub2-mkimage -O arm64-efi -o grub.efi -p /aarch64/boot/grub2 `ls /usr/lib/grub2/arm64-efi/*.mod | cut -d . -f 1`
+
+1. Edit /srv/tftpboot/aarch64/boot/grub2/grub.cfg
+
+    echo Now booting ${net_efinet0_hostname} with Warewulf bootstrap
+    echo 'Loading kernel...'
+    linux (tftp)/warewulf/bootstrap/6/Image ro wwhostname=$net_efinet0_hostname quiet wwmaster=$net_default_server wwipaddr=$net_efinet0_ip wwnetmask=255.255.0.0 wwnetdev=eth0
+    echo 'Done!'
+    echo 'Loading initrd...'
+    initrd (tftp)/warewulf/bootstrap/6/initfs.gz
+    echo 'Done!'
+
+### Setup TFTP to point to grub and configuration file
+
+
+
+### Configure your firmware to PXE boot from the SMS node - right now it doesn't appear ipmi pxe commands effect the UEFI boot configuration settings, so you'll have to interrupt boot on the serial console and configure PXE manually on each worker.
 
 # Platform Notes
 
