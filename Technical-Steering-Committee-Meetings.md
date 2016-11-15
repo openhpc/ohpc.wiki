@@ -1,5 +1,6 @@
 
 
+**NOTE:** The regular TSC meeting has been moved to Wednesday 8am Pacific to accommodate SC'16. Event will take place at the Salt Lake City Sheraton hotel, Wasatch Room
 ***
 The Technical Steering Committee (TSC) for OpenHPC meets **every Tuesday at 8am Pacific.** To stay up-to-date, subscribe to the TSC [mailing list](https://lists.openhpc.community/mailman/listinfo/openhpc-tsc). 
 
