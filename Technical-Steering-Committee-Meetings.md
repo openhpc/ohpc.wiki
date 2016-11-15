@@ -9,8 +9,8 @@ The rules establishing the proceedings of the TSC can be found [[here](http://bi
 The roster of roles and individuals granted voting rights for the OpenHPC TSC can be found [[here](http://bit.ly/OpenHPCVotingRoster)].
 
 ***
-* Nov. 08, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20161108agenda) | [MP3](http://bit.ly/ohpctsc20161108audio)
-* Nov. 01, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20161101agenda) | [MP3](http://bit.ly/ohpctsc20161101audio)
+* Nov. 08, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20161108agenda) 
+* Nov. 01, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20161101agenda) 
 
 * Oct. 18, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20161018agenda) | [MP3](http://bit.ly/ohpctsc20161018video)
 * _Cancelled_ Oct 11, 2016 Meeting: Cancelled to accommodate more time to consider component selections.
