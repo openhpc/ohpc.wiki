@@ -1,9 +1,14 @@
-This page houses presentations/talks related to OpenHPC.  
+This page houses papers/presentations related to OpenHPC.  
 
 <sub>_Have something related you would be interested in sharing with the community?  Feel free to upload the addition to [Issue #183](https://github.com/openhpc/ohpc/issues/183) and we can add it to the list._</sub>
 
+***
+### Papers
+* [HPC Systems Professionals Workshop](http://hpcsyspros.lsu.edu) [11/14/2016]
+  * Cluster Computing with OpenHPC - [\[paper\]](https://github.com/openhpc/ohpc/files/619162/HPCSYSPROS16_OpenHPC.pdf)
 
 ***
+### Presentations
 * [SC16 Birds of a Feather](http://sc16.supercomputing.org/presentation/?id=bof145&sess=sess349) [11/16/2016]
   * OpenHPC Birds of a Feather Session - [\[slides\]](https://github.com/openhpc/ohpc/files/596158/SC16-BoF-OpenHPC-overview.pdf)
 * [MVAPICH User Group Meeting](http://mug.mvapich.cse.ohio-state.edu) [08/17/2016]
