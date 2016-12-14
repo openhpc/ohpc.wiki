@@ -1,6 +1,6 @@
 
 
-**NOTE:** The regular TSC meeting will be cancelled on Dec. 27, 2016 and Jan. 3, 2017 to accommodate holiday schedules.
+**NOTE:** The OpenHPC TSC has adjourned its regular meetings for the remainder of 2016 and will resume its regular schedule on Tuesday Jan. 10, 2017.
 ***
 The Technical Steering Committee (TSC) for OpenHPC meets **every Tuesday at 8am Pacific.** To stay up-to-date, subscribe to the TSC [mailing list](https://lists.openhpc.community/mailman/listinfo/openhpc-tsc). 
 
