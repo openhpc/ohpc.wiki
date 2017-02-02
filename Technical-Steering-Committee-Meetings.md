@@ -10,7 +10,7 @@ The roster of roles and individuals granted voting rights for the OpenHPC TSC ca
 
 ***
 
-* Cancelled Jan. 03, 2017 Meeting:
+* Cancelled Jan. 17, 2017 Meeting:
 * Jan. 10, 2017 Meeting: [PDF](http://bit.ly/ohpctsc20170110agenda) | [MP3](http://bit.ly/ohpctsc20170110audio)
 * Cancelled Jan. 03, 2017 Meeting: Cancelled due to holiday season
 * Cancelled Dec. 27, 2016 Meeting: Cancelled due to holiday season
