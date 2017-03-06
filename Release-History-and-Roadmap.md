@@ -3,7 +3,7 @@
 The table below highlights expected future releases currently on the near term OpenHPC roadmap.  Note that these are dynamic in nature and will be updated based on directions from the OpenHPC [TSC](https://github.com/openhpc/ohpc/wiki/Governance-Overview). Approximate release date(s) are provided to aid in planning, but please be aware that these dates and releases are subject to change, YMMV, etc.
 
 | Release | Target Release Date | Expectations
-| :----:  | :---- | ---- |
+| :----:  | :----: | :---- |
 | 1.3 | March 2017 | Improved support and validation against CentOS 7.3/SLES 12 SP2.
 | 1.3.1 | June 2017 | New component additions and version upgrades.
 
