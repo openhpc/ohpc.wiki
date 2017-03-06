@@ -1,4 +1,14 @@
-### Previous Releases
+#### Roadmap
+
+The table below highlights expected future releases currently on the OpenHPC roadmap.  Note that these are dynamic in nature and will be updated based on directions from the OpenHPC TSC. Approximate release dates are given to aid in planning, but they are subject to change, YMMV, etc.
+
+| Release | Target Release Date | Expectations
+| :----:  | :---- | ---- |
+| 1.3 | March 2017 | 
+| 1.3.1 | June 2017 | 
+
+#### Previous Releases
+A history of previous OpenHPC releases is highlighted below. Clicking on the version string will take you to the `Release Notes` for more detailed information on the changes in a particular release.
 
 | Release | Date |
 | :----: | :--- |
