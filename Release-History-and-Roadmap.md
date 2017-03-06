@@ -4,7 +4,7 @@ The table below highlights expected future releases currently on the near term O
 
 | Release | Target Release Date | Expectations
 | :----:  | :----: | :---- |
-| 1.3 | March 2017 | Improved support and validation against CentOS 7.3/SLES 12 SP2.
+| [1.3] (https://github.com/openhpc/ohpc/milestone/7) | March 2017 | Improved support and validation against CentOS 7.3/SLES 12 SP2.
 | 1.3.1 | June 2017 | New component additions and version upgrades.
 
 #### Previous Releases
