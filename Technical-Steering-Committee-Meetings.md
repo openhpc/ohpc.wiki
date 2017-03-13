@@ -1,6 +1,6 @@
 
 
-**NOTE:** The OpenHPC TSC has cancelled the regularly scheduling meeting for **Tuesday Feb. 28, 2017**.
+## **NOTE:** The OpenHPC TSC has cancelled the regularly scheduling meeting for **Tuesday March 14, 2017**.
 ***
 The Technical Steering Committee (TSC) for OpenHPC meets **every Tuesday at 8am Pacific.** To stay up-to-date, subscribe to the TSC [mailing list](https://lists.openhpc.community/mailman/listinfo/openhpc-tsc). 
 
