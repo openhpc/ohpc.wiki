@@ -4,8 +4,8 @@ The table below highlights expected future releases that are currently on the ne
 
 | Release | Target Release Date | Expectations
 | :----:  | :----: | :---- |
-| [1.3] (https://github.com/openhpc/ohpc/milestone/7) | March 2017 | Improved support and validation against CentOS 7.3/SLES 12 SP2.
-| [1.3.1] (https://github.com/openhpc/ohpc/milestone/9) | June 2017 | New component additions and version upgrades.
+| [1.3](https://github.com/openhpc/ohpc/milestone/7) | March 2017 | Improved support and validation against CentOS 7.3/SLES 12 SP2.
+| [1.3.1](https://github.com/openhpc/ohpc/milestone/9) | June 2017 | New component additions and version upgrades.
 
 #### Previous Releases
 A history of previous OpenHPC releases is highlighted below. Clicking on the version string will take you to the `Release Notes` for more detailed information on the changes in a particular release.
