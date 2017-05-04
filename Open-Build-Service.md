@@ -2,7 +2,7 @@ OpenHPC utilizes the Open Build Service (https://build.openhpc.community) for pa
 
 `# yum install http://download.opensuse.org/repositories/openSUSE:/Tools/CentOS_7/noarch/osc-0.157.2-205.1.noarch.rpm`
 
-With `osc` installed, anyone may checkout the OpenHPC OBS repository. First, configure the `.oscrc` file:
+With `osc` installed, anyone may checkout the OpenHPC OBS repository with no additional credentials required. First, configure the `.oscrc` file:
 
 `$ osc -A https://build.openhpc.community`
 
