@@ -2,16 +2,16 @@ OpenHPC utilizes the Open Build Service (https://build.openhpc.community) for pa
 
 `# yum install http://download.opensuse.org/repositories/openSUSE:/Tools/CentOS_7/noarch/osc-0.157.2-205.1.noarch.rpm`
 
-With `osc` installed, anyone may checkout the OpenHPC OBS repository with no additional credentials required. First, configure the `.oscrc` file:
+Once installed, `osc` can be used to checkout the OpenHPC OBS repository with no additional credentials required. To facilitate this, a configuration file is required (`.oscrc`) and a starting template can be generated locally by issuing the following command:
 
 `$ osc -A https://build.openhpc.community`
 
-When prompted for a username and password, enter nothing. Then remove those parameters from the `.oscrc` file:
+When prompted for a username and password, enter nothing. Once completed, edit the `.oscrc` file to comment out the unneeded **user** and **pass** credentials. After edit, the lines should look as follows:
 
-`$ sed -i -e 's/^user =/#user =/' .oscrc`
-
-`$ sed -i -e 's/^pass =/#pass =/' .oscrc`
-
-Now checkout the repository:
+```
+#user= 
+#pass= 
+```
+With this setup, you can now checkout projects from the OpenHPC OBS instance. The following highlights the command to checkout the OpenHPC:1.3:Factory which forms the basis for the 1.3 release.
 
 `$ osc co OpenHPC:1.3:Factory`
