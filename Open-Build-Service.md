@@ -1,4 +1,4 @@
-OpenHPC utilizes the Open Build Service (https://build.openhpc.community) for packaging and distribution. OBS provides a command line interface (`osc`) that maintainers and developers may find useful. SLES users will find the osc package in the SDK repository, and CentOS users can install it thusly:
+OpenHPC utilizes a standalone instance of the Open Build Service (https://build.openhpc.community) for packaging and distribution. All of the main project collateral (e.g. code patches, package .spec files, documentation recipes, integration-tests, etc) are housed in git on OpenHPC's [GitHub](https://github.com/openhpc/ohpc) site. Most users/developers will only interact thru OBS via the web interface or indirectly through accessing package repositories published by OBS. However, if you are interested in standing up a separate instance of OBS for custom builds of OpenHPC packages, you may find it useful to access metadata specific to OpenHPC's OBS instance that is not in git (OBS uses its own built-in revision control system for such data).   OBS provides a command line interface called `osc` that can be used to access this data. SLES users will find the osc package in the SDK repository, and CentOS users can install it thusly:
 
 `# yum install http://download.opensuse.org/repositories/openSUSE:/Tools/CentOS_7/noarch/osc-0.157.2-205.1.noarch.rpm`
 
@@ -6,7 +6,7 @@ Once installed, `osc` can be used to checkout the OpenHPC OBS repository with no
 
 `$ osc -A https://build.openhpc.community`
 
-When prompted for a username and password, enter nothing. Once completed, edit the `.oscrc` file to comment out the unneeded **user** and **pass** credentials. After edit, the lines should look as follows:
+When prompted for a username and password, enter nothing. Once completed, edit the `.oscrc` file to comment out the unneeded **user** and **pass** credentials (ie. no credentials are required for read access). After edit, the lines should look as follows:
 
 ```
 #user= 
