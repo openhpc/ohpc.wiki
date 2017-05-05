@@ -9,8 +9,20 @@ The rules establishing the proceedings of the TSC can be found [[here](http://bi
 The roster of roles and individuals granted voting rights for the OpenHPC TSC can be found [[here](http://bit.ly/OpenHPCVotingRoster)].
 
 ***
+* May 3, 2017 Meeting: _Meeting cancelled_
+* April 25, 2017 Meeting: [PDF](http://www.openhpc.community/wp-content/uploads/OpenHPC-TSC-Regular-Meeting-20170425.pdf)
+* April 18, 2017 Meeting: [PDF](http://www.openhpc.community/wp-content/uploads/OpenHPC-TSC-Regular-Meeting-20170418-v1.0.pdf)
+* April 11, 2017 Meeting: _Meeting cancelled_
+* April 4, 2017 Meeting: _Meeting cancelled_
+* March 28, 2017 Meeting: [PDF](http://www.openhpc.community/wp-content/uploads/OpenHPC-TSC-Regular-Meeting-20170328.pdf)
+* March 21, 2017 Meeting: [PDF](http://www.openhpc.community/wp-content/uploads/OpenHPC-TSC-Regular-Meeting-20170321.pdf)
+* March 14, 2017 Meeting: _Meeting cancelled_
+* March 7, 2017 Meeting: [PDF](http://www.openhpc.community/wp-content/uploads/OpenHPC-TSC-Board-20170307.pdf)
+* Feb. 28, 2017 Meeting:  _Meeting cancelled_
+* Feb. 21, 2017 Meeting: [PDF](http://www.openhpc.community/wp-content/uploads/OpenHPC-TSC-Regular-Meeting-20170221-1.pdf)
+* Feb. 14, 2017 Meeting:  _Meeting cancelled_
 * Feb. 07, 2017 Meeting: [PDF](http://bit.ly/ohpc20170207agenda)
-* Jan. 31, 2017 Meeting: [PDF](http://bit.ly/ohpctsc20170124agenda)
+* Jan. 31, 2017 Meeting: [PDF](http://www.openhpc.community/wp-content/uploads/OpenHPC-TSC-Regular-Meeting-20170131.pdf)
 * Jan. 24, 2017 Meeting: [PDF](http://bit.ly/ohpctsc20170124agenda) 
 * Cancelled Jan. 17, 2017 Meeting:
 * Jan. 10, 2017 Meeting: [PDF](http://bit.ly/ohpctsc20170110agenda) | [MP3](http://bit.ly/ohpctsc20170110audio)
