@@ -1,8 +1,10 @@
+_THIS IS A DRAFT IN PROGRESS_
+
 # Introduction
-This area houses the latest info/tips regarding the ARM tech preview included in the OpenHPC 1.2 release (November 2016).
+This area houses the latest info/tips regarding the ARM tech preview included in the OpenHPC 1.3.1 release (June 2017).
 The provided packages are targeted at 64-bit server platforms, however it is being released as a _Tech Preview_ initially as there are some known issues around provisioning and a subset of development libraries when exercised on the target OS distributions versions and tested hardware platforms.
 
-The information on this page is intended to supplement the `aarch64` OpenHPC Installation Guides for SLES-12-SP1 and CentOS-7.2. In particular, the provisioning steps outlined with Warewulf (most of the steps in sections 4.3 thru 4.9) are not directly usable without additional modification to the PXE boot configuration.
+The information on this page is intended to supplement the `aarch64` OpenHPC Installation Guides for SLES-12-SP2 and CentOS-7.3. In particular, the provisioning steps outlined with Warewulf (most of the steps in sections 4.3 thru 4.9) are not directly usable without additional modification to the PXE boot configuration.
 
 # Known Package Issues
 * **GSL**: a small subset of tests performed with the GSL library failed precision releated tests. This is currently attributed to the fact that the tests included in GSL are tuned for x86 which does 80-bit extended precision.
@@ -14,13 +16,13 @@ The information on this page is intended to supplement the `aarch64` OpenHPC Ins
 
 # Distro Notes
 
-## SLES 12 SP1
+## SLES 12 SP2
 
-SLES 12 SP1 AARCH64 support was a Beta release which has now been superseded by the commercial release of 64-bit ARM support in SLES 12 SP2.  However, in order to match the x86_64 versions of the packages we built and tested against this beta for the 1.2 release of OpenHPC.  If you were not already part of the SLES 12 SP1 beta, you may have trouble getting access to the necessary base OS installation.  We are in the process of validating that these packages may be used on SLES 12 SP2 and hope to move to the commercially available release in the next version of OpenHPC.
+* network drivers for different platforms (usb, thunderx, etc.)
 
-## CentOS 7.2
+## CentOS 7.3
 
-64-bit ARM support has been made available as an altarch variation of the CentOS 7.2 release.  There is some information [here](https://wiki.centos.org/SpecialInterestGroup/AltArch/AArch64) and ISO images available [here](http://mirror.centos.org/altarch/7.2.1511/os/aarch64/).  You will also need to acquire access to certain EL7 packages in order to complete a full installation of OpenHPC, these can be found [here](http://buildlogs.centos.org/c7-epel.a64/).
+
 
 # Package Notes
 
@@ -61,8 +63,7 @@ Network booting is a bit different on ARM platforms - ARM servers all must use U
 
 ### Kernel and Drivers
 
-Obtain kernel and modules from your current platform and place in <tftp>/warewulf/bootstrap directory and /lib/modules
-You'll need an Image kernel versus a vmlinuz kernel, if your current platform doesn't have one you'll need to build it from source.
+TODO: New description here
 
 ### Obtain a net bootable grub2 instance & configure 
 
