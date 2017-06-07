@@ -18,7 +18,7 @@ This page summarizes the packaged components available in this OpenHPC release. 
 
 ### compiler-families:
 - **`gnu-compilers`** http://gcc.gnu.org
-- **`intel-compilers-devel`** https://github.com/openhpc/ohpc
+- **`Intel compiler compatibility`** https://github.com/openhpc/ohpc
 
 ### dev-tools:
 - **`R_base`** http://www.r-project.org
@@ -46,7 +46,7 @@ This page summarizes the packaged components available in this OpenHPC release. 
 - **`lustre-client`** https://wiki.hpdd.intel.com
 
 ### mpi-families:
-- **`intel-mpi-devel`** https://github.com/openhpc/ohpc
+- **`Intel MPI Compatibility`** https://github.com/openhpc/ohpc
 - **`mpich`** http://www.mpich.org
 - **`mvapich2`** http://mvapich.cse.ohio-state.edu/overview/mvapich2
 - **`mvapich2-psm2`** http://mvapich.cse.ohio-state.edu/overview/mvapich2
