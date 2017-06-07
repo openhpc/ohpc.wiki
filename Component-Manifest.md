@@ -87,7 +87,6 @@ This page summarizes the packaged components available in this OpenHPC release. 
 
 ### runtimes:
 * [ocr](https://xstack.exascale-tech.com/wiki) (1.0.1)
-* [ocr](https://xstack.exascale-tech.com/wiki) (1.0.1)
 
 ### serial-libs:
 * [gsl](http://www.gnu.org/software/gsl) (2.2.1)
