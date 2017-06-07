@@ -15,7 +15,7 @@ This page summarizes the packaged components available in this OpenHPC release. 
 * [prun](https://github.com/openhpc/ohpc) (1.1)
 * [test-suite](https://github.com/openhpc/ohpc/tests) (1.3)
 
-compiler-families:
+### compiler-families:
 * [gnu-compilers](http://gcc.gnu.org) (5.4.0)
 * [intel-compilers-devel](https://github.com/openhpc/ohpc) (2017)
 
