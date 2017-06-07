@@ -1,6 +1,7 @@
 This page summarizes the packaged components available in this OpenHPC release. These components are organized by groupings based on their general functionality, and each links to the web URL where additional information can be obtained for the component. Note that many of the 3rd party community libraries that are pre-packaged with OpenHPC are built using multiple compiler and MPI families. In these cases, the underlying RPM package names include delimiters identifying the development environment for which each package build is targeted.
 
 ### admin:
+- **`clustershell`** http://clustershell.sourceforge.net
 - **`conman`** http://dun.github.io/conman
 - **`docs`** https://github.com/openhpc/ohpc
 - **`examples`** https://github.com/openhpc/ohpc
@@ -8,25 +9,29 @@ This page summarizes the packaged components available in this OpenHPC release. 
 - **`genders`** https://github.com/chaos/genders
 - **`lmod`** https://github.com/TACC/Lmod
 - **`losf`** https://github.com/hpcsi/losf
-- **`mrsh`** https://github.com/chaos/mrsh
+- **`mrsh`** https://github.com/chaos/genders
 - **`nagios`** http://www.nagios.org
 - **`nagios-plugins`** https://www.nagios-plugins.org
-- **`ohpc-release`** https://github.com/openhpc/ohpc
+- **`ndoutils`** http://www.nagios.org/download/addons
+- **`nrpe`** http://www.nagios.org
 - **`pdsh`** http://sourceforge.net/projects/pdsh
 - **`prun`** https://github.com/openhpc/ohpc
 - **`test-suite`** https://github.com/openhpc/ohpc/tests
 
 ### compiler-families:
-- **`gnu-compilers`** http://gcc.gnu.org
-- **`Intel compiler compatibility`** https://github.com/openhpc/ohpc
+- **`Gnu Compiler Suite`** http://gcc.gnu.org
+- **`Intel Compilers compatability packages`** https://github.com/openhpc/ohpc
 
 ### dev-tools:
-- **`R_base`** http://www.r-project.org
 - **`autoconf`** http://www.gnu.org/software/autoconf
 - **`automake`** http://www.gnu.org/software/automake
+- **`EasyBuild`** http://hpcugent.github.com/easybuild
+- **`hwloc`** http://www.open-mpi.org/projects/hwloc
 - **`libtool`** http://www.gnu.org/software/libtool
 - **`numpy`** http://sourceforge.net/projects/numpy
 - **`scipy`** http://www.scipy.org
+- **`R`** http://www.r-project.org
+- **`spack`** https://github.com/LLNL/spack
 - **`valgrind`** http://www.valgrind.org
 
 ### distro-packages:
@@ -46,12 +51,10 @@ This page summarizes the packaged components available in this OpenHPC release. 
 - **`lustre-client`** https://wiki.hpdd.intel.com
 
 ### mpi-families:
-- **`Intel MPI Compatibility`** https://github.com/openhpc/ohpc
+- **`Intel MPI compatability package`** https://github.com/openhpc/ohpc
 - **`mpich`** http://www.mpich.org
 - **`mvapich2`** http://mvapich.cse.ohio-state.edu/overview/mvapich2
-- **`mvapich2-psm2`** http://mvapich.cse.ohio-state.edu/overview/mvapich2
 - **`openmpi`** http://www.open-mpi.org
-- **`openmpi-psm2`** http://www.open-mpi.org
 
 ### parallel-libs:
 - **`boost`** http://www.boost.org
@@ -69,7 +72,6 @@ This page summarizes the packaged components available in this OpenHPC release. 
 - **`pdtoolkit`** http://www.cs.uoregon.edu/Research/pdt
 - **`scalasca`** http://www.scalasca.org
 - **`scorep`** http://www.vi-hps.org/projects/score-p
-- **`sionlib`** http://www.fz-juelich.de/ias/jsc/EN/Expertise/Support/Software/SIONlib/_node.html
 - **`tau`** http://www.cs.uoregon.edu/research/tau/home.php
 
 ### provisioning:
@@ -83,11 +85,12 @@ This page summarizes the packaged components available in this OpenHPC release. 
 
 ### rms:
 - **`munge`** http://dun.github.io/munge
-- **`pbspro`** https://github.com/pbspro/pbspro
+- **`PBSPro`** https://github.com/pbspro/pbspro
 - **`slurm`** http://slurm.schedmd.com
 
 ### runtimes:
 - **`ocr`** https://xstack.exascale-tech.com/wiki
+- **`singularity`** http://singularity.lbl.gov
 
 ### serial-libs:
 - **`gsl`** http://www.gnu.org/software/gsl
