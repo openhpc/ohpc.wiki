@@ -20,7 +20,7 @@ This page summarizes the packaged components available in the latest OpenHPC rel
 
 ### compiler-families:
 - **`Gnu Compiler Suite`** http://gcc.gnu.org
-- **`Intel Compilers compatability packages`** https://github.com/openhpc/ohpc
+- **`Intel Compiler compatability package`** https://github.com/openhpc/ohpc
 
 ### dev-tools:
 - **`autoconf`** http://www.gnu.org/software/autoconf
