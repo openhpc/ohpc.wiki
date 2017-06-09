@@ -49,6 +49,7 @@ This page summarizes the packaged components available in the latest OpenHPC rel
 
 ### lustre:
 - **`lustre-client`** https://wiki.hpdd.intel.com
+- **`shine`** http://lustre-shine.sourceforge.net/
 
 ### mpi-families:
 - **`Intel MPI compatability package`** https://github.com/openhpc/ohpc
