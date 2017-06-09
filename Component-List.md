@@ -1,6 +1,6 @@
 This page summarizes the packaged components available in the latest OpenHPC release. These components are organized by groupings based on their general functionality, and links point to where additional information can be obtained for each component. Note that many of the 3rd party community libraries that are pre-packaged with OpenHPC are built using multiple compiler and MPI families. In these cases, the underlying RPM package names include delimiters identifying the development environment for which each package build is targeted.
 
-### admin:
+### Administrative Tools:
 - **`clustershell`** http://clustershell.sourceforge.net
 - **`conman`** http://dun.github.io/conman
 - **`docs`** https://github.com/openhpc/ohpc
@@ -18,11 +18,11 @@ This page summarizes the packaged components available in the latest OpenHPC rel
 - **`prun`** https://github.com/openhpc/ohpc
 - **`test-suite`** https://github.com/openhpc/ohpc/tests
 
-### compiler-families:
+### Compiler Families:
 - **`Gnu Compiler Suite`** http://gcc.gnu.org
 - **`Intel Compiler compatability package`** https://github.com/openhpc/ohpc
 
-### dev-tools:
+### Development Tools:
 - **`autoconf`** http://www.gnu.org/software/autoconf
 - **`automake`** http://www.gnu.org/software/automake
 - **`EasyBuild`** http://hpcugent.github.com/easybuild
@@ -34,12 +34,12 @@ This page summarizes the packaged components available in the latest OpenHPC rel
 - **`spack`** https://github.com/LLNL/spack
 - **`valgrind`** http://www.valgrind.org
 
-### distro-packages:
+### Updates of Distro-provided packages:
 - **`lua-bit`** http://bitop.luajit.org
 - **`lua-filesystem`** http://keplerproject.github.com/luafilesystem
 - **`lua-posix`** https://github.com/luaposix/luaposix
 
-### io-libs:
+### IO Libraries:
 - **`adios`** http://www.olcf.ornl.gov/center-projects/adios
 - **`hdf5`** http://www.hdfgroup.org/HDF5
 - **`netcdf-cxx`** http://www.unidata.ucar.edu/software/netcdf
@@ -47,17 +47,17 @@ This page summarizes the packaged components available in the latest OpenHPC rel
 - **`netcdf`** http://www.unidata.ucar.edu/software/netcdf
 - **`phdf5`** http://www.hdfgroup.org/HDF5
 
-### lustre:
+### Lustre packages:
 - **`lustre-client`** https://wiki.hpdd.intel.com
 - **`shine`** http://lustre-shine.sourceforge.net/
 
-### mpi-families:
+### MPI Runtime Families:
 - **`Intel MPI compatability package`** https://github.com/openhpc/ohpc
 - **`mpich`** http://www.mpich.org
 - **`mvapich2`** http://mvapich.cse.ohio-state.edu/overview/mvapich2
 - **`openmpi`** http://www.open-mpi.org
 
-### parallel-libs:
+### Parallel Libraries:
 - **`boost`** http://www.boost.org
 - **`fftw`** http://www.fftw.org
 - **`hypre`** http://www.llnl.gov/casc/hypre
@@ -66,7 +66,7 @@ This page summarizes the packaged components available in the latest OpenHPC rel
 - **`superlu_dist`** http://crd-legacy.lbl.gov/~xiaoye/SuperLU
 - **`trilinos`** http://trilinos.sandia.gov/index.html
 
-### perf-tools:
+### Performance Tools:
 - **`imb`** https://software.intel.com/en-us/articles/intel-mpi-benchmarks
 - **`mpiP`** http://mpip.sourceforge.net
 - **`papi`** http://icl.cs.utk.edu/papi
@@ -75,19 +75,19 @@ This page summarizes the packaged components available in the latest OpenHPC rel
 - **`scorep`** http://www.vi-hps.org/projects/score-p
 - **`tau`** http://www.cs.uoregon.edu/research/tau/home.php
 
-### provisioning:
+### Provisioning Tools:
 - **`warewulf`** http://warewulf.lbl.gov
 
-### rms:
+### Resource Mangement:
 - **`munge`** http://dun.github.io/munge
 - **`PBSPro`** https://github.com/pbspro/pbspro
 - **`slurm`** http://slurm.schedmd.com
 
-### runtimes:
+### Runtimes:
 - **`ocr`** https://xstack.exascale-tech.com/wiki
 - **`singularity`** http://singularity.lbl.gov
 
-### serial-libs:
+### Serial Libraries:
 - **`gsl`** http://www.gnu.org/software/gsl
 - **`metis`** http://glaros.dtc.umn.edu/gkhome/metis/metis/overview
 - **`openblas`** http://www.openblas.net
