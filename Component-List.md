@@ -76,13 +76,7 @@ This page summarizes the packaged components available in the latest OpenHPC rel
 - **`tau`** http://www.cs.uoregon.edu/research/tau/home.php
 
 ### provisioning:
-- **`warewulf-cluster-node`** http://warewulf.lbl.gov
-- **`warewulf-cluster`** http://warewulf.lbl.gov
-- **`warewulf-common`** http://warewulf.lbl.gov
-- **`warewulf-ipmi`** http://warewulf.lbl.gov
-- **`warewulf-provision`** http://warewulf.lbl.gov
-- **`warewulf-provision-server`** http://warewulf.lbl.gov
-- **`warewulf-vnfs`** http://warewulf.lbl.gov
+- **`warewulf`** http://warewulf.lbl.gov
 
 ### rms:
 - **`munge`** http://dun.github.io/munge
