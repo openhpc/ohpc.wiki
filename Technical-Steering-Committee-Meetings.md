@@ -1,4 +1,6 @@
-
+# NOTE:
+* OpenHPC will be at PEARC'17. Register for the [OpenHPC Tutorial](http://sched.co/AQ3J) on Monday, July 10 • 9:00am - 12:30pm
+* The OpenHPC TSC will be on a meeting break until July 25. 
 
 ***
 The Technical Steering Committee (TSC) for OpenHPC meets **every Tuesday at 8am Pacific.** To stay up-to-date, subscribe to the TSC [mailing list](https://lists.openhpc.community/mailman/listinfo/openhpc-tsc). 
