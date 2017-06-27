@@ -1,5 +1,5 @@
 # NOTE:
-* OpenHPC will be at PEARC'17. Register for the [OpenHPC Tutorial](http://sched.co/AQ3J) on Monday, July 10 • 9:00am - 12:30pm
+* OpenHPC will be at PEARC'17. [Register](https://www.pearc17.pearc.org/registration) for the [OpenHPC Tutorial](http://sched.co/AQ3J) on Monday, July 10 • 9:00am - 12:30pm
 * The OpenHPC TSC will be on a meeting break until July 25. 
 
 ***
