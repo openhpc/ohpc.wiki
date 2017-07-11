@@ -18,9 +18,9 @@ This page houses papers/presentations related to OpenHPC.
 * [ISC 2016 - BoF Session](http://www.isc-hpc.com/isc16_ap/sessiondetails.htm?t=session&o=367&a=select) [06/22/2016]
   * OpenHPC Birds of a Feather Session - [\[slides\]](https://github.com/openhpc/ohpc/files/358034/OpenHPC-ISC-2016-BoF.pdf)
 * [FOSDEM 2016](https://fosdem.org/2016/schedule/event/hpc_bigdata_openhpc/) [01/31/2016]
- * OpenHPC: Community Building Blocks for HPC Systems - [\[slides\]](https://github.com/openhpc/ohpc/files/146753/OpenHPC-Overview-fosdem16.pdf) [\[video\]](http://video.fosdem.org/2016/aw1126/openhpc-community-building-blocks-for-hpc-systems.mp4)
+  * OpenHPC: Community Building Blocks for HPC Systems - [\[slides\]](https://github.com/openhpc/ohpc/files/146753/OpenHPC-Overview-fosdem16.pdf) [\[video\]](http://video.fosdem.org/2016/aw1126/openhpc-community-building-blocks-for-hpc-systems.mp4)
 
  ***
 ### Tutorials
 * [PEARC17](https://www.pearc17.pearc.org/) [07/11/2017]
- * Getting Started with OpenHPC - [\[slides\]](https://goo.gl/NyiDmr)
+  * Getting Started with OpenHPC - [\[slides\]](https://goo.gl/NyiDmr)
