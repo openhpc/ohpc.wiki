@@ -11,6 +11,8 @@ This page houses papers/presentations related to OpenHPC.
 ### Presentations
 * [ISC 2017 - BoF Session](http://isc-hpc.com/isc17_ap/sessiondetails.htm?t=session&o=445&a=select&ra=index) [06/20/2017]
   * OpenHPC Birds of a Feather Session - [\[slides\]](https://github.com/openhpc/ohpc/files/1105418/openhpc-isc17-bof.pdf)
+* [HPCKP 2017 - Talk](http://hpckp.org/index.php/conference/2017/177-the-openhpc-guide-for-the-overwhelmed-sysadmin) [06/15/2017]
+  * The OpenHPC guide for the Overwhelmed Sysadmin - [\[slides\]](http://slides.com/adgdt/deck#/) [\[video\]](https://www.youtube.com/watch?v=P08aEZ8MiBw)
 * [SC16 Birds of a Feather](http://sc16.supercomputing.org/presentation/?id=bof145&sess=sess349) [11/16/2016]
   * OpenHPC Birds of a Feather Session - [\[slides\]](https://github.com/openhpc/ohpc/files/596158/SC16-BoF-OpenHPC-overview.pdf)
 * [MVAPICH User Group Meeting](http://mug.mvapich.cse.ohio-state.edu) [08/17/2016]
