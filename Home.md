@@ -5,4 +5,4 @@ Welcome to the OpenHPC wiki.
 * [[Component Suggestions?|Component Suggestions]]
 * [[Papers and Presentations]]
 * [[Release History and Roadmap]] 
-* [[ARM Tech Preview-1.3.1]]
+* [[ARM Tech Preview-(1.3.1)]]
