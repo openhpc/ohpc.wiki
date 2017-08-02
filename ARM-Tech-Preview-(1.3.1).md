@@ -1,5 +1,3 @@
-_THIS IS A DRAFT IN PROGRESS_
-
 # Introduction
 This area houses the latest info/tips regarding the ARM tech preview included in the OpenHPC 1.3.1 release (June 2017).
 The provided packages are targeted at 64-bit server platforms, however it is being released as a _Tech Preview_ initially as there are some known issues around provisioning and a subset of development libraries when exercised on the target OS distributions versions and tested hardware platforms.
