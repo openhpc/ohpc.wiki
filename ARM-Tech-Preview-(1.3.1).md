@@ -5,6 +5,7 @@ The provided packages are targeted at 64-bit server platforms, however it is bei
 The information on this page is intended to supplement the `aarch64` OpenHPC Installation Guides for SLES-12-SP2 and CentOS-7.3. In particular, the provisioning steps outlined with Warewulf (most of the steps in sections 4.3 thru 4.9) are not directly usable without additional modification to the PXE boot configuration.
 
 # Known Package Issues
+* `*-intel-* , *-impi-* , *-mvapich2-* are not supported.  The first two are intel proprietary and the third is only configured for intel NIC solutions.  These account for 121 of the packages differences between aarch64 and x86_64.
 * **GSL**: a small subset of tests performed with the GSL library failed precision releated tests. This is currently attributed to the fact that the tests included in GSL are tuned for x86 which does 80-bit extended precision.
 * **PAPI**: hardware counter availability may not be available depending on the underlying ARM platform.
 * **MPI**: available hardware for this Tech Preview release was ethernet only. The available MPI stacks reflect this test environment.  Mellanox infiniband stacks do work, but have to be installed by hand at this time.
