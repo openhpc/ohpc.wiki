@@ -9,20 +9,19 @@ The information on this page is intended to supplement the `aarch64` OpenHPC Ins
 # Known Package Issues
 * **GSL**: a small subset of tests performed with the GSL library failed precision releated tests. This is currently attributed to the fact that the tests included in GSL are tuned for x86 which does 80-bit extended precision.
 * **PAPI**: hardware counter availability may not be available depending on the underlying ARM platform.
-* **MPI**: available hardware for this Tech Preview release was ethernet only. The available MPI stacks reflect this test environment.
+* **MPI**: available hardware for this Tech Preview release was ethernet only. The available MPI stacks reflect this test environment.  Mellanox infiniband stacks do work, but have to be installed by hand at this time.
 * **mpiP**: appears to have trouble collecting certain information in certain scenarios causing it to fail integration tests
-* **Nagios** and **Ganglia**: don't work on SLES-12-SP1 due to missing PHP5 dependencies
 * **Warewulf**: the ARM Standard Base Boot Requirements and Standard Base System Architecture requires specific UEFI support during the boot process which doesn't seem to be compatible with the way warewulf currently provisions worker nodes.  There is a work-around, but it requires some manual intervention during installation and deployment of the nodes.
 
 # Distro Notes
 
 ## SLES 12 SP2
 
-* network drivers for different platforms (usb, thunderx, etc.)
+* Need to add network drivers during bootstrap for different platforms (usb, thunderx, etc.)
 
 ## CentOS 7.3
 
-
+* Need to add network drivers during bootstrap for different platforms (usb, thunderx, etc.)
 
 # Package Notes
 
@@ -43,27 +42,19 @@ The other thing to note is that while the ARM Architecture specifies a core set 
 
 ## Lustre
 
-Lustre client support has been available for a while on both the 32-bit and 64-bit ARM platforms.  However, since different ARM platforms require different kernels than the standard ones found in the SLES-12-SP1 and CentOS-7.2 distributions we couldn't easily build a lustre that would work for specific platform configurations.  As better ARM support is added to commercial distributions (like the support now in SLES-12-SP2), this will become easier.  For now, you'll have to build your own kernel if you want lustre support.
-
-## Hypre & Superlu_dist
-
-While both of these libraries build, we discovered anomalies during testing that we have not yet been able to resolve.  Once we have a workaround we will include it here.
+Lustre client support has been available for a while on both the 32-bit and 64-bit ARM platforms.  However, since different ARM platforms require different kernels than the standard ones found in the CentOS-7.3 distributions we couldn't easily build a lustre that would work for specific platform configurations.  For now on CentOS-7.3, you'll have to build your own kernel if you want lustre support.
 
 ## MVAPICH2
 
 MVAPICH packages compiled but we did not have InfiniBand hardware support in our testbeds at the time of these release to validate the packages and/or any instructions relating to them.  We are working with platform vendors to acquire sufficient hardware to test this in the future.  If you have working InfiniBand support on your ARM platform you may be able to get existing libraries to work on your own.
 
-## Nagios & Ganglia
-
-SLES 12 SP1 did not contain PHP5 packages which were required for Nagios and Ganglia, CentOS-7.2 works fine.  You may be able to work around this by building PHP5 yourself, or finding a compatible PHP5 package that can be installed on SLES 12 SP1.
-
 ## Warewulf Provisioning
 
-Network booting is a bit different on ARM platforms - ARM servers all must use UEFI firmware, so in order to network boot them at the moment you must netboot a GRUB2 EFI netboot image which then tftpboots kernel and RAMFS from the server.  It is also important to remember that current ARM servers may use a different kernel than the one provided by a distribution.  The best chance of success is to use the kernel and modules that come installed on the server and use those for network booting with a warewulf created ramdisk.  Basic PXE boot instructions can be found on the Linaro website: https://wiki.linaro.org/LEG/Engineering/Kernel/UEFI/UEFI_Network_Booting .  However, the Linaro instructions are specific to running on ARM emulators, specific instructions for the OpenHPC test platforms follow:
+Network booting is a bit different on ARM platforms - ARM servers all must use UEFI firmware, so in order to network boot them at the moment you must netboot a GRUB2 EFI netboot image which then tftpboots kernel and RAMFS from the server.  It is also important to remember that current ARM servers may use a different kernel than the one provided by a distribution.  
 
-### Kernel and Drivers
+We are resolving these issues within the warewulf community and expect it to be fixed in the next major release as they move to the more portable iPXE over syslinux.
 
-TODO: New description here
+The best chance of success is to use the kernel and modules that come installed on the server and use those for network booting with a warewulf created ramdisk.  Basic PXE boot instructions can be found on the Linaro website: https://wiki.linaro.org/LEG/Engineering/Kernel/UEFI/UEFI_Network_Booting .  However, the Linaro instructions are specific to running on ARM emulators, specific instructions for the OpenHPC test platforms follow:
 
 ### Obtain a net bootable grub2 instance & configure 
 
