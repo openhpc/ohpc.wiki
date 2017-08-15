@@ -30,7 +30,7 @@ _Current members of the OpenHPC TSC are as follows_:
 * Cyrus Proctor, Texas Advanced Computing Center (Maintainer)
 * Adrian Reber, Red Hat (Maintainer)
 * Joseph Stanfield, Dell (Maintainer)
-* Karl W. Schulz, Intel (Testing Coordinator)
+* Karl W. Schulz, Intel (Project Leader, Testing Coordinator)
 * Jeff Schutkoske, Cray (Component Development Representative)
 * Derek Simmel, Pittsburgh Supercomputing Center (End-User/Site Representative)
 * Scott Suchyta, Altair (Maintainer)
