@@ -6,9 +6,9 @@ The information on this page is intended to supplement the `aarch64` OpenHPC Ins
 
 # Known Package Issues
 * `*-intel-* , *-impi-* , *-mvapich2-* are not supported.  The first two are intel proprietary and the third is only configured for intel NIC solutions.  These account for 121 of the packages differences between aarch64 and x86_64.
-* **GSL**: a small subset of tests performed with the GSL library failed precision releated tests. This is currently attributed to the fact that the tests included in GSL are tuned for x86 which does 80-bit extended precision.
+* **GSL**: a small subset of tests performed with the GSL library failed precision related tests. This is currently attributed to the fact that the tests included in GSL are tuned for x86 which does 80-bit extended precision.
 * **PAPI**: hardware counter availability may not be available depending on the underlying ARM platform.
-* **MPI**: available hardware for this Tech Preview release was ethernet only. The available MPI stacks reflect this test environment.  Mellanox infiniband stacks do work, but have to be installed by hand at this time.
+* **MPI**: available hardware for this Tech Preview release was ethernet only. The available MPI stacks reflect this test environment.  Mellanox InfiniBand stacks do work, but have to be installed by hand at this time.
 * **mpiP**: appears to have trouble collecting certain information in certain scenarios causing it to fail integration tests
 * **Warewulf**: the ARM Standard Base Boot Requirements and Standard Base System Architecture requires specific UEFI support during the boot process which doesn't seem to be compatible with the way warewulf currently provisions worker nodes.  There is a work-around, but it requires some manual intervention during installation and deployment of the nodes.
 

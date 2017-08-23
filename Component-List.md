@@ -20,7 +20,7 @@ This page summarizes the packaged components available in the latest OpenHPC rel
 
 ### Compiler Families:
 - **`Gnu Compiler Suite`** http://gcc.gnu.org
-- **`Intel Compiler compatability package`** https://github.com/openhpc/ohpc
+- **`Intel Compiler compatibility package`** https://github.com/openhpc/ohpc
 
 ### Development Tools:
 - **`autoconf`** http://www.gnu.org/software/autoconf
@@ -52,7 +52,7 @@ This page summarizes the packaged components available in the latest OpenHPC rel
 - **`shine`** http://lustre-shine.sourceforge.net/
 
 ### MPI Runtime Families:
-- **`Intel MPI compatability package`** https://github.com/openhpc/ohpc
+- **`Intel MPI compatibility package`** https://github.com/openhpc/ohpc
 - **`mpich`** http://www.mpich.org
 - **`mvapich2`** http://mvapich.cse.ohio-state.edu/overview/mvapich2
 - **`openmpi`** http://www.open-mpi.org
@@ -78,7 +78,7 @@ This page summarizes the packaged components available in the latest OpenHPC rel
 ### Provisioning Tools:
 - **`warewulf`** http://warewulf.lbl.gov
 
-### Resource Mangement:
+### Resource Management:
 - **`munge`** http://dun.github.io/munge
 - **`PBSPro`** https://github.com/pbspro/pbspro
 - **`slurm`** http://slurm.schedmd.com

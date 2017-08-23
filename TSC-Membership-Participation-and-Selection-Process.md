@@ -8,7 +8,7 @@ The OpenHPC [Technical Steering Committee](https://github.com/openhpc/ohpc/wiki/
 
 **Nomination**: TSC candidates may either self-nominate or be nominated by others from within the community. When a candidate is not self-nominated, the current project leader must contact the nominee prior to the voting process in order confirm interest and willingness to serve on the TSC. All nominees are asked to provide a current CV for dissemination among voting members and to highlight potential conflicts of interest.
 
-**Term Limi**t: There are no hard term-limits imposed on TSC membership. However, voting members should seek to promote diversity in representation from new members and a range of organizations while also maintaining sufficient TSC institutional carry-over.
+**Term Limit**: There are no hard term-limits imposed on TSC membership. However, voting members should seek to promote diversity in representation from new members and a range of organizations while also maintaining sufficient TSC institutional carry-over.
  
 **Min/Max # of members**: There is no set maximum target. During each annual voting cycle, voting members will set a target minimum number of TSC members for the upcoming year and desired areas of expertise. There is no set maximum (or minimum) number of members allowed from a given institution.  
 
@@ -21,7 +21,7 @@ The OpenHPC [Technical Steering Committee](https://github.com/openhpc/ohpc/wiki/
 **Participation Expectations**: the OpenHPC community at large benefits tremendously from the experience and diverse backgrounds of the individuals comprising the TSC. Consequently, TSC members are expected to attend and engage in the majority of scheduled TSC meeting events and respond in a timely fashion via electronic communication channels. TSC members are expected to act respectfully with each other and community participants.
 Voting: The election process for TSC members shall be completed during the month prior to beginning a new term. All current TSC members are eligible to participate in the voting process for the next TSC term and will receive CVs for nominees. 
  
-TSC voting procedures follow the rules set forth in the OpenHPC [Charter](http://www.openhpc.community/about-us/openhpc-charter/) (Sec. 6). For TSC elections, voting members will cast yeah/neah/abstain votes for each proposed nominee.
+TSC voting procedures follow the rules set forth in the OpenHPC [Charter](http://www.openhpc.community/about-us/openhpc-charter/) (Sec. 6). For TSC elections, voting members will cast yea/nay/abstain votes for each proposed nominee.
  
 
 In the event that the target minimum number of TSC members is not achieved based on initial selection, the current TSC must reconvene to determine a mechanism to achieve the desired minimum or approve proceeding as is. 
