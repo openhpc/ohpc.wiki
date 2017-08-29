@@ -47,6 +47,7 @@ This page summarizes the packaged components available in the latest OpenHPC rel
 - **`netcdf-cxx`** http://www.unidata.ucar.edu/software/netcdf
 - **`netcdf-fortran`** http://www.unidata.ucar.edu/software/netcdf
 - **`netcdf`** http://www.unidata.ucar.edu/software/netcdf
+- **`pnetcdf`** http://cucis.ece.northwestern.edu/projects/PnetCDF
 - **`phdf5`** http://www.hdfgroup.org/HDF5
 
 ### Lustre packages:
