@@ -21,6 +21,7 @@ This page summarizes the packaged components available in the latest OpenHPC rel
 ### Compiler Families:
 - **`Gnu Compiler Suite`** http://gcc.gnu.org
 - **`Intel Compiler compatibility package`** https://github.com/openhpc/ohpc
+- **`LLVM Compiler Suite`** http://llvm.org
 
 ### Development Tools:
 - **`autoconf`** http://www.gnu.org/software/autoconf
@@ -63,6 +64,8 @@ This page summarizes the packaged components available in the latest OpenHPC rel
 - **`hypre`** http://www.llnl.gov/casc/hypre
 - **`mumps`** http://mumps.enseeiht.fr
 - **`petsc`** http://www.mcs.anl.gov/petsc
+- **`scotch`** http://www.labri.fr/perso/pelegrin/scotch
+- **`slepc`** http://slepc.upv.es/
 - **`superlu_dist`** http://crd-legacy.lbl.gov/~xiaoye/SuperLU
 - **`trilinos`** http://trilinos.sandia.gov/index.html
 
@@ -91,4 +94,5 @@ This page summarizes the packaged components available in the latest OpenHPC rel
 - **`gsl`** http://www.gnu.org/software/gsl
 - **`metis`** http://glaros.dtc.umn.edu/gkhome/metis/metis/overview
 - **`openblas`** http://www.openblas.net
+- **`plasma`** https://bitbucket.org/icl/plasma
 - **`superlu`** http://crd.lbl.gov/~xiaoye/SuperLU
