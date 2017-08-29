@@ -12,7 +12,7 @@ The TSC includes a variety of roles intended to help organize the work effort an
 ![TSC Overview](https://github.com/openhpc/ohpc/blob/master/misc/images/openhpc-tsc-overview.png)
 
 ***
-_Current members of the OpenHPC TSC are as follows_:
+_Current members of the 2017-2018 OpenHPC TSC are as follows_:
 
 * Reese Baird, Intel (Maintainer)
 * David Brayford, LRZ (Maintainer)
