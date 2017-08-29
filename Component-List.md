@@ -26,6 +26,7 @@ This page summarizes the packaged components available in the latest OpenHPC rel
 ### Development Tools:
 - **`autoconf`** http://www.gnu.org/software/autoconf
 - **`automake`** http://www.gnu.org/software/automake
+- **`cmake`** http://cmake.org
 - **`EasyBuild`** http://hpcugent.github.com/easybuild
 - **`hwloc`** http://www.open-mpi.org/projects/hwloc
 - **`libtool`** http://www.gnu.org/software/libtool
