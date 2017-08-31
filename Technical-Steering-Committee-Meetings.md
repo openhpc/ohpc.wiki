@@ -10,7 +10,7 @@ The rules establishing the proceedings of the TSC can be found [[here](http://bi
 The roster of roles and individuals granted voting rights for the OpenHPC TSC can be found [[here](http://bit.ly/OpenHPCVotingRoster)].
 
 ***
-* Aug. 29, 2017 Meeting: [PDF] (http://www.openhpc.community/wp-content/uploads/OpenHPC-TSC-General-Meeting-20170829.pdf)
+* Aug. 29, 2017 Meeting: [PDF](http://www.openhpc.community/wp-content/uploads/OpenHPC-TSC-General-Meeting-20170829.pdf)
 * May 9, 2017 Meeting: [PDF](http://www.openhpc.community/wp-content/uploads/OpenHPC-TSC-General-Meeting-20170509.pdf)
 * May 3, 2017 Meeting: _Meeting canceled_
 * April 25, 2017 Meeting: [PDF](http://www.openhpc.community/wp-content/uploads/OpenHPC-TSC-Regular-Meeting-20170425.pdf)
