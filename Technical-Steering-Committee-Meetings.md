@@ -1,5 +1,5 @@
 # NOTE:
-* OpenHPC will be at PEARC'17. [Register](https://www.pearc17.pearc.org/registration) for the [OpenHPC Tutorial](http://sched.co/AQ3J) on Monday, July 10 • 9:00am - 12:30pm
+
 
 
 ***
@@ -11,6 +11,7 @@ The roster of roles and individuals granted voting rights for the OpenHPC TSC ca
 
 ***
 * Aug. 29, 2017 Meeting: [PDF](http://www.openhpc.community/wp-content/uploads/OpenHPC-TSC-General-Meeting-20170829.pdf)
+
 * May 9, 2017 Meeting: [PDF](http://www.openhpc.community/wp-content/uploads/OpenHPC-TSC-General-Meeting-20170509.pdf)
 * May 3, 2017 Meeting: _Meeting canceled_
 * April 25, 2017 Meeting: [PDF](http://www.openhpc.community/wp-content/uploads/OpenHPC-TSC-Regular-Meeting-20170425.pdf)
