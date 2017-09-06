@@ -9,6 +9,8 @@ This page houses papers/presentations related to OpenHPC.
 
 ***
 ### Presentations
+* [MVAPICH User Group Meeting](http://mug.mvapich.cse.ohio-state.edu) [08/16/2017]
+  * OpenHPC: Project Overview and Updates - [\[video\]](https://www.youtube.com/watch?v=R9AhAGEePvM)
 * [ISC 2017 - BoF Session](http://isc-hpc.com/isc17_ap/sessiondetails.htm?t=session&o=445&a=select&ra=index) [06/20/2017]
   * OpenHPC Birds of a Feather Session - [\[slides\]](https://github.com/openhpc/ohpc/files/1105418/openhpc-isc17-bof.pdf)
 * [HPCKP 2017](http://hpckp.org/index.php/conference/2017/177-the-openhpc-guide-for-the-overwhelmed-sysadmin) [06/15/2017]
