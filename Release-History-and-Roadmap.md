@@ -4,7 +4,6 @@ The table below highlights expected future releases that are currently on the ne
 
 | Release | Target Release Date | Expectations
 | :----:  | :----: | :---- |
-| [1.3.2](https://github.com/openhpc/ohpc/milestone/10) | August 2017 | New component additions and version upgrades.
 | 1.3.3 | November 2017 | New component additions and version upgrades.
 
 #### Previous Releases
