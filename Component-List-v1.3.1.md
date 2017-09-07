@@ -46,6 +46,7 @@ This page summarizes the packaged components available in the OpenHPC repository
 - **`netcdf-fortran`** http://www.unidata.ucar.edu/software/netcdf
 - **`netcdf`** http://www.unidata.ucar.edu/software/netcdf
 - **`phdf5`** http://www.hdfgroup.org/HDF5
+- **`sionlib`** http://http://www.fz-juelich.de/ias/jsc/EN/Expertise/Support/Software/SIONlib/_node.html
 
 ### Lustre packages:
 - **`lustre-client`** https://wiki.hpdd.intel.com
