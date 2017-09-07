@@ -7,6 +7,7 @@ This page summarizes the packaged components available in the OpenHPC repository
 - **`examples`** https://github.com/openhpc/ohpc
 - **`ganglia`** http://ganglia.sourceforge.net
 - **`genders`** https://github.com/chaos/genders
+- **`lmod-defaults`** https://github.com/openhpc/ohpc
 - **`lmod`** https://github.com/TACC/Lmod
 - **`losf`** https://github.com/hpcsi/losf
 - **`mrsh`** https://github.com/chaos/genders
