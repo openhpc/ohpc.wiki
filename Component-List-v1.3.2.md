@@ -32,7 +32,6 @@ This page summarizes the packaged components available in the OpenHPC repository
 - **`libtool`** http://www.gnu.org/software/libtool
 - **`numpy`** http://sourceforge.net/projects/numpy
 - **`scipy`** http://www.scipy.org
-- **`R`** http://www.r-project.org
 - **`spack`** https://github.com/LLNL/spack
 - **`valgrind`** http://www.valgrind.org
 
@@ -49,6 +48,7 @@ This page summarizes the packaged components available in the OpenHPC repository
 - **`netcdf`** http://www.unidata.ucar.edu/software/netcdf
 - **`pnetcdf`** http://cucis.ece.northwestern.edu/projects/PnetCDF
 - **`phdf5`** http://www.hdfgroup.org/HDF5
+- **`sionlib`** http://http://www.fz-juelich.de/ias/jsc/EN/Expertise/Support/Software/SIONlib/_node.html
 
 ### Lustre packages:
 - **`lustre-client`** https://wiki.hpdd.intel.com
@@ -97,4 +97,5 @@ This page summarizes the packaged components available in the OpenHPC repository
 - **`metis`** http://glaros.dtc.umn.edu/gkhome/metis/metis/overview
 - **`openblas`** http://www.openblas.net
 - **`plasma`** https://bitbucket.org/icl/plasma
+- **`R`** http://www.r-project.org
 - **`superlu`** http://crd.lbl.gov/~xiaoye/SuperLU
