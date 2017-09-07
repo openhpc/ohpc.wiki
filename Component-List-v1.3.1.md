@@ -7,11 +7,12 @@ This page summarizes the packaged components available in the OpenHPC repository
 - **`examples`** https://github.com/openhpc/ohpc
 - **`ganglia`** http://ganglia.sourceforge.net
 - **`genders`** https://github.com/chaos/genders
+- **`lmod-defaults`** https://github.com/openhpc/ohpc
 - **`lmod`** https://github.com/TACC/Lmod
 - **`losf`** https://github.com/hpcsi/losf
 - **`mrsh`** https://github.com/chaos/genders
-- **`nagios`** http://www.nagios.org
 - **`nagios-plugins`** https://www.nagios-plugins.org
+- **`nagios`** http://www.nagios.org
 - **`ndoutils`** http://www.nagios.org/download/addons
 - **`nrpe`** http://www.nagios.org
 - **`pdsh`** http://sourceforge.net/projects/pdsh
@@ -20,17 +21,16 @@ This page summarizes the packaged components available in the OpenHPC repository
 
 ### Compiler Families:
 - **`Gnu Compiler Suite`** http://gcc.gnu.org
-- **`Intel Compiler compatibility package`** https://github.com/openhpc/ohpc
+- **`Intel Compiler Compatibility Package`** https://github.com/openhpc/ohpc
 
 ### Development Tools:
-- **`autoconf`** http://www.gnu.org/software/autoconf
-- **`automake`** http://www.gnu.org/software/automake
 - **`EasyBuild`** http://hpcugent.github.com/easybuild
+- **`automake`** http://www.gnu.org/software/automake
+- **`autoconf`** http://www.gnu.org/software/autoconf
 - **`hwloc`** http://www.open-mpi.org/projects/hwloc
 - **`libtool`** http://www.gnu.org/software/libtool
-- **`numpy`** http://sourceforge.net/projects/numpy
-- **`scipy`** http://www.scipy.org
-- **`R`** http://www.r-project.org
+- **`python-scipy`** http://www.scipy.org
+- **`python-numpy`** http://sourceforge.net/projects/numpy
 - **`spack`** https://github.com/LLNL/spack
 - **`valgrind`** http://www.valgrind.org
 
@@ -43,17 +43,17 @@ This page summarizes the packaged components available in the OpenHPC repository
 - **`adios`** http://www.olcf.ornl.gov/center-projects/adios
 - **`hdf5`** http://www.hdfgroup.org/HDF5
 - **`netcdf-cxx`** http://www.unidata.ucar.edu/software/netcdf
-- **`netcdf-fortran`** http://www.unidata.ucar.edu/software/netcdf
 - **`netcdf`** http://www.unidata.ucar.edu/software/netcdf
+- **`netcdf-fortran`** http://www.unidata.ucar.edu/software/netcdf
 - **`phdf5`** http://www.hdfgroup.org/HDF5
-- **`sionlib`** http://http://www.fz-juelich.de/ias/jsc/EN/Expertise/Support/Software/SIONlib/_node.html
+- **`sionlib`** http://www.fz-juelich.de/ias/jsc/EN/Expertise/Support/Software/SIONlib/_node.html
 
 ### Lustre packages:
 - **`lustre-client`** https://wiki.hpdd.intel.com
-- **`shine`** http://lustre-shine.sourceforge.net/
+- **`shine`** http://lustre-shine.sourceforge.net
 
 ### MPI Runtime Families:
-- **`Intel MPI compatibility package`** https://github.com/openhpc/ohpc
+- **`Intel MPI Compatibility Package`** https://github.com/openhpc/ohpc
 - **`mpich`** http://www.mpich.org
 - **`mvapich2`** http://mvapich.cse.ohio-state.edu/overview/mvapich2
 - **`openmpi`** http://www.open-mpi.org
@@ -89,7 +89,9 @@ This page summarizes the packaged components available in the OpenHPC repository
 - **`singularity`** http://singularity.lbl.gov
 
 ### Serial Libraries:
+- **`R`** http://www.r-project.org
 - **`gsl`** http://www.gnu.org/software/gsl
 - **`metis`** http://glaros.dtc.umn.edu/gkhome/metis/metis/overview
 - **`openblas`** http://www.openblas.net
 - **`superlu`** http://crd.lbl.gov/~xiaoye/SuperLU
+ 
