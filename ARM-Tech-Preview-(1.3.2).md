@@ -1,5 +1,5 @@
 # Introduction
-This area houses the latest info/tips regarding the ARM tech preview included in the OpenHPC 1.3.1 release (June 2017).
+This area houses the latest info/tips regarding the ARM tech preview included in the OpenHPC 1.3.2 release (August 2017).
 The provided packages are targeted at 64-bit server platforms, however it is being released as a _Tech Preview_ initially as there are some known issues around provisioning and a subset of development libraries when exercised on the target OS distributions versions and tested hardware platforms.
 
 The information on this page is intended to supplement the `aarch64` OpenHPC Installation Guides for SLES-12-SP2 and CentOS-7.3. In particular, the provisioning steps outlined with Warewulf (most of the steps in sections 4.3 thru 4.9) are not directly usable without additional modification to the PXE boot configuration.
