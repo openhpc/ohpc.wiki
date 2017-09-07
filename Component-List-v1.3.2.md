@@ -9,7 +9,7 @@ This page summarizes the packaged components available in the OpenHPC repository
 - **`genders`** https://github.com/chaos/genders
 - **`lmod`** https://github.com/TACC/Lmod
 - **`losf`** https://github.com/hpcsi/losf
-- **`mrsh`** None
+- **`mrsh`** https://github.com/chaos/genders
 - **`nagios-plugins`** https://www.nagios-plugins.org
 - **`nagios`** http://www.nagios.org
 - **`ndoutils`** http://www.nagios.org/download/addons
