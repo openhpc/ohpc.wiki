@@ -4,8 +4,8 @@
 The Technical Steering Committee (TSC) for OpenHPC meets **every Tuesday at 8am Pacific.** To stay up-to-date, subscribe to the TSC [mailing list](https://lists.openhpc.community/mailman/listinfo/openhpc-tsc). 
 
 Call details are here: [TSC Weekly Meeting Call Info](https://github.com/openhpc/ohpc/wiki/TSC-Weekly-Meeting-Call-Info).
-The rules establishing the proceedings of the TSC can be found [here](http://bit.ly/ohpctsccharter). These rules are established in the charter of the OpenHPC.
-The roster of roles and individuals granted voting rights for the OpenHPC TSC can be found on the [Governance Overview](http://bit.ly/OpenHPCVotingRoster) page.
+The rules establishing the proceedings of the TSC can be found [here](http://openhpc.community/about-us/openhpc-charter/). These rules are established in the charter of the OpenHPC.
+The roster of roles and individuals granted voting rights for the OpenHPC TSC can be found on the [Governance Overview](https://github.com/openhpc/ohpc/wiki/Governance-Overview) page.
 
 ***
 * Aug. 29, 2017 Meeting: [PDF](http://www.openhpc.community/wp-content/uploads/OpenHPC-TSC-General-Meeting-20170829.pdf)
