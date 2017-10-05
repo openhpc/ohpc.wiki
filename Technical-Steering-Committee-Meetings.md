@@ -10,8 +10,8 @@ The roster of roles and individuals granted voting rights for the OpenHPC TSC ca
 ***
 * Oct. 03, 2017 Meeting: _Meeting canceled_ Component review
 * Sept. 26, 2017 Meeting: [PDF](http://www.openhpc.community/wp-content/uploads/OpenHPC-TSC-General-Meeting-20170926.pdf)
-* Sept. 19, 2017 Meeting: [PDF](http://www.openhpc.community/wp-content/uploads/OpenHPC-TSC-General-Meeting-20170919.pdf)
-* Sept. 12, 2017 Meeting: _Meeting canceled_ 
+* Sept. 19, 2017 Meeting: _Meeting canceled_
+* Sept. 12, 2017 Meeting: [PDF](http://www.openhpc.community/wp-content/uploads/OpenHPC-TSC-General-Meeting-20170912.pdf)
 * Sept. 05, 2017 Meeting: [PDF](http://www.openhpc.community/wp-content/uploads/OpenHPC-TSC-General-Meeting-20170905.pdf)
 * Aug. 29, 2017 Meeting: [PDF](http://www.openhpc.community/wp-content/uploads/OpenHPC-TSC-General-Meeting-20170829.pdf)
 * May 9, 2017 Meeting: [PDF](http://www.openhpc.community/wp-content/uploads/OpenHPC-TSC-General-Meeting-20170509.pdf)
