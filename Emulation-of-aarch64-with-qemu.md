@@ -16,7 +16,7 @@ Build rootfs image (default root pw is centos)
 7. sync
 8. cp ./root/boot/vmlinuz-4.11.0-22.el7a.aarch64 .
 9. cp ./root/boot/initramfs-4.11.0-22.el7a.aarch64.img .
-10.~/$ sudo umount ./root
+10. ~/$ sudo umount ./root
 
 Launch qemu
 1. ./aarch64-softmmu/qemu-system-aarch64 -M virt -m 2048 -cpu cortex-a53 \
