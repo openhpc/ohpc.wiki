@@ -27,5 +27,5 @@ Launch qemu
     -drive if=none,file=centos_rootfs.ext4,format=raw,id=vda \
     -device virtio-blk-pci,drive=vda \
     -append "root=/dev/vda rw roottype=ext4" \
-    -nographical
+    -nographic
 ```
