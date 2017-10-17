@@ -15,5 +15,3 @@
 [Governance Overview](https://github.com/openhpc/ohpc/wiki/Governance-Overview)
 
 [Technical Steering Committee Meeting Notes](https://github.com/openhpc/ohpc/wiki/Technical-Steering-Committee-Meetings)
-
-[[Emulation of aarch64 with qemu]]
