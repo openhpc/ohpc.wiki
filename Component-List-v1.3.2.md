@@ -61,7 +61,7 @@ This page summarizes the packaged components available in the OpenHPC repository
 - **`mvapich2`** http://mvapich.cse.ohio-state.edu/overview/mvapich2
 - **`openmpi`** http://www.open-mpi.org
 
-### Parallel Libraries:
+### Parallel (MPI) Libraries:
 - **`boost`** http://www.boost.org
 - **`fftw`** http://www.fftw.org
 - **`hypre`** http://www.llnl.gov/casc/hypre
@@ -93,7 +93,7 @@ This page summarizes the packaged components available in the OpenHPC repository
 - **`ocr`** https://xstack.exascale-tech.com/wiki
 - **`singularity`** http://singularity.lbl.gov
 
-### Serial Libraries:
+### Serial/Threaded Libraries:
 - **`R`** http://www.r-project.org
 - **`gsl`** http://www.gnu.org/software/gsl
 - **`metis`** http://glaros.dtc.umn.edu/gkhome/metis/metis/overview
