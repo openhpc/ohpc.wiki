@@ -10,7 +10,7 @@ This page houses papers/presentations related to OpenHPC.
 ***
 ### Presentations
 * [SC17 Birds of a Feather](http://sc17.supercomputing.org/presentation/?id=bof131&sess=sess373) [11/16/2017]
-  * OpenHPC Birds of a Feather Session - [\[slides\]](https://github.com/openhpc/ohpc/files/1479095/2017-OpenHPC-BoF-Session.pdf)
+  * OpenHPC Birds of a Feather Session - [\[slides\]](https://github.com/openhpc/ohpc/files/1479463/2017-OpenHPC-BoF-Session.pdf)
 * [MVAPICH User Group Meeting](http://mug.mvapich.cse.ohio-state.edu) [08/16/2017]
   * OpenHPC: Project Overview and Updates - [\[slides\]](https://www.slideshare.net/insideHPC/openhpc-project-overview-and-updates) [\[video\]](https://www.youtube.com/watch?v=R9AhAGEePvM)
 * [ISC 2017 - BoF Session](http://isc-hpc.com/isc17_ap/sessiondetails.htm?t=session&o=445&a=select&ra=index) [06/20/2017]
