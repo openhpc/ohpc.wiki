@@ -8,24 +8,24 @@ Are you using elements of OpenHPC and would you like to see your site/organizati
 | Date | Site/Organization | Classification | Location | OS | # of Nodes |
 | ---:  | --- | :---: | :---: | :---: | :---: |
 **<sub> 12/24/2016 </sub>** | **<sub> ALOFT TECHNOLOGIES </sub>** | **<sub> IT </sub>** | **<sub> Asia </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 10 </sub>** |
-<sub> 1/25/2017 </sub> | <sub> MIT/Koch Institute </sub> | <sub> Academic </sub> | <sub> Americas </sub> | <sub> CentOS/RHEL </sub> | <sub> 4-8 </sub> |
-<sub> 2/13/2017 </sub> | <sub> Institute for Theoretical Physics UAM-CSIC </sub> | <sub> Academic </sub> | <sub> Europe </sub> | <sub> CentOS/RHEL </sub> | <sub> 85 </sub> |
+**<sub> 1/25/2017 </sub>** | **<sub> MIT/Koch Institute </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 4-8 </sub>** |
+**<sub> 2/13/2017 </sub>** | **<sub> Institute for Theoretical Physics UAM-CSIC </sub>** | **<sub> Academic </sub>** | **<sub> Europe </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 85 </sub>** |
 **<sub> 2/16/2017 </sub>** | **<sub> University of California, San Diego  -  Kutas Cognitive Electrophysiology Lab </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 5 </sub>** |
-<sub> 3/16/2017 </sub> | <sub> Lamar University </sub> | <sub> Academic </sub> | <sub> Americas </sub> | <sub> CentOS/RHEL </sub> | <sub> 10 </sub> |
-<sub> 3/17/2017 </sub> | <sub> Fluids Mechanics Laboratory of Federal University of Uberlândia - MFLAB / UFU </sub> | <sub> Academic </sub> | <sub> Americas </sub> | <sub> CentOS/RHEL </sub> | <sub> 37 </sub> |
-<sub> 3/24/2017 </sub> | <sub> Sprinx Systems, a.s. </sub> | <sub> Academic </sub> | <sub> Europe </sub> | <sub> CentOS/RHEL </sub> | <sub> 30 </sub> |
-<sub> 4/27/2017 </sub> | <sub> IBM </sub> | <sub> Academic </sub> | <sub> Asia </sub> | <sub> CentOS/RHEL </sub> | <sub> 15 </sub> |
-<sub> 4/28/2017 </sub> | <sub> IBM </sub> | <sub> official </sub> | <sub> Asia </sub> | <sub> CentOS/RHEL </sub> | <sub> 20 </sub> |
-<sub> 5/4/2017 </sub> | <sub> University of Iceland </sub> | <sub> Academic </sub> | <sub> Europe </sub> | <sub> CentOS/RHEL </sub> | <sub> 50 </sub> |
-<sub> 5/10/2017 </sub> | <sub> SPRINX Systems, a.s. </sub> | <sub> Academic </sub> | <sub> Europe </sub> | <sub> CentOS/RHEL </sub> | <sub> Hundreds </sub> |
-<sub> 5/12/2017 </sub> | <sub> University of California, Santa Cruz, CA </sub> | <sub> Academic </sub> | <sub> Americas </sub> | <sub> CentOS/RHEL </sub> | <sub> 20-25 </sub> |
-<sub> 6/2/2017 </sub> | <sub> Institute for Comptational Engineering and Sciences, UT Austin </sub> | <sub> Academic </sub> | <sub> Americas </sub> | <sub> CentOS/RHEL </sub> | <sub> 40 </sub> |
-<sub> 6/23/2017 </sub> | <sub> CPY-CUHK </sub> | <sub> Academic </sub> | <sub> Asia </sub> | <sub> CentOS/RHEL </sub> | <sub> 50 </sub> |
-<sub> 8/1/2017 </sub> | <sub> Gwangju Institute of Science and Technology </sub> | <sub> Academic </sub> | <sub> Asia </sub> | <sub> CentOS/RHEL </sub> | <sub> 15 </sub> |
-<sub> 8/8/2017 </sub> | <sub> The University of Southern Mississippi School of Computing </sub> | <sub> Academic </sub> | <sub> Americas </sub> | <sub> CentOS/RHEL </sub> | <sub> 22 </sub> |
-<sub> 9/7/2017 </sub> | <sub> Pittsburgh Supercomputing Center </sub> | <sub> Academic </sub> | <sub> Americas </sub> | <sub> CentOS/RHEL </sub> | <sub> 7 </sub> |
-<sub> 9/20/2017 </sub> | <sub> HPC UMC1 </sub> | <sub> Academic </sub> | <sub> Africa </sub> | <sub> CentOS/RHEL </sub> | <sub> 32 </sub> |
-<sub> 11/23/2017 </sub> | <sub> DESY </sub> | <sub> Academic </sub> | <sub> Europe </sub> | <sub> CentOS/RHEL </sub> | <sub> 64 </sub> |
-<sub> 12/7/2017 </sub> | <sub> Texas Advanced Computing Center </sub> | <sub> Academic </sub> | <sub> Americas </sub> | <sub> CentOS/RHEL </sub> | <sub> 10 </sub> |
-<sub> 12/7/2017 </sub> | <sub> Chung Cheng Institute of Technology </sub> | <sub> Academic </sub> | <sub> Asia </sub> | <sub> CentOS/RHEL </sub> | <sub> 4 </sub> |
-<sub> 12/12/2017 </sub> | <sub> AlphabetInc </sub> | <sub> IoT admin X </sub> | <sub> Americas </sub> | <sub> Hybrid unix </sub> | <sub> 64 </sub> |
+**<sub> 3/16/2017 </sub>** | **<sub> Lamar University </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 10 </sub>** |
+**<sub> 3/17/2017 </sub>** | **<sub> Fluids Mechanics Laboratory of Federal University of Uberlândia - MFLAB / UFU </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 37 </sub>** |
+**<sub> 3/24/2017 </sub>** | **<sub> Sprinx Systems, a.s. </sub>** | **<sub> Academic </sub>** | **<sub> Europe </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 30 </sub>** |
+**<sub> 4/27/2017 </sub>** | **<sub> IBM </sub>** | **<sub> Academic </sub>** | **<sub> Asia </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 15 </sub>** |
+**<sub> 4/28/2017 </sub>** | **<sub> IBM </sub>** | **<sub> official </sub>** | **<sub> Asia </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 20 </sub>** |
+**<sub> 5/4/2017 </sub>** | **<sub> University of Iceland </sub>** | **<sub> Academic </sub>** | **<sub> Europe </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 50 </sub>** |
+**<sub> 5/10/2017 </sub>** | **<sub> SPRINX Systems, a.s. </sub>** | **<sub> Academic </sub>** | **<sub> Europe </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> Hundreds </sub>** |
+**<sub> 5/12/2017 </sub>** | **<sub> University of California, Santa Cruz, CA </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 20-25 </sub>** |
+**<sub> 6/2/2017 </sub>** | **<sub> Institute for Comptational Engineering and Sciences, UT Austin </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 40 </sub>** |
+**<sub> 6/23/2017 </sub>** | **<sub> CPY-CUHK </sub>** | **<sub> Academic </sub>** | **<sub> Asia </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 50 </sub>** |
+**<sub> 8/1/2017 </sub>** | **<sub> Gwangju Institute of Science and Technology </sub>** | **<sub> Academic </sub>** | **<sub> Asia </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 15 </sub>** |
+**<sub> 8/8/2017 </sub>** | **<sub> The University of Southern Mississippi School of Computing </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 22 </sub>** |
+**<sub> 9/7/2017 </sub>** | **<sub> Pittsburgh Supercomputing Center </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 7 </sub>** |
+**<sub> 9/20/2017 </sub>** | **<sub> HPC UMC1 </sub>** | **<sub> Academic </sub>** | **<sub> Africa </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 32 </sub>** |
+**<sub> 11/23/2017 </sub>** | **<sub> DESY </sub>** | **<sub> Academic </sub>** | **<sub> Europe </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 64 </sub>** |
+**<sub> 12/7/2017 </sub>** | **<sub> Texas Advanced Computing Center </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 10 </sub>** |
+**<sub> 12/7/2017 </sub>** | **<sub> Chung Cheng Institute of Technology </sub>** | **<sub> Academic </sub>** | **<sub> Asia </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 4 </sub>** |
+**<sub> 12/12/2017 </sub>** | **<sub> AlphabetInc </sub>** | **<sub> IoT admin X </sub>** | **<sub> Americas </sub>** | **<sub> Hybrid unix </sub>** | **<sub> 64 </sub>** |
