@@ -4,7 +4,7 @@ Are you using elements of OpenHPC and would you like to see your site/organizati
 
 ***
 
-| Date | Organization | Type | Location | OS | # of Nodes |
+| Date | Site/Organization | Type | Location | OS | # of Nodes |
 | ---:  | --- | :---: | :---: | :---: | :---: |
 12/24/2016 | ALOFT TECHNOLOGIES | IT | Asia | CentOS/RHEL | 10 |
 1/25/2017 | MIT/Koch Institute | Academic | Americas | CentOS/RHEL | 4-8 |
