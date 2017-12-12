@@ -7,10 +7,10 @@ Are you using elements of OpenHPC and would you like to see your site/organizati
 
 | Date | Site/Organization | Classification | Location | OS | # of Nodes |
 | ---:  | --- | :---: | :---: | :---: | :---: |
-<sub> 12/24/2016 </sub> | <sub> ALOFT TECHNOLOGIES </sub> | <sub> IT </sub> | <sub> Asia </sub> | <sub> CentOS/RHEL </sub> | <sub> 10 </sub> |
+**<sub> 12/24/2016 </sub>** | **<sub> ALOFT TECHNOLOGIES </sub>** | **<sub> IT </sub>** | **<sub> Asia </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 10 </sub>** |
 <sub> 1/25/2017 </sub> | <sub> MIT/Koch Institute </sub> | <sub> Academic </sub> | <sub> Americas </sub> | <sub> CentOS/RHEL </sub> | <sub> 4-8 </sub> |
 <sub> 2/13/2017 </sub> | <sub> Institute for Theoretical Physics UAM-CSIC </sub> | <sub> Academic </sub> | <sub> Europe </sub> | <sub> CentOS/RHEL </sub> | <sub> 85 </sub> |
-<sub> 2/16/2017 </sub> | <sub> University of California, San Diego  -  Kutas Cognitive Electrophysiology Lab </sub> | <sub> Academic </sub> | <sub> Americas </sub> | <sub> CentOS/RHEL </sub> | <sub> 5 </sub> |
+**<sub> 2/16/2017 </sub>** | **<sub> University of California, San Diego  -  Kutas Cognitive Electrophysiology Lab </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 5 </sub>** |
 <sub> 3/16/2017 </sub> | <sub> Lamar University </sub> | <sub> Academic </sub> | <sub> Americas </sub> | <sub> CentOS/RHEL </sub> | <sub> 10 </sub> |
 <sub> 3/17/2017 </sub> | <sub> Fluids Mechanics Laboratory of Federal University of Uberlândia - MFLAB / UFU </sub> | <sub> Academic </sub> | <sub> Americas </sub> | <sub> CentOS/RHEL </sub> | <sub> 37 </sub> |
 <sub> 3/24/2017 </sub> | <sub> Sprinx Systems, a.s. </sub> | <sub> Academic </sub> | <sub> Europe </sub> | <sub> CentOS/RHEL </sub> | <sub> 30 </sub> |
