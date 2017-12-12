@@ -1,6 +1,6 @@
 ### OpenHPC Users
 
-Are you using elements of OpenHPC and would you like to see your site/organization listed on this page? A self-registration form is available [here](https://drive.google.com/open?id=1KvFM5DONJigVhOlmDpafNTDDRNTYVdolaYYzfrHkOWI).
+Are you using elements of OpenHPC and would you like to see your site/organization listed on this page? If so, a self-registration form is available [here](https://drive.google.com/open?id=1KvFM5DONJigVhOlmDpafNTDDRNTYVdolaYYzfrHkOWI).
 
 ***
 
