@@ -36,7 +36,8 @@ _Current members of the 2017-2018 OpenHPC TSC are as follows_:
 * Scott Suchyta, Altair (Maintainer)
 * Nirmala Sundararajan, Dell (Maintainer)
 
-Previous membership lists can be found in the sidebar on the right.
+Previous membership lists:
+* [2016 to 2017](Technical-Steering-Committee-2016-to-2017)
 
 ***
 
