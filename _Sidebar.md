@@ -12,4 +12,6 @@
 
 [Governance Overview](https://github.com/openhpc/ohpc/wiki/Governance-Overview)
 
+[[System Registry]]
+
 [Technical Steering Committee Meeting Notes](https://github.com/openhpc/ohpc/wiki/Technical-Steering-Committee-Meetings)
