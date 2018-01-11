@@ -25,7 +25,7 @@ This page summarizes the packaged components available in the OpenHPC repository
 - **`LLVM Compiler Suite`** http://www.llvm.org
 
 ### Development Tools:
-- **`EasyBuild`** http://hpcugent.github.com/easybuild
+- **`EasyBuild`** https://easybuilders.github.io/easybuild/
 - **`automake`** http://www.gnu.org/software/automake
 - **`autoconf`** http://www.gnu.org/software/autoconf
 - **`cmake`** https://cmake.org
