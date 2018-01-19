@@ -1,6 +1,6 @@
 The following commit hook can be used to help prepare commit messages that highlight which component is being changed (in cases where only working on a single component).  To use, download and place the contents in the local clone of your repository at the following location: `.git/hooks/prepare-commit-msg`
 
-Note that this will only provide a starting comment if you are using an EDITOR to create your commit message (ie, no effect with `git commit -m "your superfly message"`
+Note that this will only provide a starting comment if you are using an EDITOR to create your commit message (ie, no effect with `git commit -m "your superfly message"`)
 
 ```
 #!/usr/bin/env perl
