@@ -28,4 +28,4 @@ Are you using elements of OpenHPC and would you like to see your site/organizati
 **<sub> 12/7/2017 </sub>** | **<sub> Texas Advanced Computing Center </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 10 </sub>** |
 **<sub> 12/7/2017 </sub>** | **<sub> Chung Cheng Institute of Technology </sub>** | **<sub> Academic </sub>** | **<sub> Asia </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 4 </sub>** |
 **<sub> 12/12/2017 </sub>** | **<sub> AlphabetInc </sub>** | **<sub> IoT admin X </sub>** | **<sub> Americas </sub>** | **<sub> Hybrid unix </sub>** | **<sub> 64 </sub>** |
-**<sub> 1/18/2018 12:34:44 </sub>** | **<sub> Swansea University (Engineering Dept) </sub>** | **<sub> Academic </sub>** | **<sub> Europe </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 76 </sub>** |
+**<sub> 1/18/2018 </sub>** | **<sub> Swansea University (Engineering Dept) </sub>** | **<sub> Academic </sub>** | **<sub> Europe </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 76 </sub>** |
