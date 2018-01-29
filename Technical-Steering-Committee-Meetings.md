@@ -9,7 +9,7 @@ The roster of roles and individuals granted voting rights for the OpenHPC TSC ca
 
 ***
 * Jan. 30, 2018 Meeting: _Meeting canceled_
-* Jan. 23, 2018 Meeting: [PDF](http://www.openhpc.community/wp-content/uploads/OpenHPC-TSC-Board-20180123-v1.0.pdf
+* Jan. 23, 2018 Meeting: [PDF](http://www.openhpc.community/wp-content/uploads/OpenHPC-TSC-Board-20180123-v1.0.pdf)
 * Jan. 16, 2018 Meeting: _Meeting canceled_ Component review
 * Jan. 09, 2018 Meeting: [PDF](http://www.openhpc.community/wp-content/uploads/OpenHPC-TSC-Board-20180108-v1.0.pdf)
 * Jan. 02, 2018 Meeting: _Meeting canceled_ Holiday
