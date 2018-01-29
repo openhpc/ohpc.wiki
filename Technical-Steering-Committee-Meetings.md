@@ -8,6 +8,23 @@ The rules establishing the proceedings of the TSC can be found [here](http://ope
 The roster of roles and individuals granted voting rights for the OpenHPC TSC can be found on the [Governance Overview](https://github.com/openhpc/ohpc/wiki/Governance-Overview) page.
 
 ***
+* Jan. 30, 2018 Meeting: _Meeting canceled_
+* Jan. 23, 2018 Meeting: [PDF](http://www.openhpc.community/wp-content/uploads/OpenHPC-TSC-Board-20180123-v1.0.pdf
+* Jan. 16, 2018 Meeting: _Meeting canceled_ Component review
+* Jan. 09, 2018 Meeting: [PDF](http://www.openhpc.community/wp-content/uploads/OpenHPC-TSC-Board-20180108-v1.0.pdf)
+* Jan. 02, 2018 Meeting: _Meeting canceled_ Holiday
+* Dec. 26, 2017 Meeting: _Meeting canceled_ Holiday
+* Dec. 19, 2017 Meeting: _Meeting canceled_ Holiday
+* Dec. 12, 2017 Meeting: Pending
+* Dec. 05, 2017 Meeting: [PDF](http://www.openhpc.community/wp-content/uploads/OpenHPC-TSC-Board-20171205-v1.0.pdf)
+* Nov. 28, 2017 Meeting: _Meeting canceled_ Holiday
+* Nov. 21, 2017 Meeting: _Meeting canceled_: SC17
+* Nov. 14, 2017 Meeting: _Meeting canceled_: SC17
+* Nov. 07, 2017 Meeting: [PDF](http://www.openhpc.community/wp-content/uploads/OpenHPC-TSC-Board-20171107-v1.0.pdf)
+* Oct. 31, 2017 Meeting: [PDF](http://www.openhpc.community/wp-content/uploads/OpenHPC-TSC-Board-20171031-v1.0.pdf)
+* Oct. 24, 2017 Meeting: [PDF]()
+* Oct. 17, 2017 Meeting: [PDF](http://www.openhpc.community/wp-content/uploads/OpenHPC-TSC-Board-20171017-v1.0.pdf)
+* Oct. 10, 2017 Meeting: [PDF](http://www.openhpc.community/wp-content/uploads/OpenHPC-TSC-Board-20171010-v1.0.pdf)
 * Oct. 03, 2017 Meeting: _Meeting canceled_ Component review
 * Sept. 26, 2017 Meeting: [PDF](http://www.openhpc.community/wp-content/uploads/OpenHPC-TSC-General-Meeting-20170926.pdf)
 * Sept. 19, 2017 Meeting: _Meeting canceled_
