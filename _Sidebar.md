@@ -15,3 +15,5 @@
 [[System Registry]]
 
 [Technical Steering Committee Meeting Notes](https://github.com/openhpc/ohpc/wiki/Technical-Steering-Committee-Meetings)
+
+[[User Resources]]
