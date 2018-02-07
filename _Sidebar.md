@@ -4,8 +4,6 @@
 
 [Component Suggestions](https://github.com/openhpc/ohpc/wiki/Component-Suggestions)
 
-[Open Build Service](https://github.com/openhpc/ohpc/wiki/Open-Build-Service)
-
 [Papers and Presentations](https://github.com/openhpc/ohpc/wiki/Papers-and-Presentations)
 
 [Release History and Roadmap](https://github.com/openhpc/ohpc/wiki/Release-History-and-Roadmap)
