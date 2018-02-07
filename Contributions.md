@@ -2,7 +2,7 @@ Contributions are welcome to the OpenHPC project and can take many forms. New co
 
 #### Guidelines for Pull Requests:
 
-* OpenHPC requires new commits to include a "Signed-off-by" token in the commit message (enabled via the `git commit -s` option), indicating your agreement to the projects's [Developer's Certificate of Origin](https://developercertificate.org) and compatability with the project [LICENSE](https://github.com/openhpc/ohpc/blob/master/LICENSE):
+* OpenHPC requires new commits to include a "Signed-off-by" token in the commit message (typically enabled via the `git commit -s` option), indicating your agreement to the projects's [Developer's Certificate of Origin](https://developercertificate.org) and compatability with the project [LICENSE](https://github.com/openhpc/ohpc/blob/master/LICENSE):
 
 > By making a contribution to this project, I certify that:
 >
