@@ -1,4 +1,4 @@
-Contributions are welcome to the OpenHPC project and can take many forms. New component additions can be submitted for consideration at https://github.com/openhpc/submissions.  Changes to existing packaging or development efforts to the OpenHPC GitHub repository can also be submitted in the form of pull requests. 
+Contributions are welcome to the OpenHPC project and can take many forms. General contribution information can be found in our [CONTRIBUTING.md](https://github.com/openhpc/ohpc/blob/master/CONTRIBUTING.md). New component additions can be submitted for consideration at https://github.com/openhpc/submissions.  Changes to existing packaging or development efforts to the OpenHPC GitHub repository can also be submitted in the form of pull requests. 
 
 #### Guidelines for Pull Requests:
 
