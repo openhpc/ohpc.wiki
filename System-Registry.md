@@ -31,3 +31,5 @@ Are you using elements of OpenHPC and would you like to see your site/organizati
 **<sub> 1/18/2018 </sub>** | **<sub> Swansea University (Engineering Dept) </sub>** | **<sub> Academic </sub>** | **<sub> Europe </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 76 </sub>** |
 **<sub> 2/6/2018 </sub>** | **<sub> San Jose State University, Computer Engineering </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 35 </sub>** |
 **<sub> 2/23/2018 </sub>** | **<sub> Acceleron Labs Pvt Ltd </sub>** | **<sub> Industry </sub>** | **<sub> Asia </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 72 </sub>** |
+**<sub> 2/24/2018 </sub>** | **<sub> The University of Queensland </sub>** | **<sub> Academic </sub>** | **<sub> Oceania </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 20 </sub>** |
+**<sub> 2/26/2018 </sub>** | **<sub> Los Alamos National Laboratory </sub>** | **<sub> Government </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 47 </sub>** |
