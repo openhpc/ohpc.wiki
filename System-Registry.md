@@ -35,3 +35,4 @@ Are you using elements of OpenHPC and would you like to see your site/organizati
 **<sub> 2/26/2018 </sub>** | **<sub> Los Alamos National Laboratory </sub>** | **<sub> Government </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 47 </sub>** |
 **<sub> 3/5/2018 </sub>** | **<sub> Bristol Is Open </sub>** | **<sub> Bridging Academia and Government, Smart Cities </sub>** | **<sub> Europe </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 10 </sub>** |
 **<sub> 3/6/2018 </sub>** | **<sub> Folkehelseninstitutet </sub>** | **<sub> Government </sub>** | **<sub> Europe </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 20 </sub>** |
+**<sub> 4/3/2018 </sub>** | **<sub> Tasmanian Partnership for Advanced Computing </sub>** | **<sub> Academic </sub>** | **<sub> Oceania </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 256 </sub>** |
