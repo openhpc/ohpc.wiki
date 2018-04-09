@@ -6,7 +6,7 @@ The OpenHPC [Technical Steering Committee](https://github.com/openhpc/ohpc/wiki/
 
 **Duration**: TSC membership terms are for one year in duration. Terms presently begin on July 1st of each calendar year.  Elections are held during the month prior to a new term beginning (June).
 
-**Nomination**: TSC candidates may either self-nominate or be nominated by others from within the community. When a candidate is not self-nominated, the current project leader must contact the nominee prior to the voting process in order confirm interest and willingness to serve on the TSC. All nominees are asked to provide a current CV for dissemination among voting members and to highlight potential conflicts of interest.
+**Nomination**: TSC candidates may either self-nominate or be nominated by others from within the community. When a candidate is not self-nominated, the current project leader must contact the nominee prior to the voting process in order confirm interest and willingness to serve on the TSC. All nominees are asked to provide a current CV for dissemination among voting members and to highlight potential conflicts of interest. The above documents are to be emailed to [tsc-nominations@OpenHPC.groups.io](tsc-nominations@OpenHPC.groups.io) Any questions can be directed to the TSC project lead Karl Schulz, or the OpenHPC Program Manager, Jeff ErnstFriedman.
 
 **Term Limit**: There are no hard term-limits imposed on TSC membership. However, voting members should seek to promote diversity in representation from new members and a range of organizations while also maintaining sufficient TSC institutional carry-over.
  
