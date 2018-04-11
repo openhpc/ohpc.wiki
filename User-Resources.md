@@ -8,3 +8,5 @@
 
 * [XSEDE Compatible Basic Cluster](https://github.com/XSEDE/CRI_XCBC/tree/master/doc)
     * Quickstart guide for an OpenHPC-based development cluster using ansible and Virtual Box developed by NSF's Extreme Science and Engineering Discovery Environment
+
+* [Join OpenHPC on Slack](https://join.slack.com/t/openhpc/shared_invite/enQtMzAwNTM0OTI2NjkwLWMwMDY5N2ZkMTRlNWMzYWRkZmY0MzhiMzQ3NTVkOTAwMzNiYzYzMjYxNThmYTk3NTY2NzA2NjZhY2I3NDhiNjA)
