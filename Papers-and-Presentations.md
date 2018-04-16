@@ -30,3 +30,8 @@ This page houses papers/presentations related to OpenHPC.
 ### Tutorials
 * [PEARC17](https://pearc17.sched.com/event/AQ3J/getting-started-with-openhpc?iframe=no&w=100%&sidebar=yes&bg=no) [07/11/2017]
   * Getting Started with OpenHPC - [\[slides\]](https://goo.gl/NyiDmr)
+
+***
+### Handouts | Documentation
+* SC'17 [Booth Handout](http://openhpc.community/wp-content/uploads/OpenHPC_2Pager_V2-1.png)
+
