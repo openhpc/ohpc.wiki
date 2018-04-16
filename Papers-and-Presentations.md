@@ -33,5 +33,5 @@ This page houses papers/presentations related to OpenHPC.
 
 ***
 ### Handouts | Documentation
-* SC'17 [Booth Handout](http://openhpc.community/wp-content/uploads/OpenHPC_2Pager_V2-1.png)
+* SC'17 -- Booth Handout [Available Software Overview](http://openhpc.community/wp-content/uploads/OpenHPC-SC17-Available-Software-Overview.png) | [OpenHPC Mission Overview](http://openhpc.community/wp-content/uploads/OpenHPC-SC17-MissionVision-Overview.png)
 
