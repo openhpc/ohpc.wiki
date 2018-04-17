@@ -37,3 +37,4 @@ Are you using elements of OpenHPC and would you like to see your site/organizati
 **<sub> 3/6/2018 </sub>** | **<sub> Folkehelseninstitutet </sub>** | **<sub> Government </sub>** | **<sub> Europe </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 20 </sub>** |
 **<sub> 4/3/2018 </sub>** | **<sub> Tasmanian Partnership for Advanced Computing </sub>** | **<sub> Academic </sub>** | **<sub> Oceania </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 256 </sub>** |
 **<sub> 4/11/2018 </sub>** | **<sub> Materials Physics Center - CFM (CSIC-UPV/HU) </sub>** | **<sub> Academic </sub>** | **<sub> Europe </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 191 </sub>** |
+**<sub> 4/16/2018 </sub>** | **<sub> Texas Tech University </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub>  </sub>** |
