@@ -39,3 +39,4 @@ Are you using elements of OpenHPC and would you like to see your site/organizati
 **<sub> 4/11/2018 </sub>** | **<sub> Materials Physics Center - CFM (CSIC-UPV/HU) </sub>** | **<sub> Academic </sub>** | **<sub> Europe </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 191 </sub>** |
 **<sub> 4/16/2018 </sub>** | **<sub> Texas Tech University </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub>  </sub>** |
 **<sub> 4/22/2018 </sub>** | **<sub> District6 Group </sub>** | **<sub> Industry </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 4 </sub>** |
+**<sub> 4/24/2018 </sub>** | **<sub> University of California Santa Cruz </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 85 </sub>** |
