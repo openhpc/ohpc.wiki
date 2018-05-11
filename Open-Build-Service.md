@@ -21,7 +21,7 @@ With this setup, you can now checkout projects from the OpenHPC OBS instance. Th
 
 #### OBS server-side patches
 
-Note that OpenHPC relies on several patches applied to OBS in order. If you plan to leverage .spec files from OpenHPC in your own private instance of OBS, you will likely want to apply the following patches:
+Note that OpenHPC relies on several patches applied to OBS in order. If you plan to leverage .spec files from OpenHPC in your own private instance of OBS, you will want to apply the following patches:
 
-* Dependency analysis: https://github.com/openhpc/ohpc/blob/master/misc/obs/patches/obs.includedeps.patch
-* Fix build paths for RHEL7 to avoid `/bin`. This is necessary to avoid OBS pulling in false dependencies to soft-linked binaries (like `/bin/perl`) that are now owned by any RPMs. See https://github.com/openSUSE/obs-build/pull/380 for pull request to OBS for more details. Patch is https://github.com/openSUSE/obs-build/pull/380/commits
+1. Dependency analysis: https://github.com/openhpc/ohpc/blob/master/misc/obs/patches/obs.includedeps.patch
+2. Fix build paths for RHEL7 to avoid `/bin`. This is necessary to avoid OBS pulling in false dependencies to soft-linked binaries (like `/bin/perl`) that are now owned by any RPMs. See https://github.com/openSUSE/obs-build/pull/380 for pull request to OBS for more details. Relevant patch is [here](https://github.com/openSUSE/obs-build/pull/380/commits/53892a584bac16b0873a061f8a8f32be1fa84073).
