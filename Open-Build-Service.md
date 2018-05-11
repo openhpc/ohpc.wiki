@@ -15,3 +15,13 @@ When prompted for a username and password, enter nothing. Once completed, edit t
 With this setup, you can now checkout projects from the OpenHPC OBS instance. The following highlights the command to checkout the OpenHPC:1.3:Factory which forms the basis for the 1.3 release.
 
 `$ osc co OpenHPC:1.3:Factory`
+
+
+***
+
+#### OBS server-side patches
+
+Note that OpenHPC relies on several patches applied to OBS in order. If you plan to leverage .spec files from OpenHPC in your own private instance of OBS, you will likely want to apply the following patches:
+
+* Dependency analysis: https://github.com/openhpc/ohpc/blob/master/misc/obs/patches/obs.includedeps.patch
+* Fix build paths for RHEL7 to avoid `/bin`. This is necessary to avoid OBS pulling in false dependencies to soft-linked binaries (like `/bin/perl`) that are now owned by any RPMs. See https://github.com/openSUSE/obs-build/pull/380 for pull request to OBS for more details. Patch is https://github.com/openSUSE/obs-build/pull/380/commits
