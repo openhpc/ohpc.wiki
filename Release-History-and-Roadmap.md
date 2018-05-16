@@ -4,7 +4,7 @@ The table below highlights expected future releases that are currently on the ne
 
 | Release | Target Release Date | Expectations
 | :----:  | :----: | :---- |
-| 1.3.5 | June 2018 | New component additions and version upgrades.
+| 1.3.5 | June 2018 | New component additions and version upgrades. Updates for CentOS7.5.
 
 #### Previous Releases
 A history of previous OpenHPC releases is highlighted below. Clicking on the version string will take you to the `Release Notes` for more detailed information on the changes in a particular release.
