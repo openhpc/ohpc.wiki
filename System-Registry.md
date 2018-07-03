@@ -43,3 +43,4 @@ Are you using elements of OpenHPC and would you like to see your site/organizati
 **<sub> 6/14/2018 </sub>** | **<sub> Southern Illinois University </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 40 </sub>** |
 **<sub> 6/14/2018 </sub>** | **<sub> Sandia National Laboratories </sub>** | **<sub> Government </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 47 </sub>** |
 **<sub> 6/27/2018 </sub>** | **<sub> LCI / Instituto Tecnologico de Veracruz </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 9 </sub>** |
+**<sub> 7/3/2018 </sub>** | **<sub> ANURAG </sub>** | **<sub> Government </sub>** | **<sub> Asia </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 100 </sub>** |
