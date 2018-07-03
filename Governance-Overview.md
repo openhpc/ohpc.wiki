@@ -12,32 +12,39 @@ The TSC includes a variety of roles intended to help organize the work effort an
 ![TSC Overview](https://github.com/openhpc/ohpc/blob/master/misc/images/openhpc-tsc-overview.png)
 
 ***
-_Current members of the 2017-2018 OpenHPC TSC are as follows_:
+_Current members of the 2018-2019 OpenHPC TSC are as follows_:
 
-* Reese Baird, Intel (Maintainer)
-* David Brayford, LRZ (Maintainer)
-* Eric Coulter, Indiana University (End-User/Site Representative)
-* Leonordo Fialho, ATOS (Maintainer)
-* Todd Gamblin, Lawrence Livermore National Laboratory (Component Development Representative)
-* Craig Gardner, SUSE (Maintainer)
-* Renato Golin, Linaro (Testing Coordinator)
-* Jennifer Green, Los Alamos National Laboratory (Maintainer)
-* Douglas Jacobsen, NERSC (End-User/Site Representative)
-* Chulho Kim, Lenovo (Maintainer)
-* Janet Lebens, Cray (Maintainer)
-* Thomas Moschny, ParTec (Maintainer)
-* Nam Pho, New York Langone Medical Center (Maintainer)
-* Cyrus Proctor, Texas Advanced Computing Center (Maintainer)
-* Adrian Reber, Red Hat (Maintainer)
-* Joseph Stanfield, Dell (Maintainer)
-* Karl W. Schulz, Intel (Project Leader, Testing Coordinator)
-* Jeff Schutkoske, Cray (Component Development Representative)
-* Derek Simmel, Pittsburgh Supercomputing Center (End-User/Site Representative)
-* Scott Suchyta, Altair (Maintainer)
-* Nirmala Sundararajan, Dell (Maintainer)
+*Maintainers*
+* Craig Gardner (SUSE)
+* Nirmala Sundararajan (Dell EMC)
+* Kevin Pedretti (Sandia)
+* David Brayford (LRZ)
+* Nam Pho (Harvard Medical School)
+* Cyrus Proctor (TACC)
+* Adrian Reber (Red Hat)
+* Paul Peltz (Los Alamos)
+* Takayuki Okamoto (Fujitsu)
+* Janet Lebens (Cray)
+* Reese Baird (Intel)
+* Michael Karo (Altair)
+* Thomas Moschny (ParTec Cluster Competence Center)
+* Chris Downing (Red Oak Consulting)
+
+*End-User/Site Representatives*
+* Christopher Simmons (UT Dallas)
+* Eric Coulter (Indiana University)
+* Derek Simmel (Pittsburgh SCC)
+
+*Upstream Component Development Representatives*
+* Jeff Schutkoske (Cray)
+
+*Testing Coordinators*
+* Renato Golin (Linaro)
+* Karl Schulz (UT Austin)
+
 
 Previous membership lists:
-* [2017 to 201*](Technical-Steering-Committee-2017-to-2018)
+* [2017 to 2018](Technical-Steering-Committee-2017-to-2018)
 * [2016 to 2017](Technical-Steering-Committee-2016-to-2017)
 
 ***
