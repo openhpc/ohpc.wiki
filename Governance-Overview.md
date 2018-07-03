@@ -33,7 +33,7 @@ _Current members of the 2018-2019 OpenHPC TSC are as follows_:
 *End-User/Site Representatives*
 * Christopher Simmons (UT Dallas)
 * Eric Coulter (Indiana University)
-* Derek Simmel (Pittsburgh SCC)
+* Derek Simmel (PSC)
 
 *Upstream Component Development Representatives*
 * Jeff Schutkoske (Cray)
