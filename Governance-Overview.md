@@ -14,7 +14,7 @@ The TSC includes a variety of roles intended to help organize the work effort an
 ***
 _Current members of the 2018-2019 OpenHPC TSC are as follows_:
 
-*Maintainers*
+##### Maintainers
 * Craig Gardner (SUSE)
 * Nirmala Sundararajan (Dell EMC)
 * Kevin Pedretti (Sandia)
@@ -30,18 +30,20 @@ _Current members of the 2018-2019 OpenHPC TSC are as follows_:
 * Thomas Moschny (ParTec Cluster Competence Center)
 * Chris Downing (Red Oak Consulting)
 
-*End-User/Site Representatives*
+##### End-User/Site Representatives
 * Christopher Simmons (UT Dallas)
 * Eric Coulter (Indiana University)
 * Derek Simmel (PSC)
 
-*Upstream Component Development Representatives*
+##### Upstream Component Development Representatives
 * Jeff Schutkoske (Cray)
 
-*Testing Coordinators*
+##### Testing Coordinators
 * Renato Golin (Linaro)
-* Karl Schulz (UT Austin)
+* Karl W. Schulz (UT Austin)
 
+##### Project Leader
+* Karl W. Schulz (UT Austin)
 
 Previous membership lists:
 * [2017 to 2018](Technical-Steering-Committee-2017-to-2018)
@@ -52,5 +54,3 @@ Previous membership lists:
 Linux Foundation Support
 
 * Jeff ErnstFriedman (OpenHPC Program Manager)
-
-
