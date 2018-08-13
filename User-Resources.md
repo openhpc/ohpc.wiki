@@ -1,6 +1,8 @@
 * [Install Guides for OpenHPC](https://github.com/openhpc/ohpc/blob/obs/OpenHPC_1.3.3_Factory/README.md)
     * Recipes for installing the latest release of OpenHPC
 
+* [OpenHPC via rsync](https://github.com/openhpc/ohpc/wiki/Repository-Access-via-rsync)
+    * Instructions for mirroring the OpenHPC repositories with rsync
 
 * [Getting started with OpenHPC](https://goo.gl/NyiDmr)
     * Tutorial presented at PEARC '17 Confernece
