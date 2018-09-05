@@ -9,6 +9,9 @@ This page houses papers/presentations related to OpenHPC.
 
 ***
 ### Presentations
+
+* [MVAPICH'18 User Group Meeting](http://mug.mvapich.cse.ohio-state.edu) [08/18/2018]
+  * OpenHPC: Community Project Updates - [\[slides\]](https://github.com/openhpc/ohpc/files/2352990/openhpc-updates-mug-2018.pdf)
 * [SC17 Birds of a Feather](http://sc17.supercomputing.org/presentation/?id=bof131&sess=sess373) [11/16/2017]
   * OpenHPC Birds of a Feather Session - [\[slides\]](https://github.com/openhpc/ohpc/files/1479463/2017-OpenHPC-BoF-Session.pdf)
 * [MVAPICH User Group Meeting](http://mug.mvapich.cse.ohio-state.edu) [08/16/2017]
@@ -34,4 +37,3 @@ This page houses papers/presentations related to OpenHPC.
 ***
 ### Handouts | Documentation
 * SC'17 -- Booth Handout [Available Software Overview](http://openhpc.community/wp-content/uploads/OpenHPC-SC17-Available-Software-Overview.png) | [OpenHPC Mission Overview](http://openhpc.community/wp-content/uploads/OpenHPC-SC17-MissionVision-Overview.png)
-
