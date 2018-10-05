@@ -48,3 +48,4 @@ Are you using elements of OpenHPC and would you like to see your site/organizati
 **<sub> 7/10/2018 </sub>** | **<sub> Dept. of Chemistry / Politecnico di Milano </sub>** | **<sub> Academic </sub>** | **<sub> Europe </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 48 </sub>** |
 **<sub> 9/6/2018 </sub>** | **<sub> Burgee Scientific </sub>** | **<sub> Industry </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 3 </sub>** |
 **<sub> 10/2/2018 </sub>** | **<sub> Haynie Research & Development LLC </sub>** | **<sub> Industry </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 8 </sub>** |
+**<sub> 10/5/2018 </sub>** | **<sub> The Central European Institute for Cosmology and Fundamental Physics (CEICO) </sub>** | **<sub> Academic </sub>** | **<sub> Europe </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 28 </sub>** |
