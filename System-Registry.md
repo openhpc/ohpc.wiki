@@ -52,3 +52,4 @@ Are you using elements of OpenHPC and would you like to see your site/organizati
 **<sub> 10/8/2018 </sub>** | **<sub> University of Arkansas for Medical Sciences </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 202 </sub>** |
 **<sub> 10/24/2018 </sub>** | **<sub> Wheaton College (Wheaton, IL) </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 11 </sub>** |
 **<sub> 10/24/2018 </sub>** | **<sub> University of KwaZulu-Natal - School of Mathematics, Statistics and Computer Science </sub>** | **<sub> Academic </sub>** | **<sub> Africa </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 300 </sub>** |
+**<sub> 10/25/2018 </sub>** | **<sub> Dell </sub>** | **<sub> Industry </sub>** | **<sub> Asia </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 10 </sub>** |
