@@ -86,11 +86,11 @@ This page summarizes the packaged components available in the OpenHPC repository
 - **`mpiP`** http://mpip.sourceforge.net
 - **`msr-safe`** https://github.com/LLNL/msr-safe
 - **`papi`** http://icl.cs.utk.edu/papi
+- **`paraver`** https://tools.bsc.es
 - **`pdtoolkit`** http://www.cs.uoregon.edu/Research/pdt
 - **`scalasca`** http://www.scalasca.org
 - **`scorep`** http://www.vi-hps.org/projects/score-p
 - **`tau`** http://www.cs.uoregon.edu/research/tau/home.php
-- **`wxparaver`** https://tools.bsc.es
 
 ### Provisioning Tools:
 - **`warewulf`** http://warewulf.lbl.gov
