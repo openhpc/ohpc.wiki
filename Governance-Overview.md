@@ -25,7 +25,7 @@ _Current members of the 2018-2019 OpenHPC TSC are as follows_:
 * Paul Peltz (Los Alamos)
 * Takayuki Okamoto (Fujitsu)
 * Janet Lebens (Cray)
-* Reese Baird (Intel)
+* Reese Baird (SpaceX)
 * Michael Karo (Altair)
 * Thomas Moschny (ParTec Cluster Competence Center)
 * Chris Downing (Red Oak Consulting)
