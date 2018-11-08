@@ -54,3 +54,4 @@ Are you using elements of OpenHPC and would you like to see your site/organizati
 **<sub> 10/24/2018 </sub>** | **<sub> University of KwaZulu-Natal - School of Mathematics, Statistics and Computer Science </sub>** | **<sub> Academic </sub>** | **<sub> Africa </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 300 </sub>** |
 **<sub> 10/25/2018 </sub>** | **<sub> Dell </sub>** | **<sub> Industry </sub>** | **<sub> Asia </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 10 </sub>** |
 **<sub> 10/29/2018 </sub>** | **<sub> Kathmandu University </sub>** | **<sub> Academic </sub>** | **<sub> Asia </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 200 </sub>** |
+**<sub> 11/8/2018 </sub>** | **<sub> Leibniz Supercomputing Centre </sub>** | **<sub> Government </sub>** | **<sub> Europe </sub>** | **<sub> SLES </sub>** | **<sub> 6480 (nodes) 311040 (cores) </sub>** |
