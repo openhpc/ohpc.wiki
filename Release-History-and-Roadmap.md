@@ -11,7 +11,7 @@ A history of previous OpenHPC releases is highlighted below. Clicking on the ver
 
 | Release | Date |
 | :----: | :--- |
-| [1.3.6](https://github.com/openhpc/ohpc/releases/tag/v1.3.5.GA) | November 07, 2018 |
+| [1.3.6](https://github.com/openhpc/ohpc/releases/tag/v1.3.6.GA) | November 07, 2018 |
 | [1.3.5](https://github.com/openhpc/ohpc/releases/tag/v1.3.5.GA) | June 13, 2018 |
 | [1.3.4](https://github.com/openhpc/ohpc/releases/tag/v1.3.4.GA) | April 02, 2018 |
 | [1.3.3](https://github.com/openhpc/ohpc/releases/tag/v1.3.3.GA) | November 08, 2017 |
