@@ -37,6 +37,8 @@ This page houses papers/presentations related to OpenHPC.
   * Getting Started with OpenHPC - [\[slides\]](https://goo.gl/NyiDmr)
 * [Open Source Summit Workshop 2018](https://ossna18.sched.com/event/FiC4) [08/28/2018]
   * An Introduction to OpenHPC - [\[slides\]](https://bit.ly/OHPC-OSS-NA)
+* [One Intel Station at SC18](https://www.inteleventexpress.com/One-Intel-Station/welcome.htm) [11/12/2018]
+  * An Introduction to OpenHPC - [\[slides\]](https://bit.ly/1intel)
 
 ***
 ### Handouts | Documentation
