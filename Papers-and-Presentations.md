@@ -10,7 +10,9 @@ This page houses papers/presentations related to OpenHPC.
 ***
 ### Presentations
 
-* [DAAC 2018, Workshop on Data-center Automation, Analytics, and Control](https://daac-general.nsfcac.org/daac-2018)
+* [SC18 Birds of a Feather](https://github.com/openhpc/ohpc/files/2589866/2018-OpenHPC-BoF-Session.pdf) [11/14/2018]
+  * OpenHPC Birds of a Feather Session - [\[slides\]](https://github.com/openhpc/ohpc/files/2589866/2018-OpenHPC-BoF-Session.pdf)
+* [DAAC 2018, Workshop on Data-center Automation, Analytics, and Control](https://daac-general.nsfcac.org/daac-2018) [11/12/2018]
   * OpenHPC Project Status/Overview - [\[slides\]](https://github.com/openhpc/ohpc/files/2589833/OpenHPC-DAAC-2018.pdf)
 * [MVAPICH'18 User Group Meeting](http://mug.mvapich.cse.ohio-state.edu) [08/18/2018]
   * OpenHPC: Community Project Updates - [\[slides\]](https://github.com/openhpc/ohpc/files/2352990/openhpc-updates-mug-2018.pdf)
