@@ -10,6 +10,8 @@ This page houses papers/presentations related to OpenHPC.
 ***
 ### Presentations
 
+* [DAAC 2018, Workshop on Data-center Automation, Analytics, and Control](https://daac-general.nsfcac.org/daac-2018)
+  * OpenHPC Project Status/Overview - [\[slides\]](https://github.com/openhpc/ohpc/files/2589833/OpenHPC-DAAC-2018.pdf)
 * [MVAPICH'18 User Group Meeting](http://mug.mvapich.cse.ohio-state.edu) [08/18/2018]
   * OpenHPC: Community Project Updates - [\[slides\]](https://github.com/openhpc/ohpc/files/2352990/openhpc-updates-mug-2018.pdf)
 * [DevConf.CZ 2018](https://devconfcz2018.sched.com) [01/28/2018]
