@@ -57,3 +57,5 @@ Are you using elements of OpenHPC and would you like to see your site/organizati
 **<sub> 11/8/2018 </sub>** | **<sub> Leibniz Supercomputing Centre </sub>** | **<sub> Government </sub>** | **<sub> Europe </sub>** | **<sub> SLES </sub>** | **<sub> 6480 </sub>** |
 **<sub> 11/25/2018 </sub>** | **<sub> Instituto Tecnologico de Veracruz-LCI </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 10 </sub>** |
 **<sub> 12/2/2018 </sub>** | **<sub> University of Namibia  </sub>** | **<sub> Academic </sub>** | **<sub> Africa </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 48 </sub>** |
+**<sub> 12/7/2018 </sub>** | **<sub> Centre for Development of Advanced Computing  </sub>** | **<sub> Government </sub>** | **<sub> Asia </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 40 </sub>** |
+**<sub> 12/16/2018 </sub>** | **<sub> Taiwania 2 / 	National Center for High Performance Computing </sub>** | **<sub> Government </sub>** | **<sub> Asia </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 252 </sub>** |
