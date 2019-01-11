@@ -1,4 +1,4 @@
-The OpenHPC TSC meets every other Wednesday at 8am Pacific.
+The OpenHPC TSC generally meets every other Wednesday at 8am Pacific.
 
 
 Please join the TSC meeting from your computer, tablet or smartphone.
