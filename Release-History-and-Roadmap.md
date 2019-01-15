@@ -4,7 +4,7 @@ The table below highlights expected future releases that are currently on the ne
 
 | Release | Target Release Date | Expectations
 | :----:  | :----: | :---- |
-| 1.3.7 | Q1 2019 | New component additions and version upgrades; compatability builds with ARM HPC toolchain 
+| 1.3.7 | Q1 2019 | New component additions and version upgrades; compatibility builds with ARM HPC toolchain. CentOS 7.6 
 
 #### Previous Releases
 A history of previous OpenHPC releases is highlighted below. Clicking on the version string will take you to the `Release Notes` for more detailed information on the changes in a particular release.
