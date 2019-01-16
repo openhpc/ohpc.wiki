@@ -11,9 +11,12 @@ The roster of roles and individuals granted voting rights for the OpenHPC TSC ca
 
 ***
 ##### 2019
-* Jan. 16, 2019 Meeting
+* Jan. 16, 2019 Meeting [PDF](https://github.com/openhpc/ohpc/wiki/files/OpenHPC-TSC-Board-20190116-v1.0.pdf)
 
 ##### 2018
+* Dec. 12, 2018 Meeting [PDF](https://github.com/openhpc/ohpc/wiki/files/OpenHPC-TSC-Board-20181212-v1.0.pdf)
+* Nov. 28, 2018 Meeting [PDF](https://github.com/openhpc/ohpc/wiki/files/OpenHPC-TSC-Board-20181128-v1.0.pdf)
+* Nov. 07, 2018 Meeting [PDF](https://github.com/openhpc/ohpc/wiki/files/OpenHPC-TSC-Board-20181107-v1.0.pdf)
 * Oct. 31, 2018 Meeting [PDF](https://github.com/openhpc/ohpc/wiki/files/OpenHPC-TSC-Board-20181031-v1.0.pdf)
 * Oct. 24, 2018 Meeting [PDF](https://github.com/openhpc/ohpc/wiki/files/OpenHPC-TSC-Board-20181024-v1.0.pdf)
 * Oct. 10, 2018 Meeting [PDF](https://github.com/openhpc/ohpc/wiki/files/OpenHPC-TSC-Board-20181010-v1.0.pdf)
