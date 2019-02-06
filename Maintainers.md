@@ -8,7 +8,7 @@ Note that until the first commit occurs for a package to be updated, the corresp
 
 ![](https://github.com/openhpc/ohpc/wiki/files/package_ready_for_build.png)
 
-When committing changes to update the component version, add/remove patches, update build config, etc, please include the relevant GitHuB issue tracker at the end of the commit log.  In this `cmake` example, we wanted to bump the version to v3.13.4 as stipulated in [#894](../issues/894) and the relevant commit log was:
+When committing changes to update the component version, add/remove patches, update build config, etc, please include the relevant GitHuB issue tracker at the end of the commit log.  In this **cmake** example, we wanted to bump the version to v3.13.4 as stipulated in [#894](../issues/894) and the relevant commit log was:
 
 ```
 dev-tools/cmake: update to v3.13.4 (#894)
@@ -16,5 +16,5 @@ dev-tools/cmake: update to v3.13.4 (#894)
 
 Recall that a git commit hook is posted on the [wiki](https://github.com/openhpc/ohpc/wiki/git-commit-hooks) which you can use locally to highlight the component being changed.
 
-After landing changes, you should double check in OBS that the correct source tarball version has been pull into OBS. Once happy with the build (checking no failures on desired OS/architecture combinations), you can add the `built` label to the relevant issue tracker.  An example OBS screenshot from this `cmake` [example](https://build.openhpc.community/package/show/OpenHPC:1.3:Update7:Factory/cmake) post-commit shows the correct tarball version and all builds complete.
+After landing changes, you should double check in OBS that the correct source tarball version has been pull into OBS. Once happy with the build (checking no failures on desired OS/architecture combinations), you can add the `built` label to the relevant issue tracker.  An example OBS screenshot from this **cmake** [example](https://build.openhpc.community/package/show/OpenHPC:1.3:Update7:Factory/cmake) post-commit shows the correct tarball version and all builds complete.
 
