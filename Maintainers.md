@@ -16,6 +16,6 @@ dev-tools/cmake: update to v3.13.4 (#894)
 
 Recall that a git commit hook is posted on the [wiki](https://github.com/openhpc/ohpc/wiki/git-commit-hooks) which you can use locally to highlight the component being changed.
 
-After landing changes, you should double check in OBS that the correct source tarball version has been pulled into OBS. Once happy with the build (checking no failures on desired OS/architecture combinations), you can add the `built` label to the relevant issue tracker.  An example OBS screenshot from this **cmake** [example](https://build.openhpc.community/package/show/OpenHPC:1.3:Update7:Factory/cmake) post-commit shows the correct tarball version and all builds complete.
+After landing changes, you should double check in OBS that the correct source tarball version has been pulled into OBS. Once happy with the build (checking no failures on desired OS/architecture combinations), you can add the `built` label to the relevant issue tracker.  An example OBS screenshot from this **cmake** [example](https://build.openhpc.community/package/show/OpenHPC:1.3:Update7:Factory/cmake) post-commit shows the correct tarball version and all builds complete is shown below.
 
 ![](https://github.com/openhpc/ohpc/wiki/files/package_post_build.png)
