@@ -11,6 +11,7 @@ The roster of roles and individuals granted voting rights for the OpenHPC TSC ca
 
 ***
 ##### 2019
+* Feb. 13, 2019 Meeting [PDF](https://github.com/openhpc/ohpc/wiki/files/OpenHPC-TSC-Board-20190213-v1.0.pdf)
 * Jan. 30, 2019 Meeting [PDF](https://github.com/openhpc/ohpc/wiki/files/OpenHPC-TSC-Board-20190130-v1.0.pdf)
 * Jan. 16, 2019 Meeting [PDF](https://github.com/openhpc/ohpc/wiki/files/OpenHPC-TSC-Board-20190116-v1.0.pdf)
 
@@ -61,28 +62,25 @@ The roster of roles and individuals granted voting rights for the OpenHPC TSC ca
 * Feb. 07, 2017 Meeting: [PDF](http://bit.ly/ohpc20170207agenda)
 * Jan. 31, 2017 Meeting: [PDF](http://www.openhpc.community/wp-content/uploads/OpenHPC-TSC-Regular-Meeting-20170131.pdf)
 * Jan. 24, 2017 Meeting: [PDF](http://bit.ly/ohpctsc20170124agenda) 
-* Jan. 10, 2017 Meeting: [PDF](http://bit.ly/ohpctsc20170110agenda) | [MP3](http://bit.ly/ohpctsc20170110audio)
-* Dec. 13, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20161213agenda) | [MP3](http://bit.ly/ohpctsc20161213audio)
+* Jan. 10, 2017 Meeting: [PDF](http://bit.ly/ohpctsc20170110agenda) 
+* Dec. 13, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20161213agenda) 
 
 ##### 2016
-* Dec. 06, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20161206agenda) | [MP3](http://bit.ly/ohpctsc20161206audio) 
-* Nov. 29, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20161129agenda) | [MP3](http://bit.ly/ohpctsc20161129audio) 
-* Nov. 16, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20161116agenda) | [MP3](http://bit.ly/ohpctsc20161116audio)  
-* Nov. 08, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20161108agenda) | [MP3](http://bit.ly/ohpctsc20161108audio)
-* Nov. 01, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20161101agenda) | [MP3](http://bit.ly/ohpctsc20161101audio)
-* Oct. 18, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20161025agenda) | [MP3](http://bit.ly/ohpctsc20161025audio)
-* Oct. 18, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20161018agenda) | [MP3](http://bit.ly/ohpctsc20161018video)
-* Sept. 27, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20160927agenda) | [MP3](http://bit.ly/ohpctsc20160927video)
-* Sept. 20, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20160920agenda) | [MP3](http://bit.ly/ohpctsc20160920video)
-* Sept. 13, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20160913agenda) | _No recording available_
-* Sept. 6, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20160906agenda) | [MP4](http://bit.ly/ohpctsc20160906video)
-* August 30, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20160830agenda) | [MP4](http://bit.ly/ohpctsc20160830video)
-* August 23, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20160823agenda) | 
-* August 09, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20160809agenda) | [MP4](http://bit.ly/ohpctsc20160809video)
-* August 02, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20160802agenda) | [MP4](http://bit.ly/ohpctsc20160802video)
-    * Note the audio recording began after the start of the meeting. No substantive business occurred before the recording began.
-* July 26, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20160726agenda) | [MP4](http://bit.ly/ohpctsc20160726video) 
-* July 12, 2016 Meeting: [PDF](http://bit.ly/OHPCTSC20160712) | Contribute to the creation of the [Vision | Values](bit.ly/OHPCTSCVizVal) document!
+* Dec. 06, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20161206agenda)  
+* Nov. 29, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20161129agenda)  
+* Nov. 16, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20161116agenda)   
+* Nov. 08, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20161108agenda) 
+* Nov. 01, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20161101agenda) 
+* Oct. 18, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20161025agenda) 
+* Oct. 18, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20161018agenda) 
+* Sept. 27, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20160927agenda) 
+* Sept. 6, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20160906agenda) 
+* August 30, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20160830agenda) 
+* August 23, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20160823agenda) 
+* August 09, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20160809agenda) 
+* August 02, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20160802agenda) 
+* July 26, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20160726agenda) 
+* July 12, 2016 Meeting: [PDF](http://bit.ly/OHPCTSC20160712) 
 * June 28, 2016 Meeting: [PDF](http://bit.ly/ohpctsc20160628)
 * June 22, 2016 Meeting: [PDF](http://bit.ly/OpenHPCTSC20160614)
 * June 14, 2016 Meeting: [PDF](http://bit.ly/OpenHPCTSC20160614)
