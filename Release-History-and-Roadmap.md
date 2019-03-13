@@ -4,7 +4,7 @@ The table below highlights expected future releases that are currently on the ne
 
 | Release | Target Release Date | Expectations
 | :----:  | :----: | :---- |
-| 1.3.7 | Q1 2019 | Component version upgrades; target OS support for CentOS 7.6 and SLES12SP4.
+| 1.3.7 | Q1 2019 | Component version upgrades; target OS support for CentOS7.6 and SLES12SP4.
 
 #### Previous Releases
 A history of previous OpenHPC releases is highlighted below. Clicking on the version string will take you to the `Release Notes` for more detailed information on the changes in a particular release.
