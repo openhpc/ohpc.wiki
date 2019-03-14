@@ -4,13 +4,14 @@ The table below highlights expected future releases that are currently on the ne
 
 | Release | Target Release Date | Expectations
 | :----:  | :----: | :---- |
-| 1.3.7 | Q1 2019 | Component version upgrades; target OS support for CentOS7.6 and SLES12SP4.
+| 1.3.8 | Q2 2019 | Component version upgrades.
 
 #### Previous Releases
 A history of previous OpenHPC releases is highlighted below. Clicking on the version string will take you to the `Release Notes` for more detailed information on the changes in a particular release.
 
 | Release | Date |
 | :----: | :--- |
+| [1.3.7](https://github.com/openhpc/ohpc/releases/tag/v1.3.7.GA) | March 14, 2019 |
 | [1.3.6](https://github.com/openhpc/ohpc/releases/tag/v1.3.6.GA) | November 07, 2018 |
 | [1.3.5](https://github.com/openhpc/ohpc/releases/tag/v1.3.5.GA) | June 13, 2018 |
 | [1.3.4](https://github.com/openhpc/ohpc/releases/tag/v1.3.4.GA) | April 02, 2018 |
