@@ -63,3 +63,4 @@ Are you using elements of OpenHPC and would you like to see your site/organizati
 **<sub> 1/30/2019 </sub>** | **<sub> University of Nambia HPC Centre </sub>** | **<sub> Academic </sub>** | **<sub> Africa </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 48 </sub>** |
 **<sub> 3/7/2019 </sub>** | **<sub> College of Charleston </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 14 </sub>** |
 **<sub> 3/15/2019 </sub>** | **<sub> University of Kentucky </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 400 </sub>** |
+**<sub> 3/20/2019 </sub>** | **<sub> Universidade de São Paulo </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 128 </sub>** |
