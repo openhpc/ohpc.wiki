@@ -53,4 +53,4 @@ Previous membership lists:
 
 Linux Foundation Support
 
-* Jeff ErnstFriedman (OpenHPC Program Manager)
+* Neal Caidin (OpenHPC Program Manager)
