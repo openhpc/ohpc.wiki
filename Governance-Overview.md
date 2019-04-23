@@ -28,7 +28,7 @@ _Current members of the 2018-2019 OpenHPC TSC are as follows_:
 * Reese Baird (SpaceX)
 * Michael Karo (Altair)
 * Thomas Moschny (ParTec Cluster Competence Center)
-* Chris Downing (Red Oak Consulting)
+* Chris Downing (Amazon Web Services)
 
 ##### End-User/Site Representatives
 * Christopher Simmons (UT Dallas)
