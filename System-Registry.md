@@ -67,3 +67,5 @@ Are you using elements of OpenHPC and would you like to see your site/organizati
 **<sub> 5/8/2019 </sub>** | **<sub> Intel Labs </sub>** | **<sub> Academic Research </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 128 </sub>** |
 **<sub> 5/8/2019 </sub>** | **<sub> UT Dallas </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 1200 </sub>** |
 **<sub> 6/10/2019 </sub>** | **<sub> Azerbaijan State Oil and Industry University  </sub>** | **<sub> Researh  </sub>** | **<sub> Asia </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 20 </sub>** |
+**<sub> 6/12/2019 </sub>** | **<sub> Sandia National Laboratories </sub>** | **<sub> Government </sub>** | **<sub> Americas </sub>** | **<sub> TOSS </sub>** | **<sub> 2592 </sub>** |
+**<sub> 6/12/2019 </sub>** | **<sub> Juelich Supercomputing Centre </sub>** | **<sub> Academic </sub>** | **<sub> Europe </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 16 </sub>** |
