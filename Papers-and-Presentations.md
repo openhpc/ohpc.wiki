@@ -10,7 +10,7 @@ This page houses papers/presentations related to OpenHPC.
 ***
 ### Presentations
 
-* [ISC 2019](https://2019.isc-program.com/presentation/?id=bof110&sess=sess230)
+* [ISC 2019](https://2019.isc-program.com/presentation/?id=bof110&sess=sess230) [06/19/2019]
   * OpenHPC Birds of a Feather Session - [\[slides\]](https://github.com/openhpc/ohpc/wiki/files/presentations/openhpc-isc19-bof.pdf)
 * [SC18 Birds of a Feather](https://github.com/openhpc/ohpc/files/2589866/2018-OpenHPC-BoF-Session.pdf) [11/14/2018]
   * OpenHPC Birds of a Feather Session - [\[slides\]](https://github.com/openhpc/ohpc/files/2589866/2018-OpenHPC-BoF-Session.pdf)
