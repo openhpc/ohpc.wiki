@@ -70,3 +70,4 @@ Are you using elements of OpenHPC and would you like to see your site/organizati
 **<sub> 6/12/2019 </sub>** | **<sub> Sandia National Laboratories </sub>** | **<sub> Government </sub>** | **<sub> Americas </sub>** | **<sub> TOSS </sub>** | **<sub> 2592 </sub>** |
 **<sub> 6/12/2019 </sub>** | **<sub> Juelich Supercomputing Centre </sub>** | **<sub> Academic </sub>** | **<sub> Europe </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 16 </sub>** |
 **<sub> 6/26/2019 </sub>** | **<sub> DRFZ Deutsches Rheuma Forschungszentrum Berlin </sub>** | **<sub> Academic </sub>** | **<sub> Europe </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 8 </sub>** |
+**<sub> 7/12/2019 </sub>** | **<sub> IT University of Copenhagen </sub>** | **<sub> Academic </sub>** | **<sub> Europe </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 5 </sub>** |
