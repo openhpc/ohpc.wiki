@@ -1,7 +1,7 @@
 
 
 ***
-The Technical Steering Committee (TSC) for OpenHPC meets **every Wednesday at 8am Pacific.** To stay up-to-date, subscribe to the TSC [mailing list](https://lists.openhpc.community/mailman/listinfo/openhpc-tsc). 
+The Technical Steering Committee (TSC) for OpenHPC meets **biweekly on Wednesdays at 8am Pacific.** To stay up-to-date, subscribe to the TSC [mailing list](https://lists.openhpc.community/mailman/listinfo/openhpc-tsc). 
 
 * Call details are here: [TSC Weekly Meeting Call Info](https://github.com/openhpc/ohpc/wiki/TSC-Weekly-Meeting-Call-Info).
 * Subscribe to OpenHPC TSC [Mailing list](https://openhpc.groups.io/g/tsc/) and [Calendar](https://OpenHPC.groups.io/g/tsc/ics/0/622864197/feed.ics)
