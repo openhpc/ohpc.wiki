@@ -12,23 +12,24 @@ The TSC includes a variety of roles intended to help organize the work effort an
 ![TSC Overview](https://github.com/openhpc/ohpc/blob/master/misc/images/openhpc-tsc-overview.png)
 
 ***
-_Current members of the 2018-2019 OpenHPC TSC are as follows_:
+_Current members of the 2019-2020 OpenHPC TSC are as follows_:
 
 ##### Maintainers
-* Craig Gardner (SUSE)
-* Nirmala Sundararajan (Dell EMC)
-* Kevin Pedretti (Sandia)
-* David Brayford (LRZ)
-* Nam Pho (Harvard Medical School)
-* Cyrus Proctor (TACC)
-* Adrian Reber (Red Hat)
-* Paul Peltz (Los Alamos)
+* Reese	Baird (SpaceX)
+* Aaron	Blakeman (Intel)
+* David	Brayford (LRZ)
+* Chris	Downing	(Amazon Web Services)
+* Craig	Gardner	(SUSE)
+* Oguzhan Herkiloglu (Comodo)
+* Alex	Lovell-Troy (Cray)
 * Takayuki Okamoto (Fujitsu)
-* Janet Lebens (Cray)
-* Reese Baird (SpaceX)
-* Michael Karo (Altair)
-* Thomas Moschny (ParTec Cluster Competence Center)
-* Chris Downing (Amazon Web Services)
+* Kevin	Pedretti (Sandia National Laboratories)
+* Nam 	Pho (University of Washington)
+* Cyrus	Proctor	(Texas Advanced Computing Center)
+* Adrian Reber (Red Hat)
+* Ashish K Singh (Dell)
+* Raja Subramani (Dell)
+* Nirmala Sundararajan (Dell)
 
 ##### End-User/Site Representatives
 * Christopher Simmons (UT Dallas)
@@ -36,13 +37,9 @@ _Current members of the 2018-2019 OpenHPC TSC are as follows_:
 * Derek Simmel (PSC)
 
 ##### Upstream Component Development Representatives
-* Jeff Schutkoske (Cray)
+* Michael Karo (Altair)
 
-##### Testing Coordinators
-* Renato Golin (Linaro)
-* Karl W. Schulz (UT Austin)
-
-##### Project Leader
+##### Testing Coordinator(s)
 * Karl W. Schulz (UT Austin)
 
 Previous membership lists:
