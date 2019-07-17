@@ -1,3 +1,6 @@
+***
+_Members of the 2018-2019 OpenHPC TSC were as follows_:
+
 ##### Maintainers
 * Craig Gardner (SUSE)
 * Nirmala Sundararajan (Dell EMC)
@@ -28,3 +31,5 @@
 
 ##### Project Leader
 * Karl W. Schulz (UT Austin)
+
+_The 2018-2019 term spanned July 1, 2018 - June 30, 2019_
