@@ -41,6 +41,8 @@ This page houses papers/presentations related to OpenHPC.
 
  ***
 ### Tutorials
+* [PEARC19](https://pearc19.conference-program.com/presentation/?id=tut130&sess=sess112) [07/29/2019]
+  * Practical OpenHPC: Cluster Management, HPC Applications, Containers and Cloud - [\[slides\]](http://bit.ly/OHPC-PEARC19)
 * [PEARC17](https://pearc17.sched.com/event/AQ3J/getting-started-with-openhpc?iframe=no&w=100%&sidebar=yes&bg=no) [07/11/2017]
   * Getting Started with OpenHPC - [\[slides\]](https://goo.gl/NyiDmr)
 * [Open Source Summit Workshop 2018](https://ossna18.sched.com/event/FiC4) [08/28/2018]
