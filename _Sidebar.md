@@ -6,7 +6,7 @@
 
 [Component Deprecation](https://github.com/openhpc/ohpc/wiki/Component-Deprecation-Process)
 
-[Papers and Presentations](https://github.com/openhpc/ohpc/wiki/Papers-and-Presentations)
+[Papers, Presentations, Tutorials](https://github.com/openhpc/ohpc/wiki/Papers,--Presentations,-and-Tutorials)
 
 [Release History and Roadmap](https://github.com/openhpc/ohpc/wiki/Release-History-and-Roadmap)
 
