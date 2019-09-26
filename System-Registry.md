@@ -74,3 +74,4 @@ Are you using elements of OpenHPC and would you like to see your site/organizati
 **<sub> 7/19/2019 </sub>** | **<sub> Czech Technical University,  Research Center for Informatics </sub>** | **<sub> Academic </sub>** | **<sub> Europe </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 33 </sub>** |
 **<sub> 8/5/2019 </sub>** | **<sub> Czech Technical University, CIIRC </sub>** | **<sub> Academic </sub>** | **<sub> Europe </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 12 </sub>** |
 **<sub> 8/20/2019 </sub>** | **<sub> Inception Institute of Artificial Intelligence </sub>** | **<sub> Industry </sub>** | **<sub> Asia </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 16 </sub>** |
+**<sub> 9/26/2019 </sub>** | **<sub> Informatics & Telecommunications Department / National & Kapodistrian University of Athens </sub>** | **<sub> Academic </sub>** | **<sub> Europe </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 10 </sub>** |
