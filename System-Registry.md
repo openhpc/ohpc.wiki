@@ -76,3 +76,4 @@ Are you using elements of OpenHPC and would you like to see your site/organizati
 **<sub> 8/20/2019 </sub>** | **<sub> Inception Institute of Artificial Intelligence </sub>** | **<sub> Industry </sub>** | **<sub> Asia </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 16 </sub>** |
 **<sub> 9/26/2019 </sub>** | **<sub> Informatics & Telecommunications Department / National & Kapodistrian University of Athens </sub>** | **<sub> Academic </sub>** | **<sub> Europe </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 10 </sub>** |
 **<sub> 10/10/2019 </sub>** | **<sub> University of Ulsan, Korea </sub>** | **<sub> Academic </sub>** | **<sub> Asia </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 132 </sub>** |
+**<sub> 10/24/2019 </sub>** | **<sub> GSI Helmholtz Centre for Heavy Ion Research </sub>** | **<sub> Academic </sub>** | **<sub> Europe </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 130 </sub>** |
