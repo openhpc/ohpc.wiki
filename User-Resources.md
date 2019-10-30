@@ -17,4 +17,4 @@
 
 
 ##### Slack Channel
-* [Join OpenHPC on Slack](https://join.slack.com/t/openhpc/shared_invite/enQtMzAwNTM0OTI2NjkwLWMwMDY5N2ZkMTRlNWMzYWRkZmY0MzhiMzQ3NTVkOTAwMzNiYzYzMjYxNThmYTk3NTY2NzA2NjZhY2I3NDhiNjA)
+* [Join OpenHPC on Slack](https://join.slack.com/t/openhpc/shared_invite/enQtODAyNTgyMTUyNDUwLWIyMjc5MmJlMjJlY2ExNzYyYzcyN2M3OTkyMTcwOWI4YzlkMmEyMzIzODZhYzIxYzIwZDE2NWEyNmMzNzVhMTY)
