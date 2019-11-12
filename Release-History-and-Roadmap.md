@@ -4,7 +4,6 @@ The table below highlights expected future releases that are currently on the ne
 
 | Release | Target Release Date | Expectations
 | :----:  | :----: | :---- |
-| 1.3.9 | Nov. 2019| Updated component revisions and target support for CentOS 7.7 an SLES12SP4.
 | 2.0| 2H 2019 | Target support for newer distros: CentOS 8.0 and OpenSUSE Leap 15.1 (dependent on availability of upstream distro releases).
 
 #### Previous Releases
@@ -12,6 +11,7 @@ A history of previous OpenHPC releases is highlighted below. Clicking on the ver
 
 | Release | Date |
 | :----: | :--- |
+| [1.3.9](https://github.com/openhpc/ohpc/releases/tag/v1.3.9.GA) | November 12, 2019 |
 | [1.3.8.1](https://github.com/openhpc/ohpc/releases/tag/v1.3.8.1.GA) | August 20, 2019 |
 | [1.3.8](https://github.com/openhpc/ohpc/releases/tag/v1.3.8.GA) | June 11, 2019 |
 | [1.3.7.1](https://github.com/openhpc/ohpc/releases/tag/v1.3.7.1.GA) | April 11, 2019 |
