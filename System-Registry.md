@@ -78,3 +78,5 @@ Are you using elements of OpenHPC and would you like to see your site/organizati
 **<sub> 10/10/2019 </sub>** | **<sub> University of Ulsan, Korea </sub>** | **<sub> Academic </sub>** | **<sub> Asia </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 132 </sub>** |
 **<sub> 10/24/2019 </sub>** | **<sub> GSI Helmholtz Centre for Heavy Ion Research </sub>** | **<sub> Academic </sub>** | **<sub> Europe </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 130 </sub>** |
 **<sub> 11/12/2019 </sub>** | **<sub> University of Pisa </sub>** | **<sub> Academic </sub>** | **<sub> Europe </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 252 </sub>** |
+**<sub> 11/16/2019 </sub>** | **<sub> Fermilab  </sub>** | **<sub> Government </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 112 </sub>** |
+**<sub> 11/17/2019 </sub>** | **<sub> Fluid Numerics, LLC </sub>** | **<sub>  </sub>** | **<sub>  </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> Flexible </sub>** |
