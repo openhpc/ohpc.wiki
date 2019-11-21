@@ -82,3 +82,4 @@ Are you using elements of OpenHPC and would you like to see your site/organizati
 **<sub> 11/17/2019 </sub>** | **<sub> Fluid Numerics, LLC </sub>** | **<sub>  </sub>** | **<sub>  </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> Flexible </sub>** |
 **<sub> 11/19/2019 </sub>** | **<sub> South Dakota State University </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 60 </sub>** |
 **<sub> 11/19/2019 </sub>** | **<sub> CBGP </sub>** | **<sub> Academic </sub>** | **<sub> Europe </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 10 </sub>** |
+**<sub> 11/21/2019 </sub>** | **<sub> Stanford Research Computing Center </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 180 </sub>** |
