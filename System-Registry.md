@@ -84,3 +84,4 @@ Are you using elements of OpenHPC and would you like to see your site/organizati
 **<sub> 11/19/2019 </sub>** | **<sub> CBGP </sub>** | **<sub> Academic </sub>** | **<sub> Europe </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 10 </sub>** |
 **<sub> 11/21/2019 </sub>** | **<sub> Stanford Research Computing Center </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 180 </sub>** |
 **<sub> 11/25/2019 </sub>** | **<sub> College of Charleston </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 18 </sub>** |
+**<sub> 11/25/2019 </sub>** | **<sub> Florida Atlantic University </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 160 </sub>** |
