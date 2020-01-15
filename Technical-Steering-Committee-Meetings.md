@@ -10,6 +10,9 @@ The rules establishing the proceedings of the TSC can be found [here](http://ope
 The roster of roles and individuals granted voting rights for the OpenHPC TSC can be found on the [Governance Overview](https://github.com/openhpc/ohpc/wiki/Governance-Overview) page.
 
 ***
+##### 2020
+* Jan. 15, 2020 Meeting [PDF](https://github.com/openhpc/ohpc/wiki/files/OpenHPC-TSC-Board-20200115.pdf)
+
 ##### 2019
 
 * Dec. 04, 2019 Meeting [PDF](https://github.com/openhpc/ohpc/wiki/files/OpenHPC-TSC-Board-20191204.pdf)
