@@ -87,3 +87,4 @@ Are you using elements of OpenHPC and would you like to see your site/organizati
 **<sub> 11/25/2019 </sub>** | **<sub> Florida Atlantic University </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 160 </sub>** |
 **<sub> 11/26/2019 </sub>** | **<sub> Binghamton University </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 8 </sub>** |
 **<sub> 1/15/2020 </sub>** | **<sub> Linaro Limited </sub>** | **<sub> Industry </sub>** | **<sub> Europe </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 6 </sub>** |
+**<sub> 4/9/2020 </sub>** | **<sub> Shanghai LANEver AI Machine Co., Ltd. </sub>** | **<sub> Industry </sub>** | **<sub> Asia </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 64 </sub>** |
