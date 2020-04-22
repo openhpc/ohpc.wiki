@@ -12,6 +12,7 @@ The roster of roles and individuals granted voting rights for the OpenHPC TSC ca
 ***
 ##### 2020
 
+* Apr. 22, 2020 Meeting [PDF](https://github.com/openhpc/ohpc/wiki/files/OpenHPC-TSC-Board-20200422.pdf)
 * Apr. 08, 2020 Meeting [PDF](https://github.com/openhpc/ohpc/wiki/files/OpenHPC-TSC-Board-20200408.pdf)
 * Mar. 25, 2020 Meeting [PDF](https://github.com/openhpc/ohpc/wiki/files/OpenHPC-TSC-Board-20200325.pdf)
 * Mar. 11, 2020 Meeting [PDF](https://github.com/openhpc/ohpc/wiki/files/OpenHPC-TSC-Board-20200311.pdf)
