@@ -15,8 +15,10 @@
 * Ansible based recipes:
   * [Vanilla recipe using Ansible (LANL)](https://github.com/lanl/ansible-ohpc-vanilla)
   * [Ansible playbook for OpenHPC (Linaro)](https://github.com/Linaro/ansible-playbook-for-ohpc)
+  * [OpenHPC Ansible Role (StackHPC)](https://github.com/stackhpc/ansible-role-openhpc)
 * [Cross Platform Provisioning Assembly for Warewulf (Fujitsu)](https://github.com/NaohiroTamura/cross-sms-aarch64.sh)
-   * allows creation and assembly of `aarch64` images on existing `x86_64` host using containers
+   * allows creation and assembly of `aarch64` images on existing `x86_64` host using containers 
+
 
 
 ##### Slack Channel
