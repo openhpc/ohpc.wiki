@@ -31,9 +31,6 @@ This page summarizes the packaged components available in the OpenHPC repository
 - **`spack`** https://github.com/LLNL/spack
 - **`valgrind`** http://www.valgrind.org
 
-### Updates of Distro-provided packages:
-- **`python3-Cython`** http://www.cython.org
-
 ### IO Libraries:
 - **`adios`** http://www.olcf.ornl.gov/center-projects/adios
 - **`hdf5`** http://www.hdfgroup.org/HDF5
@@ -43,8 +40,6 @@ This page summarizes the packaged components available in the OpenHPC repository
 - **`phdf5`** http://www.hdfgroup.org/HDF5
 - **`pnetcdf`** http://cucis.ece.northwestern.edu/projects/PnetCDF
 - **`sionlib`** http://www.fz-juelich.de/ias/jsc/EN/Expertise/Support/Software/SIONlib/_node.html
-
-### Lustre packages:
 
 ### MPI Runtime/Transport Families:
 - **`Intel MPI Compatibility Package`** https://github.com/openhpc/ohpc
