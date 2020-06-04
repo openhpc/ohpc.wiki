@@ -46,7 +46,7 @@ This page summarizes the packaged components available in the OpenHPC repository
 
 ### Lustre packages:
 
-### MPI Runtime Families:
+### MPI Runtime/Transport Families:
 - **`Intel MPI Compatibility Package`** https://github.com/openhpc/ohpc
 - **`libfabric`** http://www.github.com/ofiwg/libfabric
 - **`mpich`** http://www.mpich.org
@@ -85,7 +85,6 @@ This page summarizes the packaged components available in the OpenHPC repository
 
 ### Provisioning Tools:
 - **`warewulf`** http://warewulf.lbl.gov
-- **`warewulf-common-ohpc-localdb`** http://warewulf.lbl.gov
 
 ### Resource Management:
 - **`PBSPro`** https://github.com/PBSPro/pbspro
