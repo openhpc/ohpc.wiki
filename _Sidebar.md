@@ -1,10 +1,8 @@
 [Home](https://github.com/openhpc/ohpc/wiki)
 
----
 #### Major Version Series:
 * [1.3.X](https://github.com/openhpc/ohpc/wiki/1.3.X)
 * [[2.X]]
----
 
 [Component List](https://github.com/openhpc/ohpc/wiki/Component-List-v2.0)
 
