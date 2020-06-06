@@ -1,7 +1,7 @@
 [Home](https://github.com/openhpc/ohpc/wiki)
 
 Major Version Series:
-* [[1.3.X]]
+* [1.3.X](https://github.com/openhpc/ohpc/wiki/1.3.9)
 * [[2.X]]
 
 
