@@ -1,6 +1,8 @@
 [Home](https://github.com/openhpc/ohpc/wiki)
 
-[Component List](https://github.com/openhpc/ohpc/wiki/Component-List-v1.3.9)
+
+
+[Component List](https://github.com/openhpc/ohpc/wiki/Component-List-v2.0)
 
 [Component Suggestions](https://github.com/openhpc/ohpc/wiki/Component-Suggestions)
 
