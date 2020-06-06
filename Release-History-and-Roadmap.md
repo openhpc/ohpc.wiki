@@ -4,13 +4,14 @@ The table below highlights expected future releases that are currently on the ne
 
 | Release | Target Release Date | Expectations
 | :----:  | :----: | :---- |
-| 2.0| Q1 2020 | Target support for newer distros: CentOS 8.0 and OpenSUSE Leap 15.1 (dependent on availability of upstream distro releases).
+| 2.0| Q3 2020 | Target support for newer distros: CentOS 8.1 and OpenSUSE Leap 15.1
 
 #### Previous Releases
 A history of previous OpenHPC releases is highlighted below. Clicking on the version string will take you to the `Release Notes` for more detailed information on the changes in a particular release.
 
 | Release | Date |
 | :----: | :--- |
+| [2.0RC1](https://github.com/openhpc/ohpc/releases/tag/v2.0RC1) | June 05, 2020 |
 | [1.3.9](https://github.com/openhpc/ohpc/releases/tag/v1.3.9.GA) | November 12, 2019 |
 | [1.3.8.1](https://github.com/openhpc/ohpc/releases/tag/v1.3.8.1.GA) | August 20, 2019 |
 | [1.3.8](https://github.com/openhpc/ohpc/releases/tag/v1.3.8.GA) | June 11, 2019 |
