@@ -89,3 +89,4 @@ Are you using elements of OpenHPC and would you like to see your site/organizati
 **<sub> 1/15/2020 </sub>** | **<sub> Linaro Limited </sub>** | **<sub> Industry </sub>** | **<sub> Europe </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 6 </sub>** |
 **<sub> 4/9/2020 </sub>** | **<sub> Shanghai LANEver AI Machine Co., Ltd. </sub>** | **<sub> Industry </sub>** | **<sub> Asia </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 64 </sub>** |
 **<sub> 5/12/2020 </sub>** | **<sub> Private Aerospace Concern </sub>** | **<sub> Industry </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 4 </sub>** |
+**<sub> 6/5/2020 </sub>** | **<sub> Stanford High Performance Computing Center </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 1100 </sub>** |
