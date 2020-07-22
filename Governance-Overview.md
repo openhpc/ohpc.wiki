@@ -46,6 +46,7 @@ _Current members of the 2019-2020 OpenHPC TSC are as follows_:
 * Karl W. Schulz (UT Austin)
 
 Previous membership lists:
+* [2019 to 2020](Technical-Steering-Committee-2019-to-2020)
 * [2018 to 2019](Technical-Steering-Committee-2018-to-2019)
 * [2017 to 2018](Technical-Steering-Committee-2017-to-2018)
 * [2016 to 2017](Technical-Steering-Committee-2016-to-2017)
