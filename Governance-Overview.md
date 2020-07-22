@@ -12,34 +12,33 @@ The TSC includes a variety of roles intended to help organize the work effort an
 ![TSC Overview](https://github.com/openhpc/ohpc/blob/master/misc/images/openhpc-tsc-overview.png)
 
 ***
-_Current members of the 2019-2020 OpenHPC TSC are as follows_:
+_Current members of the 2020-2021 OpenHPC TSC are as follows_:
 
 ##### Maintainers
 * Reese	Baird (SpaceX)
-* Aaron	Blakeman (Intel)
 * David	Brayford (LRZ)
 * Chris	Downing	(Amazon Web Services)
 * Craig	Gardner	(SUSE)
-* Oguzhan Herkiloglu (Comodo)
-* Alex	Lovell-Troy (Cray)
-* Takayuki Okamoto (Fujitsu)
-* Kevin	Pedretti (Sandia National Laboratories)
-* Nam 	Pho (University of Washington)
-* Cyrus	Proctor	(Texas Advanced Computing Center)
+* Stephen Harrell (TACC)
+* Nam Pho (University of Washington)
+* Cyrus	Proctor	(Speqtral Quantum Technologies)
 * Adrian Reber (Red Hat)
-* Ashish K Singh (Dell)
+* Jeremy Siadal (Intel)
 * Raja Subramani (Dell)
 * Nirmala Sundararajan (Dell)
+* Srinath Vadlamani (Arm)
 
 ##### End-User/Site Representatives
-* Christopher Simmons (UT Dallas)
 * Eric Coulter (Indiana University)
-* Derek Simmel (PSC)
+* Caetano Melone (Stanford)
+* Christopher Simmons (UT Dallas)
+* Derek Simmel (Pittsburgh Supercomputing Center)
 
 ##### Upstream Component Development Representatives
 * Michael Karo (Altair)
 
 ##### Testing Coordinator(s)
+* Paul Isaacs (Linaro)
 * Karl W. Schulz (UT Austin)
 
 ##### Project Leader
