@@ -43,6 +43,8 @@ This page houses papers/presentations related to OpenHPC.
 
  ***
 ### Tutorials
+* [PEARC20](https://pearc20.sched.com/event/cnSj/tutorial-full-customizing-openhpc-integrating-additional-software-and-provisioning-new-services-including-open-ondemand) [07/28/2020]
+  *  Customizing OpenHPC: Integrating Additional Software and Provisioning New Services including Open OnDemand [\[exercises/slides\]](https://openhpc.github.io/cloudwg/tutorials/pearc20/pearc20.html) 
 * [PEARC19](https://pearc19.conference-program.com/presentation/?id=tut130&sess=sess112) [07/29/2019]
   * Practical OpenHPC: Cluster Management, HPC Applications, Containers and Cloud - [\[slides\]](http://bit.ly/OHPC-PEARC19)
 * [One Intel Station at SC18](https://www.inteleventexpress.com/One-Intel-Station/welcome.htm) [11/12/2018]
