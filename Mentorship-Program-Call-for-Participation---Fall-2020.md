@@ -1,9 +1,9 @@
 [OpenHPC](https://openhpc.community) was formed with the motivation to more efficiently build, test, deliver and configure integrated HPC software components and tools. Launched initially in November 2015, and formalized as a collaborative Linux Foundation project in June 2016, OpenHPC currently has over 35 members from academia, research labs, and industry. To date, the OpenHPC software stack aggregates a variety of software [components](https://github.com/openhpc/ohpc/wiki/Component-List-v2.0) ranging from administrative tools like bare-metal provisioning and resource management to end-user development libraries that span a range of scientific/numerical uses. OpenHPC adopts a familiar package repository delivery model and provides builds for multiple Linux distributions and architectures.
 
-**Technologies**: high performance computing, scientific computing, cluster management
+### Technologies: 
+high performance computing, scientific computing, cluster management
 
-**Mentorship Program:  \
-**
+**Mentorship Program:**
 
 OpenHPC is currently accepting applications for a new mentorship program that aims to give  students practical experience contributing to an open-source project and an opportunity to work with volunteers from the project’s [Technical Steering Committee](https://github.com/openhpc/ohpc/wiki/Governance-Overview) (TSC). This initial program will occur during the Fall of 2020 with future versions expected to occur during the summer.  Potential student** project ideas** for the Fall 2020 variant are highlighted as follows:
 
