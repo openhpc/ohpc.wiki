@@ -30,6 +30,6 @@ OpenHPC is currently accepting applications for a new mentorship program that ai
 *   Level of effort: selected mentees are expected to meet with OpenHPC mentors remotely on a weekly basis and contribute at least 10 hours per week on average 
 *   Submission elements: interested applicants are invited to submit the following in support of their application:
     *   recent resume or CV
-    *   1-page personal statement highlighting your background, Linux experience interest in the OpenHPC community, and desired project(s). You are free to choose from the project ideas outlined above or to propose alternatives.
+    *   1-page personal statement highlighting your background, Linux experience, interest in the OpenHPC community, and desired project(s). You are free to choose from the project ideas outlined above or to propose alternatives.
     *   a copy of official University transcript that includes major and current GPA
 *   <span style="text-decoration:underline;">Application Deadline</span>: September 07, 2020
