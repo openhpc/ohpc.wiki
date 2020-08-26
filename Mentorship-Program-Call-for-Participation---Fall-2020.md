@@ -32,4 +32,4 @@ OpenHPC is currently accepting applications for a new mentorship program that ai
     *   recent resume or CV
     *   1-page personal statement highlighting your background, Linux experience, interest in the OpenHPC community, and desired project(s). You are free to choose from the project ideas outlined above or to propose alternatives.
     *   a copy of official University transcript that includes major and current GPA
-*   <span style="text-decoration:underline;">Application Deadline</span>: September 07, 2020
+*   <span style="text-decoration:underline;">Application Deadline</span>: **September 07, 2020**
