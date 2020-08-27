@@ -10,6 +10,8 @@
 
 [Component Deprecation](https://github.com/openhpc/ohpc/wiki/Component-Deprecation-Process)
 
+[Mentorship Program](https://github.com/openhpc/ohpc/wiki/Mentorship-Program-Call-for-Participation---Fall-2020)
+
 [Papers, Presentations, Tutorials](https://github.com/openhpc/ohpc/wiki/Papers,--Presentations,-and-Tutorials)
 
 [Release History and Roadmap](https://github.com/openhpc/ohpc/wiki/Release-History-and-Roadmap)
