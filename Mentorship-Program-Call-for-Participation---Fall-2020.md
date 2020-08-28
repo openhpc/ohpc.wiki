@@ -34,3 +34,5 @@ OpenHPC is currently accepting applications for a new mentorship program that ai
     *   a copy of official University transcript that includes major and current GPA
 *   <span style="text-decoration:underline;">Application Deadline</span>: **September 07, 2020**
 * Apply at: [Linux Foundation Community Bridge](https://people.communitybridge.org/project/7a0a21ed-feb9-4dd4-b315-04ee20c0f4a4)
+* Direct questions to: < mentorship@openhpc.community>
+
