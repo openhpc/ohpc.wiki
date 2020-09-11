@@ -2,7 +2,7 @@ The OpenHPC TSC generally meets every other Wednesday at 8am Pacific.
 
 
 Please join the TSC meeting from your computer, tablet or smartphone.  
-[https://zoom.us/j/773628205?pwd=KzBGT2tNS2ZGSGZMYWJva3FRdXcwUT09](https://zoom.us/j/773628205?pwd=KzBGT2tNS2ZGSGZMYWJva3FRdXcwUT09). 
+[https://zoom.us/j/773628205?pwd=KzBGT2tNS2ZGSGZMYWJva3FRdXcwUT09](https://zoom.us/j/773628205?pwd=KzBGT2tNS2ZGSGZMYWJva3FRdXcwUT09)   
 Passcode is required by Zoom, but is embedded in this link.  
 
 
