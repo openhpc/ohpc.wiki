@@ -8,6 +8,7 @@ Passcode is required by Zoom, but is embedded in this link.
 
 You can also dial in using your phone or iPhone one-tap :  
 * US: +16465588656,,773628205#  or +16699006833,,773628205#  
+
 Or Telephone:  
 * Dial(for higher quality, dial a number based on your current location):  
     * US: +1 646 558 8656  
