@@ -2,7 +2,7 @@ The OpenHPC TSC generally meets every other Wednesday at 8am Pacific.
 
 
 Please join the TSC meeting from your computer, tablet or smartphone.
-[https://zoom.us/j/773628205](https://zoom.us/j/773628205) - No pin required for regular TSC meetings.
+[https://zoom.us/j/773628205?pwd=KzBGT2tNS2ZGSGZMYWJva3FRdXcwUT09](https://zoom.us/j/773628205?pwd=KzBGT2tNS2ZGSGZMYWJva3FRdXcwUT09) - Passcode is required by Zoom, but is embedded in this link.
 
 
 You can also dial in using your phone.
@@ -14,6 +14,7 @@ Or Telephone:
             +1 669 900 6833
 
 Meeting ID: 773 628 205
+Passcode: 511208
 
 [International numbers available](https://zoom.us/zoomconference?m=5gVPnokLT25AiNsLiulEreZDJaSrbAEg)
 
