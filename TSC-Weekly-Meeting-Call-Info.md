@@ -6,13 +6,12 @@ Please join the TSC meeting from your computer, tablet or smartphone.
 Passcode is required by Zoom, but is embedded in this link.  
 
 
-You can also dial in using your phone.  
-Or iPhone one-tap :  
-    US: +16465588656,,773628205#  or +16699006833,,773628205#. 
+You can also dial in using your phone or iPhone one-tap :  
+* US: +16465588656,,773628205#  or +16699006833,,773628205#. 
 Or Telephone:  
-    Dial(for higher quality, dial a number based on your current location):  
-        US: +1 646 558 8656  
-            +1 669 900 6833  
+* Dial(for higher quality, dial a number based on your current location):  
+    * US: +1 646 558 8656  
+    * +1 669 900 6833  
 
 Meeting ID: 773 628 205 
 Passcode: 511208 
