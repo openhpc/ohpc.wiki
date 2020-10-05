@@ -83,7 +83,7 @@ This page summarizes the packaged components available in the OpenHPC repository
 - **`warewulf`** http://warewulf.lbl.gov
 
 ### Resource Management:
-- **`PBSPro`** https://github.com/PBSPro/pbspro
+- **`OpenPBS`** http://www.openpbs.org
 - **`pmix`** https://pmix.github.io/pmix
 - **`slurm`** https://slurm.schedmd.com
 
