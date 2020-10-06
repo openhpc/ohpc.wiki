@@ -1,4 +1,4 @@
-The OpenHPC package repository supports the rsync protocol to ease local site mirroring. 
+In addition to providing standard package repositories for use with `yum` and `zypper`, OpenHPC repos support the rsync protocol to ease local site mirroring.
 
 #### 1.3.x branch example
 The following command will download all of the binary RPMs and repo metadata from OHPC v1.3, as well as subsequent updates in that release series:
