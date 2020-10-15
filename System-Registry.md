@@ -95,3 +95,4 @@ Are you using elements of OpenHPC and would you like to see your site/organizati
 **<sub> 9/7/2020 </sub>** | **<sub> Boston Children's Hospital </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 30 </sub>** |
 **<sub> 9/21/2020 </sub>** | **<sub> UT Arlington </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 48 </sub>** |
 **<sub> 10/6/2020 </sub>** | **<sub> University of Siegen </sub>** | **<sub> Academic </sub>** | **<sub> Europe </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 450 </sub>** |
+**<sub> 10/14/2020 </sub>** | **<sub> University of Arizona </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 381 </sub>** |
