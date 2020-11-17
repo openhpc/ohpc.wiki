@@ -97,3 +97,4 @@ Are you using elements of OpenHPC and would you like to see your site/organizati
 **<sub> 10/6/2020 </sub>** | **<sub> University of Siegen </sub>** | **<sub> Academic </sub>** | **<sub> Europe </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 450 </sub>** |
 **<sub> 10/14/2020 </sub>** | **<sub> University of Arizona </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 381 </sub>** |
 **<sub> 10/27/2020 </sub>** | **<sub> RICEST-Phlvnzdh </sub>** | **<sub> Academic </sub>** | **<sub> Asia </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 5 </sub>** |
+**<sub> 11/17/2020 </sub>** | **<sub> University of Latvia </sub>** | **<sub> Academic </sub>** | **<sub> Europe </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 9 </sub>** |
