@@ -6,8 +6,8 @@
 * [OpenHPC via rsync](https://github.com/openhpc/ohpc/wiki/Repository-Access-via-rsync)
     * Instructions for mirroring the OpenHPC repositories with rsync
 
-* [Getting started with OpenHPC](https://goo.gl/NyiDmr)
-    * Tutorial presented at PEARC '17 Confernece
+* [OpenHPC Tutorials](https://openhpc.github.io/cloudwg/)
+    * Collection of OpenHPC-related tutorials
 
 ##### Other installation recipes leveraging OpenHPC
 * [XSEDE Compatible Basic Cluster](https://github.com/XSEDE/CRI_XCBC/tree/master/doc)
