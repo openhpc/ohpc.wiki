@@ -13,7 +13,7 @@
 
 #### 3rd Party Efforts Leveraging OpenHPC
 
-_The links below provide pointers to other community and commercial efforts that make use of OpenHPC.  These links are provided for convenience and are not tested or supported by the OpenHPC Linux Foundation project._ 
+_The links below provide pointers to other community and commercial efforts that make use of OpenHPC.  These links are provided as a convenience and are not tested or supported directly by the OpenHPC Linux Foundation project._ 
 
 ##### External installation recipes leveraging OpenHPC
 * [XSEDE Compatible Basic Cluster](https://github.com/XSEDE/CRI_XCBC/tree/master/doc)
@@ -23,11 +23,14 @@ _The links below provide pointers to other community and commercial efforts that
   * [Ansible playbook for OpenHPC (Linaro)](https://github.com/Linaro/ansible-playbook-for-ohpc)
   * [OpenHPC Ansible Role (StackHPC)](https://github.com/stackhpc/ansible-role-openhpc)
 
-#### External Tools:
+##### External Tools:
 * [Cross Platform Provisioning Assembly for Warewulf (Fujitsu)](https://github.com/NaohiroTamura/cross-sms-aarch64.sh)
    * allows creation and assembly of `aarch64` images on existing `x86_64` host using containers 
 
-
+##### Commercial offerings leveraging OpenHPC:
+* [Lenovo Intelligent Computing Orchestration (LiCO)](https://lenovopress.com/lp0858-lenovo-intelligent-computing-orchestration-lico)
+* [Qlustar](https://www.qlustar.com/)
+* [Bright Computing](https://kb.brightcomputing.com/knowledge-base/how-do-i-enable-openhpc-2-0-on-a-bright-cluster/)
 
 ##### Slack Channel
 * [Join OpenHPC on Slack](https://join.slack.com/t/openhpc/shared_invite/enQtODAyNTgyMTUyNDUwLWIyMjc5MmJlMjJlY2ExNzYyYzcyN2M3OTkyMTcwOWI4YzlkMmEyMzIzODZhYzIxYzIwZDE2NWEyNmMzNzVhMTY)
