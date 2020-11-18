@@ -1,7 +1,7 @@
-##### Official Community Collateral
+#### Official Community Collateral
 
-* [Install Guides for OpenHPC](https://github.com/openhpc/ohpc/blob/obs/OpenHPC_1.3.3_Factory/README.md)
-    * Recipes for installing the latest release of OpenHPC
+* [Install Guides for OpenHPC](https://github.com/openhpc/ohpc/wiki/2.x)
+    * Recipes for installing the latest release of OpenHPC 2.x
 
 * [OpenHPC via rsync](https://github.com/openhpc/ohpc/wiki/Repository-Access-via-rsync)
     * Instructions for mirroring the OpenHPC repositories with rsync
@@ -9,6 +9,7 @@
 * [OpenHPC Tutorials](https://openhpc.github.io/cloudwg/)
     * Collection of OpenHPC-related tutorials
 
+---
 ##### Other installation recipes leveraging OpenHPC
 * [XSEDE Compatible Basic Cluster](https://github.com/XSEDE/CRI_XCBC/tree/master/doc)
     * Quickstart guide for an OpenHPC-based development cluster using ansible and Virtual Box developed by NSF's Extreme Science and Engineering Discovery Environment
