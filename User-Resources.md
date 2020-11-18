@@ -1,6 +1,6 @@
-##### Community Collateral
+##### Official Community Collateral
 
-* [Official Install Guides for OpenHPC](https://github.com/openhpc/ohpc/blob/obs/OpenHPC_1.3.3_Factory/README.md)
+* [Install Guides for OpenHPC](https://github.com/openhpc/ohpc/blob/obs/OpenHPC_1.3.3_Factory/README.md)
     * Recipes for installing the latest release of OpenHPC
 
 * [OpenHPC via rsync](https://github.com/openhpc/ohpc/wiki/Repository-Access-via-rsync)
