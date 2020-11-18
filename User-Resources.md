@@ -9,6 +9,7 @@
 * [OpenHPC Tutorials](https://openhpc.github.io/cloudwg/)
     * Collection of OpenHPC-related tutorials
 
+* [Join OpenHPC on Slack](https://join.slack.com/t/openhpc/shared_invite/enQtODAyNTgyMTUyNDUwLWIyMjc5MmJlMjJlY2ExNzYyYzcyN2M3OTkyMTcwOWI4YzlkMmEyMzIzODZhYzIxYzIwZDE2NWEyNmMzNzVhMTY)
 ---
 
 #### 3rd Party Efforts Leveraging OpenHPC
@@ -32,5 +33,3 @@ _The links below provide pointers to other community and commercial efforts that
 * [Qlustar](https://www.qlustar.com/)
 * [Bright Computing](https://kb.brightcomputing.com/knowledge-base/how-do-i-enable-openhpc-2-0-on-a-bright-cluster/)
 
-##### Slack Channel
-* [Join OpenHPC on Slack](https://join.slack.com/t/openhpc/shared_invite/enQtODAyNTgyMTUyNDUwLWIyMjc5MmJlMjJlY2ExNzYyYzcyN2M3OTkyMTcwOWI4YzlkMmEyMzIzODZhYzIxYzIwZDE2NWEyNmMzNzVhMTY)
