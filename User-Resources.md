@@ -10,13 +10,20 @@
     * Collection of OpenHPC-related tutorials
 
 ---
-##### Other installation recipes leveraging OpenHPC
+
+#### 3rd Party Efforts Leveraging OpenHPC
+
+_The links below provide pointers to other community and commercial efforts that make use of OpenHPC.  These links are provided for convenience and are not tested or supported by the OpenHPC Linux Foundation project._ 
+
+##### External installation recipes leveraging OpenHPC
 * [XSEDE Compatible Basic Cluster](https://github.com/XSEDE/CRI_XCBC/tree/master/doc)
     * Quickstart guide for an OpenHPC-based development cluster using ansible and Virtual Box developed by NSF's Extreme Science and Engineering Discovery Environment
 * Ansible based recipes:
   * [Vanilla recipe using Ansible (LANL)](https://github.com/lanl/ansible-ohpc-vanilla)
   * [Ansible playbook for OpenHPC (Linaro)](https://github.com/Linaro/ansible-playbook-for-ohpc)
   * [OpenHPC Ansible Role (StackHPC)](https://github.com/stackhpc/ansible-role-openhpc)
+
+#### External Tools:
 * [Cross Platform Provisioning Assembly for Warewulf (Fujitsu)](https://github.com/NaohiroTamura/cross-sms-aarch64.sh)
    * allows creation and assembly of `aarch64` images on existing `x86_64` host using containers 
 
