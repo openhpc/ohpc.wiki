@@ -23,6 +23,8 @@ _The links below provide pointers to other community and commercial efforts that
   * [Vanilla recipe using Ansible (LANL)](https://github.com/lanl/ansible-ohpc-vanilla)
   * [Ansible playbook for OpenHPC (Linaro)](https://github.com/Linaro/ansible-playbook-for-ohpc)
   * [OpenHPC Ansible Role (StackHPC)](https://github.com/stackhpc/ansible-role-openhpc)
+* Intel recipes:
+  * [OpenHPC 2.0 on CentOS 8 and Omni-Path fabric](https://software.intel.com/content/www/us/en/develop/download/openhpc-installation-guide-for-centos.html)
 
 ##### External Tools:
 * [Cross Platform Provisioning Assembly for Warewulf (Fujitsu)](https://github.com/NaohiroTamura/cross-sms-aarch64.sh)
