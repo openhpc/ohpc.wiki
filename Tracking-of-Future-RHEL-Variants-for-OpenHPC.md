@@ -7,8 +7,8 @@ RHEL compatible alternatives:
 * [CentOS Stream](https://www.centos.org/centos-stream/)
 
 Other considerations:
-* File Systems
+* File systems support
   * Lustre
   * BeeGFS
-* Interconnects:
+* Interconnects support:
   * OFED/MOFED
