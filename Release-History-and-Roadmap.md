@@ -4,8 +4,8 @@ The table below highlights expected future releases that are currently on the ne
 
 | Release | Target Release Date | Expectations
 | :----:  | :----: | :---- |
-| 1.3.10  | Q4 2020|  |
-| 2.1     | Q1 2021|  | 
+| 1.3.10  | Q1 2021|  |
+| 2.1     | Q1 2021|  | Target CentOS8.3
 
 #### Previous Releases
 A history of previous OpenHPC releases is highlighted below. Clicking on the version string will take you to the `Release Notes` for more detailed information on the changes in a particular release.
