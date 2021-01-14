@@ -100,3 +100,4 @@ Are you using elements of OpenHPC and would you like to see your site/organizati
 **<sub> 11/17/2020 </sub>** | **<sub> University of Latvia </sub>** | **<sub> Academic </sub>** | **<sub> Europe </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 9 </sub>** |
 **<sub> 12/9/2020 </sub>** | **<sub> Bentley University </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 15 </sub>** |
 **<sub> 1/9/2021 </sub>** | **<sub> University of Washington </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 570 </sub>** |
+**<sub> 1/14/2021 </sub>** | **<sub> Université du Québec à Montréal </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 7 </sub>** |
