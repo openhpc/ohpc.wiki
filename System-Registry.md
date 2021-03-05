@@ -102,3 +102,4 @@ Are you using elements of OpenHPC and would you like to see your site/organizati
 **<sub> 1/9/2021 </sub>** | **<sub> University of Washington </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 570 </sub>** |
 **<sub> 1/14/2021 </sub>** | **<sub> Université du Québec à Montréal </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 7 </sub>** |
 **<sub> 2/2/2021 </sub>** | **<sub> Woo Lab, University of Ottawa </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 150 </sub>** |
+**<sub> 2/28/2021 </sub>** | **<sub> SimuComp </sub>** | **<sub> Industry </sub>** | **<sub> Europe </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 64 </sub>** |
