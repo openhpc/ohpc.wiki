@@ -61,7 +61,6 @@ Are you using elements of OpenHPC and would you like to see your site/organizati
 **<sub> 12/16/2018 </sub>** | **<sub> Taiwania 2 / 	National Center for High Performance Computing </sub>** | **<sub> Government </sub>** | **<sub> Asia </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 252 </sub>** |
 **<sub> 1/8/2019 </sub>** | **<sub> IST@VISTEC </sub>** | **<sub> Academic </sub>** | **<sub> Asia </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 5 </sub>** |
 **<sub> 1/30/2019 </sub>** | **<sub> University of Nambia HPC Centre </sub>** | **<sub> Academic </sub>** | **<sub> Africa </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 48 </sub>** |
-**<sub> 3/7/2019 </sub>** | **<sub> College of Charleston </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 14 </sub>** |
 **<sub> 3/15/2019 </sub>** | **<sub> University of Kentucky </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 400 </sub>** |
 **<sub> 3/20/2019 </sub>** | **<sub> Universidade de São Paulo </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 140 </sub>** |
 **<sub> 5/8/2019 </sub>** | **<sub> Intel Labs </sub>** | **<sub> Academic Research </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 128 </sub>** |
