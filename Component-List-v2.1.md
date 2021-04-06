@@ -48,8 +48,7 @@ This page summarizes the packaged components available in the OpenHPC repository
 ### MPI Runtime/Transport Families:
 - **`Intel MPI Compatibility Package`** https://github.com/openhpc/ohpc
 - **`libfabric`** http://www.github.com/ofiwg/libfabric
-- **`mpich-ofi`** http://www.mpich.org
-- **`mpich-ucx`** http://www.mpich.org
+- **`mpich`** http://www.mpich.org
 - **`mvapich2`** http://mvapich.cse.ohio-state.edu
 - **`openmpi4`** http://www.open-mpi.org
 - **`ucx`** http://www.openucx.org
