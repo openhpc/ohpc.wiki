@@ -108,3 +108,4 @@ Are you using elements of OpenHPC and would you like to see your site/organizati
 **<sub> 3/31/2021 </sub>** | **<sub> Nogales Lab/ UC Berkeley </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 7 </sub>** |
 **<sub> 4/12/2021 </sub>** | **<sub> Escuela Politécnica Nacional - MODEMAT </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 40 </sub>** |
 **<sub> 4/14/2021 </sub>** | **<sub> Arm Limited </sub>** | **<sub> Industry </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 20 </sub>** |
+**<sub> 4/14/2021 </sub>** | **<sub> Universidade Federal de Santa Catarina </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 23 </sub>** |
