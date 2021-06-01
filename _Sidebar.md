@@ -6,7 +6,7 @@
 
 [CentOS Changes* (new)](https://github.com/openhpc/ohpc/wiki/Tracking-of-Future-RHEL-Variants)
 
-[Component List](https://github.com/openhpc/ohpc/wiki/Component-List-v2.2)
+[Component List](https://github.com/openhpc/ohpc/wiki/Component-List-v2.x)
 
 [Component Suggestions](https://github.com/openhpc/ohpc/wiki/Component-Suggestions)
 
