@@ -5,13 +5,14 @@ The table below highlights expected future releases that are currently on the ne
 | Release | Target Release Date | Expectations
 | :----:  | :----: | :---- |
 | 1.3.10  | Q3 2021|  |
-| 2.3     | TBD| Target CentOS replacement |
+| 2.4     | Q4 2021| Target CentOS replacement |
 
 #### Previous Releases
 A history of previous OpenHPC releases is highlighted below. Clicking on the version string will take you to the `Release Notes` for more detailed information on the changes in a particular release.
 
 | Release | Date |
 | :----: | :--- |
+| [2.3](https://github.com/openhpc/ohpc/releases/tag/v2.3.GA) | June 25, 2021 | 
 | [2.2](https://github.com/openhpc/ohpc/releases/tag/v2.2.GA) | June 01, 2021 | 
 | [2.1](https://github.com/openhpc/ohpc/releases/tag/v2.1.GA) | April 07, 2021 | 
 | [2.0](https://github.com/openhpc/ohpc/releases/tag/v2.0.GA) | October 06, 2020 |
