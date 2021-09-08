@@ -4,7 +4,7 @@ The table below highlights expected future releases that are currently on the ne
 
 | Release | Target Release Date | Expectations
 | :----:  | :----: | :---- |
-| 1.3.10  | Q4 2021|  |
+| 1.3.10  | Q4 2021|  | Final release of 1.3 series |
 | 2.4     | Q4 2021| Target CentOS replacement |
 
 #### Previous Releases
