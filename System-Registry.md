@@ -112,3 +112,9 @@ Are you using elements of OpenHPC and would you like to see your site/organizati
 **<sub> 6/1/2021 </sub>** | **<sub> Instituto de Física / Universidade Federal do Rio de Janeiro </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> Oracle Linux 8 </sub>** | **<sub> 4 </sub>** |
 **<sub> 6/11/2021 </sub>** | **<sub> Medical Research Council The Gambia </sub>** | **<sub> Academic </sub>** | **<sub> Africa </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 25 </sub>** |
 **<sub> 6/25/2021 </sub>** | **<sub> Centre for Advanced 2D Materials, National University of Singapore </sub>** | **<sub> Academic </sub>** | **<sub> Asia </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 100 </sub>** |
+**<sub> 6/28/2021 </sub>** | **<sub> yaochi </sub>** | **<sub> Industry </sub>** | **<sub> Asia </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 3 </sub>** |
+**<sub> 7/21/2021 </sub>** | **<sub> Montana Technological University </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 26 </sub>** |
+**<sub> 8/1/2021 </sub>** | **<sub> zambales  </sub>** | **<sub> Government </sub>** | **<sub> Asia </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 14 </sub>** |
+**<sub> 8/25/2021 </sub>** | **<sub> National Renewable Energy Laboratory </sub>** | **<sub> Government </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL, Rocky </sub>** | **<sub> 500 </sub>** |
+**<sub> 9/1/2021 </sub>** | **<sub> Instituto de Física de Buenos Aires FCEN-UBA </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 30 </sub>** |
+**<sub> 9/14/2021 </sub>** | **<sub> Hobbyist </sub>** | **<sub> Hobbyist </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 4 </sub>** |
