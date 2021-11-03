@@ -118,3 +118,4 @@ Are you using elements of OpenHPC and would you like to see your site/organizati
 **<sub> 8/25/2021 </sub>** | **<sub> National Renewable Energy Laboratory </sub>** | **<sub> Government </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL, Rocky </sub>** | **<sub> 500 </sub>** |
 **<sub> 9/1/2021 </sub>** | **<sub> Instituto de Física de Buenos Aires FCEN-UBA </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 30 </sub>** |
 **<sub> 9/14/2021 </sub>** | **<sub> Hobbyist </sub>** | **<sub> Hobbyist </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 4 </sub>** |
+**<sub> 11/2/2021 </sub>** | **<sub> Bartron Medical Imaging </sub>** | **<sub> Industry </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 300 </sub>** |
