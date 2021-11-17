@@ -11,7 +11,6 @@ This page houses papers/presentations related to OpenHPC.
 ### Presentations
 * [SC 2021](https://sc21.supercomputing.org/presentation/?id=bof119&sess=sess366) [11/17/2021]
   * OpenHPC Birds of a Feather Session - [\[slides\]](https://github.com/openhpc/ohpc/files/7557447/ohpc-sc21-bof.pdf)
-
 * [ISC 2021](https://app.swapcard.com/widget/event/isc-high-performance-2021-digital/planning/UGxhbm5pbmdfNDQ0Njg0) [06/28/2021]
   * OpenHPC Birds of a Feather Session - [\[slides\]](https://github.com/openhpc/ohpc/files/6733785/2021-ISC-BoF.pdf)
 * [SC19 Birds of a Feather](https://sc19.supercomputing.org/session/?sess=sess414) [11/20/19]
