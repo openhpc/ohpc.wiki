@@ -120,3 +120,4 @@ Are you using elements of OpenHPC and would you like to see your site/organizati
 **<sub> 9/14/2021 </sub>** | **<sub> Hobbyist </sub>** | **<sub> Hobbyist </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 4 </sub>** |
 **<sub> 11/2/2021 </sub>** | **<sub> Bartron Medical Imaging </sub>** | **<sub> Industry </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 300 </sub>** |
 **<sub> 11/11/2021 </sub>** | **<sub> Medea University </sub>** | **<sub> Academic </sub>** | **<sub> Africa </sub>** | **<sub> CentOS/RHEL, Rocky Linux </sub>** | **<sub> 32 </sub>** |
+**<sub> 11/21/2021 </sub>** | **<sub> PYSOFT </sub>** | **<sub> Academic </sub>** | **<sub> Africa </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 32 </sub>** |
