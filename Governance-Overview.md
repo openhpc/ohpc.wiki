@@ -31,7 +31,7 @@ _Current members of the 2021-2022 OpenHPC TSC are as follows_:
 * Caetano Melone (Stanford)
 * Christopher Simmons (UT Dallas)
 * Derek Simmel (Pittsburgh Supercomputing Center)
-* Jason Wells (Bentley University)
+* Jason Wells (Harvard)
 
 ##### Upstream Component Development Representatives
 * Michael Karo (Altair)
