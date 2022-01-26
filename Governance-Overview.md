@@ -25,6 +25,7 @@ _Current members of the 2021-2022 OpenHPC TSC are as follows_:
 * Jeremy Siadal (Intel)
 * Caeser Stoica (Lenovo)
 * Nirmala Sundararajan (Dell)
+* Karl W. Schulz (UT Austin)
 
 ##### End-User/Site Representatives
 * Eric Coulter (Indiana University)
@@ -39,8 +40,8 @@ _Current members of the 2021-2022 OpenHPC TSC are as follows_:
 ##### Testing Coordinator(s)
 * Karl W. Schulz (UT Austin)
 
-##### Project Leader
-* Karl W. Schulz (UT Austin)
+##### Interim Project Leader
+* Christopher Simmons (UT Dallas)
 
 Previous membership lists:
 * [2020 to 2021](Technical-Steering-Committee-2020-to-2021)
