@@ -13,6 +13,7 @@ The roster of roles and individuals granted voting rights for the OpenHPC TSC ca
 
 ##### 2022
 
+* Jan. 26, 2022 Meeting [PDF](https://github.com/openhpc/ohpc/wiki/files/OpenHPC-TSC-Board-20220126.pdf)
 * Jan. 12, 2022 Meeting [PDF](https://github.com/openhpc/ohpc/wiki/files/OpenHPC-TSC-Board-20220112.pdf)
 
 ##### 2021
