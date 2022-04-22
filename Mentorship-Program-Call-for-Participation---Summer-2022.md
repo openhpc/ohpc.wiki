@@ -19,7 +19,7 @@ OpenHPC is currently accepting applications for a new mentorship program that ai
 ### Program Details:
 
 
-*   Schedule: June 13, 2022 - August 18, 2022
+*   Schedule: June 13, 2022 - August 19, 2022
 *   Eligibility: undergraduate or graduate student enrolled at an accredited academic institution
 *   Welcome Statement: We encourage applicants of all genders, gender identity or expression, sexual orientation, races, ethnicities and cultural groups, national origins, disabilities, and ages to apply. 
 *   Stipend: $4000 (USD) payable in two installments. The first installment of $2000 will be made in October 2020.  The second installment will be made near the end of the program in December 2020 and both payments are contingent on making successful project progress as determined by project mentors. Participants are expected to  complete a final presentation highlighting project results to TSC mentors at the end of the program.
