@@ -22,12 +22,12 @@ OpenHPC is currently accepting applications for a new mentorship program that ai
 *   Schedule: June 13, 2022 - August 19, 2022
 *   Eligibility: undergraduate or graduate student enrolled at an accredited academic institution
 *   Welcome Statement: We encourage applicants of all genders, gender identity or expression, sexual orientation, races, ethnicities and cultural groups, national origins, disabilities, and ages to apply. 
-*   Stipend: $4000 (USD) payable in two installments. The first installment of $2000 will be made in October 2020.  The second installment will be made near the end of the program in December 2020 and both payments are contingent on making successful project progress as determined by project mentors. Participants are expected to  complete a final presentation highlighting project results to TSC mentors at the end of the program.
+*   Stipend: Information on the stipend amount is available on the [LFX Mentee Stipend](https://docs.linuxfoundation.org/lfx/mentorship/mentee-stipends) page. Payments are contingent on making successful project progress as determined by project mentors. Participants are expected to  complete a final presentation highlighting project results to TSC mentors at the end of the program.
 *   Level of effort: selected mentees are expected to meet with OpenHPC mentors remotely on a weekly basis and contribute at least 10 hours per week on average 
 *   Submission elements: interested applicants are invited to submit the following in support of their application:
     *   recent resume or CV
     *   1-page personal statement highlighting your background, Linux experience, interest in the OpenHPC community, and desired project(s). You are free to choose from the project ideas outlined above or to propose alternatives.
     *   a copy of official University transcript that includes major and current GPA
-*   <span style="text-decoration:underline;">Application Deadline</span>: **September 07, 2020**
-* Apply at: [Linux Foundation Mentorship Program](https://mentorship.lfx.linuxfoundation.org/project/7a0a21ed-feb9-4dd4-b315-04ee20c0f4a4)
+*   <span style="text-decoration:underline;">Application Deadline</span>: **May 27, 2022**
+* Apply at: [Linux Foundation Mentorship Program](https://mentorship.lfx.linuxfoundation.org/project/a721e8b8-5999-45a7-920a-279eaca3983d)
 * Direct questions to: mentorship@openhpc.community
