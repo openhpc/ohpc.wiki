@@ -19,7 +19,7 @@ OpenHPC is currently accepting applications for a new mentorship program that ai
 ### Program Details:
 
 
-*   Schedule: June 13, 2022 - August 19, 2022
+*   Schedule: June 20, 2022 - August 19, 2022
 *   Eligibility: undergraduate or graduate student enrolled at an accredited academic institution
 *   Welcome Statement: We encourage applicants of all genders, gender identity or expression, sexual orientation, races, ethnicities and cultural groups, national origins, disabilities, and ages to apply. 
 *   Stipend: Information on the stipend amount is available on the [LFX Mentee Stipend](https://docs.linuxfoundation.org/lfx/mentorship/mentee-stipends) page. Payments are contingent on making successful project progress as determined by project mentors. Participants are expected to  complete a final presentation highlighting project results to TSC mentors at the end of the program.
