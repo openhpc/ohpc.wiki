@@ -28,6 +28,6 @@ OpenHPC is currently accepting applications for a new mentorship program that ai
     *   recent resume or CV
     *   1-page personal statement highlighting your background, Linux experience, interest in the OpenHPC community, and desired project(s). You are free to choose from the project ideas outlined above or to propose alternatives.
     *   a copy of official University transcript that includes major and current GPA
-*   <span style="text-decoration:underline;">Application Deadline</span>: **Jun 03, 2022**
+*   <span style="text-decoration:underline;">Application Deadline</span>: **Jun 10, 2022**
 * Apply at: [Linux Foundation Mentorship Program](https://mentorship.lfx.linuxfoundation.org/project/a721e8b8-5999-45a7-920a-279eaca3983d)
 * Direct questions to: mentorship@openhpc.community
