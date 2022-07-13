@@ -38,7 +38,7 @@ _Current members of the 2021-2022 OpenHPC TSC are as follows_:
 * Michael Karo (Altair)
 
 ##### Testing Coordinator(s)
-* Karl W. Schulz (UT Austin)
+* Karl W. Schulz (AMD)
 
 ##### Interim Project Leader
 * Christopher Simmons (UT Dallas)
