@@ -9,6 +9,8 @@ This page houses papers/presentations related to OpenHPC.
 
 ***
 ### Presentations
+* [PEARC 2022 BoF](https://pearc.acm.org/pearc22/) [7/13/2022]
+  * OpenHPC Birds of a Feather Session - [\[slides\]](https://github.com/openhpc/ohpc/files/9199858/ohpc-pearc22-bof.pdf)
 * [ISC 2022](https://app.swapcard.com/widget/event/isc-high-performance-2022/planning/UGxhbm5pbmdfODYxMTc3) [05/30/2022]
   * OpenHPC Birds of a Feather Session - [\[slides\]](https://github.com/openhpc/ohpc/wiki/files/presentations/ohpc-isc22-bof.pdf)
 * [SC 2021](https://sc21.supercomputing.org/presentation/?id=bof119&sess=sess366) [11/17/2021]
