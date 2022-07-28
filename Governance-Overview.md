@@ -12,24 +12,21 @@ The TSC includes a variety of roles intended to help organize the work effort an
 ![TSC Overview](https://github.com/openhpc/ohpc/blob/master/misc/images/openhpc-tsc-overview.png)
 
 ***
-_Current members of the 2021-2022 OpenHPC TSC are as follows_:
+_Current members of the 2022-2023 OpenHPC TSC are as follows_:
 
 ##### Maintainers
 * Reese	Baird (SpaceX)
-* David	Brayford (LRZ)
+* David	Brayford (Intel)
 * Chris	Downing	(Amazon Web Services)
-* Richard Henwood (Arm)
-* Amarpal Kapoor (Intel)
-* Cyrus	Proctor	(Speqtral Quantum Technologies)
+* Brent Gordo (Arm)
 * Adrian Reber (Red Hat)
 * Jeremy Siadal (Intel)
 * Caeser Stoica (Lenovo)
-* Nirmala Sundararajan (Dell)
-* Karl W. Schulz (UT Austin)
+* Karl W. Schulz (AMD)
 
 ##### End-User/Site Representatives
-* Eric Coulter (Indiana University)
-* Caetano Melone (Stanford)
+* Eric Coulter (GaTech)
+* Alfred Egger (University of Salzburg)
 * Christopher Simmons (UT Dallas)
 * Derek Simmel (Pittsburgh Supercomputing Center)
 * Jason Wells (Harvard)
@@ -40,10 +37,11 @@ _Current members of the 2021-2022 OpenHPC TSC are as follows_:
 ##### Testing Coordinator(s)
 * Karl W. Schulz (AMD)
 
-##### Interim Project Leader
+##### Project Leader
 * Christopher Simmons (UT Dallas)
 
 Previous membership lists:
+* [2021 to 2022](Technical-Steering-Committee-2021-to-2022)
 * [2020 to 2021](Technical-Steering-Committee-2020-to-2021)
 * [2019 to 2020](Technical-Steering-Committee-2019-to-2020)
 * [2018 to 2019](Technical-Steering-Committee-2018-to-2019)
