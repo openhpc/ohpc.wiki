@@ -25,7 +25,7 @@ _Current members of the 2022-2023 OpenHPC TSC are as follows_:
 * Karl W. Schulz (AMD)
 
 ##### End-User/Site Representatives
-* Eric Coulter (GaTech)
+* Eric Coulter (Georgia Institute of Technology)
 * Alfred Egger (University of Salzburg)
 * Christopher Simmons (UT Dallas)
 * Derek Simmel (Pittsburgh Supercomputing Center)
