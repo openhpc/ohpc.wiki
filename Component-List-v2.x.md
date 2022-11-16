@@ -16,6 +16,7 @@ This page summarizes the packaged components available in the OpenHPC repository
 
 ### Compiler Families:
 - **`gnu9-compilers`** http://gcc.gnu.org
+- **`gnu12-compilers`** http://gcc.gnu.org
 - **`Intel Compiler Compatibility Package`** https://github.com/openhpc/ohpc
 - **`Arm Compiler for Linux Compatability Package`** https://github.com/openhpc/ohpc
 
