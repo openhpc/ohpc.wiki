@@ -5,7 +5,7 @@ The table below highlights expected future releases that are currently on the ne
 | Release | Target Release Date | Expectations
 | :----:  | :----: | :---- |
 | 1.3.10  | TBD | Final release of 1.3 series |
-| 2.7.    | TBD |  |
+| 2.7   | TBD |  |
 
 #### Previous Releases
 A history of previous OpenHPC releases is highlighted below. Clicking on the version string will take you to the `Release Notes` for more detailed information on the changes in a particular release.
