@@ -9,6 +9,8 @@ This page houses papers/presentations related to OpenHPC.
 
 ***
 ### Presentations
+* [HPC China 2023] [09/23/2023]
+  * OpenHPC Birds of a Feather Session - [\[slides\]](https://github.com/openhpc/ohpc/wiki/files/presentations/ohpc-hpc_china23-bof.pdf)
 * [PEARC 2023](https://pearc.acm.org) [07/25/2023]
   * OpenHPC Birds of a Feather Session - [\[slides\]](https://github.com/openhpc/ohpc/wiki/files/presentations/ohpc-pearc23-bof.pdf)
 * [ISC 2023](https://www.isc-hpc.com) [05/22/2023]
