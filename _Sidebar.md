@@ -2,7 +2,8 @@
 
 #### Major Version Series:
 * [1.3.X](https://github.com/openhpc/ohpc/wiki/1.3.X)
-* [[2.X]]
+* [2.X](https://github.com/openhpc/ohpc/wiki/2.X)
+* [[3.X]]
 
 [CentOS Changes* (new)](https://github.com/openhpc/ohpc/wiki/Tracking-of-Future-RHEL-Variants)
 
