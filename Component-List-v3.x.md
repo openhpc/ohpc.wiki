@@ -49,8 +49,6 @@ This page summarizes the packaged components available in the OpenHPC repository
 - **`pnetcdf`** http://cucis.ece.northwestern.edu/projects/PnetCDF
 - **`sionlib`** https://apps.fz-juelich.de/jsc/sionlib/docu/index.html
 
-### Lustre packages:
-
 ### MPI Runtime/Transport Families:
 - **`intel-psxe-mpi-devel`** https://github.com/openhpc/ohpc
 - **`Intel MPI Compatibility Package`** https://github.com/openhpc/ohpc
