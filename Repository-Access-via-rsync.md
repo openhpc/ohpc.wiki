@@ -12,3 +12,9 @@ The following command will download all of the binary RPMs and repo metadata fro
 ```
 rsync -avzHKL --exclude src --exclude repocache --delay-updates rsync://repos.openhpc.community/OpenHPC/2/ 2
 ```
+
+#### 3.x branch example
+The following command will download all of the binary RPMs and repo metadata from OHPC v3.0, as well as subsequent updates in that release series:
+```
+rsync -avzHKL --exclude src --exclude repocache --delay-updates rsync://repos.openhpc.community/OpenHPC/3/ 3
+```
