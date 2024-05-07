@@ -27,7 +27,7 @@ From this point on the staging repositories will contain the latest packages for
 Once all tests using the staging area are successful the files can be move to the production area:
 
 ```shell
-cp -al update.2.8 /repos/OpenHPC/2/
+cp -al --reflink=always update.2.8 /repos/OpenHPC/2/
 cd /repos/OpenHPC/2/
 ln -snf update.2.8 updates
 ```
