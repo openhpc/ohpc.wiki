@@ -1,6 +1,10 @@
-## Are you at ISC24?
+# Are you at ISC24?
 
-### OpenHPC BoF
+## OpenHPC Booth
+
+Please find us on the exhibition floor at booth #A02. Let us know if you have any questions about the project or let us know if you have any suggestions how to improve OpenHPC. As always we have stickers and Legos.
+
+## OpenHPC BoF
 
 Please join the [OpenHPC Community BoF](https://app.swapcard.com/event/isc-high-performance-2024/planning/UGxhbm5pbmdfMTgyNjgwMQ==) for all the latest details about OpenHPC. Also join if you have any questions about the project or any suggestions how to improve OpenHPC.
 
