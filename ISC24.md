@@ -17,4 +17,4 @@ OpenHPC is a Linux Foundation collaborative project currently comprised of [+30 
 Our latest release is OHPC 3.x branch targeting support for three new major OS distribution versions, EL 9, openSUSE Leap 15.5 and openEuler 22.03. This release provides a number of component updates compiled with the GNU compilers version 13.2 and this is the first release of OHPC that uses the clang-based backend for the Intel OneAPI compilers for distributed software instead of the classic compilers. This release also reintroduces support for PMIX with OpenMPI on SLURM-based systems.
 
 [Release Notes for v3.1](https://github.com/openhpc/ohpc/releases/tag/v3.1.GA)
-
+[Release Notes for v2.8](https://github.com/openhpc/ohpc/releases/tag/v2.8.GA)
