@@ -5,7 +5,7 @@
 Please join the [OpenHPC Community BoF](https://app.swapcard.com/event/isc-high-performance-2024/planning/UGxhbm5pbmdfMTgyNjgwMQ==) for all the latest details about OpenHPC. Also join if you have any questions about the project or any suggestions how to improve OpenHPC.
 
 ## New to OpenHPC?
-OpenHPC is a Linux Foundation collaborative project currently comprised of +30 member organizations with representation from:
+OpenHPC is a Linux Foundation collaborative project currently comprised of [+30 member organizations](https://openhpc.community/about-us/participants-2/) with representation from:
 * Academia
 * Research labs
 * Industry
