@@ -46,6 +46,7 @@ _Current members of the 2023-2024 OpenHPC TSC are as follows_:
 * Christopher S. Simmons (MGHPCC)
 
 Previous membership lists:
+* [2023 to 2024](Technical-Steering-Committee-2023-to-2024)
 * [2022 to 2023](Technical-Steering-Committee-2022-to-2023)
 * [2021 to 2022](Technical-Steering-Committee-2021-to-2022)
 * [2020 to 2021](Technical-Steering-Committee-2020-to-2021)
