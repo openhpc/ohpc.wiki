@@ -12,7 +12,7 @@ The TSC includes a variety of roles intended to help organize the work effort an
 ![TSC Overview](https://github.com/openhpc/ohpc/blob/master/misc/images/openhpc-tsc-overview.png)
 
 ***
-_Current members of the 2023-2024 OpenHPC TSC are as follows_:
+_Current members of the 2024-2025 OpenHPC TSC are as follows_:
 
 ##### Maintainers
 
@@ -20,30 +20,25 @@ _Current members of the 2023-2024 OpenHPC TSC are as follows_:
 * David	Brayford (HPE)
 * Martin Grigorov (Huawei)
 * Adrian Reber (Red Hat)
-* Phil Regier (SUSE)
-* Karl W. Schulz (AMD)
 * Jeremy Siadal (Intel)
-* Christopher S. Simmons (MGHPCC)
-* Caeser Stoica (Lenovo)
+* Christopher S. Simmons (Cambridge Computing)
+* Chris Downing (Amazon Web Services)
 
 ##### End-User/Site Representatives
-* Alfred Egger (University of Salzburg)
-* Sol Jerome (UMass Amherst)
 * Forrest Ling (easyHPC)
 * Derek Simmel (Pittsburgh Supercomputing Center)
 * Jason Wells (Harvard)
+* Caeser Stoica (Lenovo)
 
 ##### Upstream Component Development Representatives
 * Michael Karo (Altair)
 
 ##### Testing Coordinator(s)
 * Karl W. Schulz (AMD)
-
-##### Technical Lead
 * Adrian Reber (Red Hat)
 
 ##### Project Lead
-* Christopher S. Simmons (MGHPCC)
+* Adrian Reber (Red Hat)
 
 Previous membership lists:
 * [2023 to 2024](Technical-Steering-Committee-2023-to-2024)
