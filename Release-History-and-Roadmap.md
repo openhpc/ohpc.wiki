@@ -4,15 +4,15 @@ The table below highlights expected future releases that are currently on the ne
 
 | Release | Target Release Date | Expectations
 | :----:  | :----: | :---- |
-| 1.3.10  | TBD | Final release of 1.3 series |
 | 2.9   | TBD |  |
-| 3.1   | TBD |  |
+| 3.2   | TBD |  |
 
 #### Previous Releases
 A history of previous OpenHPC releases is highlighted below. Clicking on the version string will take you to the `Release Notes` for more detailed information on the changes in a particular release.
 
 | Release | Date |
 | :----: | :--- |
+| [3.1](https://github.com/openhpc/ohpc/releases/tag/v3.1.GA) | May 07, 2024 |
 | [3.0.1](https://github.com/openhpc/ohpc/releases/tag/v3.0.1.GA) | October 18, 2023 |  
 | [3.0](https://github.com/openhpc/ohpc/releases/tag/v3.0.GA) | October 02, 2023 |
 | [2.8](https://github.com/openhpc/ohpc/releases/tag/v2.8.GA) | April 25, 2024 | 
