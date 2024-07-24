@@ -1,7 +1,3 @@
-
-[2024-07-24-tsc.pdf](https://github.com/user-attachments/files/16364616/2024-07-24-tsc.pdf)
-
-
 ***
 The Technical Steering Committee (TSC) for OpenHPC meets **biweekly on Wednesdays at 8am Pacific.** To stay up-to-date, subscribe to the TSC [mailing list](https://lists.openhpc.community/g/tsc). 
 
