@@ -61,15 +61,12 @@ Are you using elements of OpenHPC and would you like to see your site/organizati
 **<sub> 2018/12/07 </sub>** | **<sub> Centre for Development of Advanced Computing  </sub>** | **<sub> Government </sub>** | **<sub> Asia </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 40 </sub>** |
 **<sub> 2018/12/07 </sub>** | **<sub> Centre for Development of Advanced Computing  </sub>** | **<sub> Government </sub>** | **<sub> Asia </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 40 </sub>** |
 **<sub> 2018/12/17 </sub>** | **<sub> Taiwania 2 / 	National Center for High Performance Computing </sub>** | **<sub> Government </sub>** | **<sub> Asia </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 252 </sub>** |
-**<sub> 2018/12/22 </sub>** | **<sub> rosdiablatiff </sub>** | **<sub> Myaccount.google.com </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL;SLES;Program system </sub>** | **<sub> World </sub>** |
-**<sub> 2018/12/22 </sub>** | **<sub> rosdiablatiff </sub>** | **<sub> Myaccount.google.com </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL;SLES;Program system </sub>** | **<sub> World </sub>** |
 **<sub> 2019/01/08 </sub>** | **<sub> IST@VISTEC </sub>** | **<sub> Academic </sub>** | **<sub> Asia </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 5 </sub>** |
 **<sub> 2019/01/31 </sub>** | **<sub> University of Nambia HPC Centre </sub>** | **<sub> Academic </sub>** | **<sub> Africa </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 48 </sub>** |
 **<sub> 2019/03/07 </sub>** | **<sub> Department of Biochemistry, Abdul Wali Khan University Mardan </sub>** | **<sub> Academic </sub>** | **<sub> Asia </sub>** | **<sub> Ubuntu, Suse </sub>** | **<sub> 1 </sub>** |
 **<sub> 2019/03/07 </sub>** | **<sub> CofC </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 14 </sub>** |
 **<sub> 2019/03/15 </sub>** | **<sub> University of Kentucky </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 400 </sub>** |
 **<sub> 2019/03/20 </sub>** | **<sub> Universidade de São Paulo </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 2560 </sub>** |
-**<sub> 2019/04/17 </sub>** | **<sub> zenghaochen </sub>** | **<sub>  </sub>** | **<sub> Asia </sub>** | **<sub> Debian </sub>** | **<sub> 1 </sub>** |
 **<sub> 2019/04/17 </sub>** | **<sub> zenghaochen </sub>** | **<sub>  </sub>** | **<sub> Asia </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 1 </sub>** |
 **<sub> 2019/05/08 </sub>** | **<sub> Intel Labs </sub>** | **<sub> Academic Research </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 128 </sub>** |
 **<sub> 2019/05/09 </sub>** | **<sub> UT Dallas </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 1200 </sub>** |
