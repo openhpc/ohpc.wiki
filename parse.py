@@ -25,7 +25,7 @@ with open('registry.csv') as csvDataFile:
 ##        print('   <td>',row[5],'</td>')
 ##        print('   <td>',row[6],'</td>')
 ##        print('</tr>')
-        print(bd,row[0],ed,'|',bd,row[1],ed,'|',bd,row[2],ed,'|',bd,row[4],ed,'|',bd,row[5],ed,'|',bd,row[6],ed,'|')
+        print(bd,row[0].split(' ')[0],ed,'|',bd,row[1],ed,'|',bd,row[2],ed,'|',bd,row[4],ed,'|',bd,row[5],ed,'|',bd,row[6],ed,'|')
 
 
         
