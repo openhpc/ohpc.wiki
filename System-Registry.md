@@ -122,7 +122,6 @@ Are you using elements of OpenHPC and would you like to see your site/organizati
 **<sub> 2021/04/12 </sub>** | **<sub> Escuela Politécnica Nacional - MODEMAT </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 40 </sub>** |
 **<sub> 2021/04/14 </sub>** | **<sub> Arm Limited </sub>** | **<sub> Industry </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 20 </sub>** |
 **<sub> 2021/04/14 </sub>** | **<sub> Universidade Federal de Santa Catarina </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 23 </sub>** |
-**<sub> 2021/05/09 </sub>** | **<sub> dejnihruyy78239785y982375 u4389842 </sub>** | **<sub> Government </sub>** | **<sub> Asia </sub>** | **<sub> CentOS/RHEL;SLES </sub>** | **<sub> 27873478238721787127921 </sub>** |
 **<sub> 2021/06/02 </sub>** | **<sub> Instituto de Física / Universidade Federal do Rio de Janeiro </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> Oracle Linux 8 </sub>** | **<sub> 4 </sub>** |
 **<sub> 2021/06/11 </sub>** | **<sub> Medical Research Council The Gambia </sub>** | **<sub> Academic </sub>** | **<sub> Africa </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 25 </sub>** |
 **<sub> 2021/06/26 </sub>** | **<sub> Centre for Advanced 2D Materials, National University of Singapore </sub>** | **<sub> Academic </sub>** | **<sub> Asia </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 100 </sub>** |
