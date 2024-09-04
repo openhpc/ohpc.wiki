@@ -16,7 +16,7 @@ _Current members of the 2024-2025 OpenHPC TSC are as follows_:
 
 ##### Maintainers
 
-* Reese	Baird (SpaceX)
+* Reese	Baird (Guardant Health)
 * David	Brayford (HPE)
 * Martin Grigorov (Huawei)
 * Adrian Reber (Red Hat)
