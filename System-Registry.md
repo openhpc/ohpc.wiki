@@ -8,9 +8,9 @@ Are you using elements of OpenHPC and would you like to see your site/organizati
 | ---:  | --- | :---: | :---: | :---: | :---: |
 **<sub> 2016/12/24 </sub>** | **<sub> ALOFT TECHNOLOGIES </sub>** | **<sub> IT </sub>** | **<sub> Asia </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 10 </sub>** |
 **<sub> 2017/01/25 </sub>** | **<sub> MIT/Koch Institute </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 4-8 </sub>** |
-**<sub> 2017/01/28 </sub>** | **<sub> National Center for Supercomputing Applications/Blue Waters </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> SLES </sub>** | **<sub> 27,648 </sub>** |
+**<sub> 2017/01/27 </sub>** | **<sub> National Center for Supercomputing Applications/Blue Waters </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> SLES </sub>** | **<sub> 27,648 </sub>** |
 **<sub> 2017/02/13 </sub>** | **<sub> Institute for Theoretical Physics UAM-CSIC </sub>** | **<sub> Academic </sub>** | **<sub> Europe </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 85 </sub>** |
-**<sub> 2017/02/17 </sub>** | **<sub> University of California, San Diego  -  Kutas Cognitive Electrophysiology Lab </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 5 </sub>** |
+**<sub> 2017/02/16 </sub>** | **<sub> University of California, San Diego  -  Kutas Cognitive Electrophysiology Lab </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 5 </sub>** |
 **<sub> 2017/03/17 </sub>** | **<sub> Lamar University </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 10 </sub>** |
 **<sub> 2017/03/18 </sub>** | **<sub> Fluids Mechanics Laboratory of Federal University of Uberlândia - MFLAB / UFU </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 37 </sub>** |
 **<sub> 2017/03/24 </sub>** | **<sub> Sprinx Systems, a.s. </sub>** | **<sub> Academic </sub>** | **<sub> Europe </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 30 </sub>** |
@@ -23,7 +23,7 @@ Are you using elements of OpenHPC and would you like to see your site/organizati
 **<sub> 2017/06/23 </sub>** | **<sub> CPY-CUHK </sub>** | **<sub> Academic </sub>** | **<sub> Asia </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 50 </sub>** |
 **<sub> 2017/08/01 </sub>** | **<sub> Gwangju Institute of Science and Technology </sub>** | **<sub> Academic </sub>** | **<sub> Asia </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 15 </sub>** |
 **<sub> 2017/08/08 </sub>** | **<sub> The University of Southern Mississippi School of Computing </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 22 </sub>** |
-**<sub> 2017/09/08 </sub>** | **<sub> Pittsburgh Supercomputing Center </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 7 </sub>** |
+**<sub> 2017/09/07 </sub>** | **<sub> Pittsburgh Supercomputing Center </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 7 </sub>** |
 **<sub> 2017/09/20 </sub>** | **<sub> HPC UMC1 </sub>** | **<sub> Academic </sub>** | **<sub> Africa </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 32 </sub>** |
 **<sub> 2017/11/23 </sub>** | **<sub> DESY </sub>** | **<sub> Academic </sub>** | **<sub> Europe </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 64 </sub>** |
 **<sub> 2017/12/07 </sub>** | **<sub> Texas Advanced Computing Center </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 10 </sub>** |
@@ -69,7 +69,7 @@ Are you using elements of OpenHPC and would you like to see your site/organizati
 **<sub> 2019/03/20 </sub>** | **<sub> Universidade de São Paulo </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 2560 </sub>** |
 **<sub> 2019/04/17 </sub>** | **<sub> zenghaochen </sub>** | **<sub>  </sub>** | **<sub> Asia </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 1 </sub>** |
 **<sub> 2019/05/08 </sub>** | **<sub> Intel Labs </sub>** | **<sub> Academic Research </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 128 </sub>** |
-**<sub> 2019/05/09 </sub>** | **<sub> UT Dallas </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 1200 </sub>** |
+**<sub> 2019/05/08 </sub>** | **<sub> UT Dallas </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 1200 </sub>** |
 **<sub> 2019/06/01 </sub>** | **<sub> diekagamesfamily </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 16 </sub>** |
 **<sub> 2019/06/01 </sub>** | **<sub> diekagamesfamily </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 16 </sub>** |
 **<sub> 2019/06/01 </sub>** | **<sub> Azerbaijan State Oil and Industrial University </sub>** | **<sub> Academic </sub>** | **<sub> Asia </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 10 </sub>** |
@@ -99,16 +99,16 @@ Are you using elements of OpenHPC and would you like to see your site/organizati
 **<sub> 2020/04/09 </sub>** | **<sub> Shanghai LANEver AI Machine Co., Ltd. </sub>** | **<sub>  </sub>** | **<sub> Asia </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 64 </sub>** |
 **<sub> 2020/05/13 </sub>** | **<sub> Private Aerospace Concern </sub>** | **<sub> Industry </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 4 </sub>** |
 **<sub> 2020/06/06 </sub>** | **<sub> Stanford High Performance Computing Center </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 1100 </sub>** |
-**<sub> 2020/06/10 </sub>** | **<sub> University of Arizona </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 200 </sub>** |
+**<sub> 2020/06/09 </sub>** | **<sub> University of Arizona </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 200 </sub>** |
 **<sub> 2020/06/22 </sub>** | **<sub> University of Namibia </sub>** | **<sub> Academic </sub>** | **<sub> Africa </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 88 </sub>** |
-**<sub> 2020/09/08 </sub>** | **<sub> Boston Children's Hospital </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 30 </sub>** |
+**<sub> 2020/09/07 </sub>** | **<sub> Boston Children's Hospital </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 30 </sub>** |
 **<sub> 2020/09/21 </sub>** | **<sub> UT Arlington </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 48 </sub>** |
 **<sub> 2020/10/06 </sub>** | **<sub> University of Siegen </sub>** | **<sub> Academic </sub>** | **<sub> Europe </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 450 </sub>** |
 **<sub> 2020/10/14 </sub>** | **<sub> University of Arizona </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 381 </sub>** |
 **<sub> 2020/10/27 </sub>** | **<sub> RICEST-Phlvnzdh </sub>** | **<sub> Academic </sub>** | **<sub> Asia </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 5 </sub>** |
-**<sub> 2020/11/18 </sub>** | **<sub> University of Latvia </sub>** | **<sub> Academic </sub>** | **<sub> Europe </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 9 </sub>** |
+**<sub> 2020/11/17 </sub>** | **<sub> University of Latvia </sub>** | **<sub> Academic </sub>** | **<sub> Europe </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 9 </sub>** |
 **<sub> 2020/12/09 </sub>** | **<sub> Bentley University </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 15 </sub>** |
-**<sub> 2021/01/10 </sub>** | **<sub> University of Washington </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 570 </sub>** |
+**<sub> 2021/01/09 </sub>** | **<sub> University of Washington </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 570 </sub>** |
 **<sub> 2021/01/14 </sub>** | **<sub> Université du Québec à Montréal </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 7 </sub>** |
 **<sub> 2021/02/02 </sub>** | **<sub> Woo Lab, University of Ottawa </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 150 </sub>** |
 **<sub> 2021/02/28 </sub>** | **<sub> SimuComp </sub>** | **<sub> Industry </sub>** | **<sub> Europe </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 64 </sub>** |
@@ -136,7 +136,7 @@ Are you using elements of OpenHPC and would you like to see your site/organizati
 **<sub> 2022/02/18 </sub>** | **<sub> Dell </sub>** | **<sub> Industry </sub>** | **<sub> Asia </sub>** | **<sub> CentOS/RHEL;SLES </sub>** | **<sub> 10 </sub>** |
 **<sub> 2022/03/29 </sub>** | **<sub> Institute of Modern Physics, Lanzhou, China </sub>** | **<sub> Academic </sub>** | **<sub> Asia </sub>** | **<sub> red hat enterprise linux 8 </sub>** | **<sub> 3 nodes </sub>** |
 **<sub> 2022/05/05 </sub>** | **<sub> The University of Akron </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> Rocky </sub>** | **<sub> 50 </sub>** |
-**<sub> 2022/06/04 </sub>** | **<sub> Coastal Imaging Lab, Oregon State University </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 4 </sub>** |
+**<sub> 2022/06/03 </sub>** | **<sub> Coastal Imaging Lab, Oregon State University </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 4 </sub>** |
 **<sub> 2022/06/09 </sub>** | **<sub> Metolina </sub>** | **<sub>  </sub>** | **<sub> Europe </sub>** | **<sub> CentOS/RHEL;SLES </sub>** | **<sub>  </sub>** |
 **<sub> 2022/06/17 </sub>** | **<sub> Planetary Science Institute </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 12 </sub>** |
 **<sub> 2022/08/23 </sub>** | **<sub> Ohio / The University of Akron </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> Rocky </sub>** | **<sub> 47 </sub>** |
@@ -146,7 +146,7 @@ Are you using elements of OpenHPC and would you like to see your site/organizati
 **<sub> 2023/02/25 </sub>** | **<sub> IIT Palakkad </sub>** | **<sub> Academic </sub>** | **<sub> Asia </sub>** | **<sub> Rocky Linux </sub>** | **<sub> 4 </sub>** |
 **<sub> 2023/03/20 </sub>** | **<sub> Max Planck Institute for Biochemistry </sub>** | **<sub> Academic </sub>** | **<sub> Europe </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 50 </sub>** |
 **<sub> 2023/03/25 </sub>** | **<sub> mfis </sub>** | **<sub> Academic </sub>** | **<sub> Asia </sub>** | **<sub> windows </sub>** | **<sub> 100 </sub>** |
-**<sub> 2023/06/02 </sub>** | **<sub> Universidad de Oriente, Cuba </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> Rocky Linux 8.6 </sub>** | **<sub> 13 </sub>** |
+**<sub> 2023/06/01 </sub>** | **<sub> Universidad de Oriente, Cuba </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> Rocky Linux 8.6 </sub>** | **<sub> 13 </sub>** |
 **<sub> 2023/06/13 </sub>** | **<sub> Dordt University </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> Rocky 8.7 </sub>** | **<sub> 19 </sub>** |
 **<sub> 2023/06/15 </sub>** | **<sub> LCAR </sub>** | **<sub> Academic </sub>** | **<sub> Europe </sub>** | **<sub> AlmaLinux 8 </sub>** | **<sub> 21 </sub>** |
 **<sub> 2023/08/08 </sub>** | **<sub> Malawi Research and Education Network </sub>** | **<sub> Academic </sub>** | **<sub> Africa </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 40 </sub>** |
@@ -160,3 +160,6 @@ Are you using elements of OpenHPC and would you like to see your site/organizati
 **<sub> 2024/05/08 </sub>** | **<sub> Virginia Tech SCAPE Lab </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> SLES </sub>** | **<sub> 26 </sub>** |
 **<sub> 2024/05/20 </sub>** | **<sub> Cognizant </sub>** | **<sub> Industry </sub>** | **<sub> Europe </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 2048 </sub>** |
 **<sub> 2024/07/22 </sub>** | **<sub> Vassar College </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> CentOS/RHEL </sub>** | **<sub> 10 </sub>** |
+**<sub> 2024/09/03 </sub>** | **<sub> Hong Kong university of science and technology </sub>** | **<sub>  </sub>** | **<sub>  </sub>** | **<sub> AlmaLinux </sub>** | **<sub>  </sub>** |
+**<sub> 2024/09/14 </sub>** | **<sub> Universidade Federal de Santa Catarina </sub>** | **<sub> Academic </sub>** | **<sub> Americas </sub>** | **<sub> Rocky Linux </sub>** | **<sub> 27 </sub>** |
+**<sub> 2024/10/18 </sub>** | **<sub> phenikaa-uni </sub>** | **<sub> Academic </sub>** | **<sub> Asia </sub>** | **<sub> AlmaLinux </sub>** | **<sub> 10 </sub>** |
