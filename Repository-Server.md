@@ -33,3 +33,8 @@ ln -snf update.2.8 updates
 ```
 
 The last `ln` command points the `updates` repository to the latest release and from this point all clients which have the `updates` repository enabled will have access to all updates from the latest release.
+
+To create the distribution tarballs run the following script:
+```shell
+$ ~/bin/mk_dist.sh -v 2.8
+```
