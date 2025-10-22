@@ -3,6 +3,7 @@
 #### Major Version Series:
 * [[2.X]]
 * [[3.X]]
+* [[4.X]]
 
 [Component List](https://github.com/openhpc/ohpc/wiki/Component-List-v3.x)
 
