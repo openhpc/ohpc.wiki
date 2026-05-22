@@ -1,12 +1,12 @@
-# Are you at ISC24?
+# Are you at ISC26?
 
 ## OpenHPC Booth
 
-Please find us on the exhibition floor at booth #A02. Let us know if you have any questions about the project or let us know if you have any suggestions how to improve OpenHPC. As always we have stickers and Legos.
+Please find us on the exhibition floor at booth #H40. Let us know if you have any questions about the project or let us know if you have any suggestions how to improve OpenHPC. As always we have stickers and Legos.
 
 ## OpenHPC BoF
 
-Please join the [OpenHPC Community BoF](https://app.swapcard.com/event/isc-high-performance-2024/planning/UGxhbm5pbmdfMTgyNjgwMQ==) for all the latest details about OpenHPC. Also join if you have any questions about the project or any suggestions how to improve OpenHPC.
+Please join the [OpenHPC and the Future of Open Source HPC Provisioning Featuring Warewulf, and OpenCHAMI](https://isc.app.swapcard.com/event/isc-high-performance-2026/planning/UGxhbm5pbmdfNDQwOTI5MQ==) for all the latest details about OpenHPC and Open Source HPC Provisioning. Also join if you have any questions about the project or any suggestions how to improve OpenHPC.
 
 ## New to OpenHPC?
 OpenHPC is a Linux Foundation collaborative project currently comprised of [+30 member organizations](https://openhpc.community/about-us/participants-2/) with representation from:
@@ -18,8 +18,7 @@ OpenHPC is a Linux Foundation collaborative project currently comprised of [+30 
 
 [OpenHPC Mission and Vision](https://openhpc.community/about-us/vision/)
 
-Our latest releases is 3.1 on the OHPC 3.x branch targeting support for three new major OS distribution versions, EL 9, openSUSE Leap 15.5 and openEuler 22.03. This release provides a number of component updates compiled with the GNU compilers version 13.2 and this is the first release of OHPC that uses the clang-based backend for the Intel OneAPI compilers for distributed software instead of the classic compilers. This release also reintroduces support for PMIX with OpenMPI on SLURM-based systems. We also provide updates for the 2.x branch targeting EL 8 and openSUSE Leap 15.3.
+Our latest releases is 4.1 on the OHPC 4.x branch targeting support for EL 10 and openEuler 24.03. This release provides a number of component updates compiled with the GNU compilers version 15. We also provide updates for the 3.x branch targeting EL 9, openEuler 22.03 and openSUSE Leap 15.5.
 
-* [Release Notes for v3.1](https://github.com/openhpc/ohpc/releases/tag/v3.1.GA) (07 May 2024)
-* [Release Notes for v2.8](https://github.com/openhpc/ohpc/releases/tag/v2.8.GA) (25 April 2024)
-
+* [Release Notes for v4.1](https://github.com/openhpc/ohpc/releases/tag/v4.1.GA) (25 April 2026)
+* [Release Notes for v3.5](https://github.com/openhpc/ohpc/releases/tag/v3.5.GA) (?? June 2026)
