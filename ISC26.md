@@ -21,4 +21,4 @@
   **3.x branch** targets EL 9, openEuler 22.03, and openSUSE Leap 15.5.                                                                                                                                                                       
                                                                                                                                                                                                                                               
   - [v4.1 Release Notes](https://github.com/openhpc/ohpc/releases/tag/v4.1.GA) (25 April 2026)                                                                                                                                                
-  - [v3.5 Release Notes](https://github.com/openhpc/ohpc/releases/tag/v3.5.GA) (?? June 2026)
+  - [v3.5 Release Notes](https://github.com/openhpc/ohpc/releases/tag/v3.5.GA) (08 June 2026)
