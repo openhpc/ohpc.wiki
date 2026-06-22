@@ -18,7 +18,9 @@
   ## Latest Releases                                                                                                                                                                                                                          
                                                                                                                                                                                                                                               
   **4.x branch** targets EL 10 and openEuler 24.03 with GNU 15 compilers.                                                                                                                                                                     
-  **3.x branch** targets EL 9, openEuler 22.03, and openSUSE Leap 15.5.                                                                                                                                                                       
+  **3.x branch** targets EL 9, openEuler 22.03, and openSUSE Leap 15.5.
+  **2.x branch** targets EL 8 and openSUSE Leap 15.3.                                                                                                                                                                           
                                                                                                                                                                                                                                               
   - [v4.1 Release Notes](https://github.com/openhpc/ohpc/releases/tag/v4.1.GA) (25 April 2026)                                                                                                                                                
   - [v3.5 Release Notes](https://github.com/openhpc/ohpc/releases/tag/v3.5.GA) (08 June 2026)
+  - [v2.10 Release Notes](https://github.com/openhpc/ohpc/releases/tag/v2.10.GA) (22 June 2026)
