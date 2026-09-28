@@ -12,26 +12,20 @@ The TSC includes a variety of roles intended to help organize the work effort an
 ![TSC Overview](https://github.com/openhpc/ohpc/blob/master/misc/images/openhpc-tsc-overview.png)
 
 ***
-_Current members of the 2024-2025 OpenHPC TSC are as follows_:
+_Current members of the 2026-2027 OpenHPC TSC are as follows_:
 
 ##### Maintainers
 
-* Reese	Baird (The Aerospace Corporation)
+* Reese	Baird (Radiant Nuclear)
 * David	Brayford (HPE)
-* Martin Grigorov (Huawei)
-* Adrian Reber (Red Hat)
-* Jeremy Siadal (Intel)
+* Adrian Reber (Amutable)
+* Richard Dahringer (Intel)
 * Christopher S. Simmons (Cambridge Computing)
-* Chris Downing (Amazon Web Services)
+* Timothy Middlekoop (Internet2)
 
 ##### End-User/Site Representatives
-* Forrest Ling (easyHPC)
 * Derek Simmel (Pittsburgh Supercomputing Center)
-* Jason Wells (Harvard)
-* Caeser Stoica (Lenovo)
-
-##### Upstream Component Development Representatives
-* Michael Karo (Altair)
+* Mike Renfro (Tennessee Tech)
 
 ##### Testing Coordinator(s)
 * Karl W. Schulz (AMD)
@@ -54,4 +48,4 @@ Previous membership lists:
 
 Linux Foundation Support
 
-* Neal Caidin (OpenHPC Program Manager)
+* Chris Clark (OpenHPC Program Manager)
