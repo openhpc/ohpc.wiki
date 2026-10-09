@@ -14,27 +14,23 @@ The TSC includes a variety of roles intended to help organize the work effort an
 ***
 _Current members of the 2026-2027 OpenHPC TSC are as follows_:
 
-##### Maintainers
+##### Members
 
-* Reese	Baird (Radiant Nuclear)
-* David	Brayford (HPE)
-* Adrian Reber (Amutable)
+* Reese Baird (Radiant Nuclear)
+* David Brayford (HPE)
 * Richard Dahringer (Intel)
-* Christopher S. Simmons (Cambridge Computing)
-* Timothy Middlekoop (Internet2)
-
-##### End-User/Site Representatives
-* Derek Simmel (Pittsburgh Supercomputing Center)
+* Timothy Middelkoop (Internet2)
+* Adrian Reber (Amutable)
 * Mike Renfro (Tennessee Tech)
-
-##### Testing Coordinator(s)
-* Karl W. Schulz (AMD)
-* Adrian Reber (Red Hat)
+* Derek Simmel (Pittsburgh Supercomputing Center)
+* Christopher S. Simmons (Cambridge Computing)
 
 ##### Project Lead
-* Adrian Reber (Red Hat)
+* Adrian Reber (Amutable)
 
 Previous membership lists:
+* [2025 to 2026](Technical-Steering-Committee-2025-to-2026)
+* [2024 to 2025](Technical-Steering-Committee-2024-to-2025)
 * [2023 to 2024](Technical-Steering-Committee-2023-to-2024)
 * [2022 to 2023](Technical-Steering-Committee-2022-to-2023)
 * [2021 to 2022](Technical-Steering-Committee-2021-to-2022)
