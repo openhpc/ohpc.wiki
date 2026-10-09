@@ -9,7 +9,35 @@ The roster of roles and individuals granted voting rights for the OpenHPC TSC ca
 
 ***
 
+##### 2026
+* Sep  30, 2026 Meeting [PDF](https://github.com/openhpc/ohpc/wiki/files/2026-09-30-tsc.pdf)
+* Sep  16, 2026 Meeting [PDF](https://github.com/openhpc/ohpc/wiki/files/2026-09-16-tsc.pdf)
+* Jul  22, 2026 Meeting [PDF](https://github.com/openhpc/ohpc/wiki/files/2026-07-22-tsc.pdf)
+* Jul  08, 2026 Meeting [PDF](https://github.com/openhpc/ohpc/wiki/files/2026-07-08-tsc.pdf)
+* Jun  10, 2026 Meeting [PDF](https://github.com/openhpc/ohpc/wiki/files/2026-06-10-tsc.pdf)
+* Apr  29, 2026 Meeting [PDF](https://github.com/openhpc/ohpc/wiki/files/2026-04-29-tsc.pdf)
+* Apr  15, 2026 Meeting [PDF](https://github.com/openhpc/ohpc/wiki/files/2026-04-15-tsc.pdf)
+* Mar  18, 2026 Meeting [PDF](https://github.com/openhpc/ohpc/wiki/files/2026-03-18-tsc.pdf)
+* Mar  04, 2026 Meeting [PDF](https://github.com/openhpc/ohpc/wiki/files/2026-03-04-tsc.pdf)
+* Feb  04, 2026 Meeting [PDF](https://github.com/openhpc/ohpc/wiki/files/2026-02-04-tsc.pdf)
+* Jan  07, 2026 Meeting [PDF](https://github.com/openhpc/ohpc/wiki/files/2026-01-07-tsc.pdf)
+
+##### 2025
+* Oct  29, 2025 Meeting [PDF](https://github.com/openhpc/ohpc/wiki/files/2025-10-29-tsc.pdf)
+* Oct  15, 2025 Meeting [PDF](https://github.com/openhpc/ohpc/wiki/files/2025-10-15-tsc.pdf)
+* Oct  01, 2025 Meeting [PDF](https://github.com/openhpc/ohpc/wiki/files/2025-10-01-tsc.pdf)
+* Sep  17, 2025 Meeting [PDF](https://github.com/openhpc/ohpc/wiki/files/2025-09-17-tsc.pdf)
+* Aug  06, 2025 Meeting [PDF](https://github.com/openhpc/ohpc/wiki/files/2025-08-06-tsc.pdf)
+* Jul  09, 2025 Meeting [PDF](https://github.com/openhpc/ohpc/wiki/files/2025-07-09-tsc.pdf)
+* Jun  25, 2025 Meeting [PDF](https://github.com/openhpc/ohpc/wiki/files/2025-06-25-tsc.pdf)
+* May  14, 2025 Meeting [PDF](https://github.com/openhpc/ohpc/wiki/files/2025-05-14-tsc.pdf)
+* Apr  30, 2025 Meeting [PDF](https://github.com/openhpc/ohpc/wiki/files/2025-04-30-tsc.pdf)
+* Mar  19, 2025 Meeting [PDF](https://github.com/openhpc/ohpc/wiki/files/2025-03-19-tsc.pdf)
+* Feb  05, 2025 Meeting [PDF](https://github.com/openhpc/ohpc/wiki/files/2025-02-05-tsc.pdf)
+
 ##### 2024
+* Dec  11, 2024 Meeting [PDF](https://github.com/openhpc/ohpc/wiki/files/2024-12-11-tsc.pdf)
+* Nov  13, 2024 Meeting [PDF](https://github.com/openhpc/ohpc/wiki/files/2024-11-13-tsc.pdf)
 * Oct  30, 2024 Meeting [PDF](https://github.com/openhpc/ohpc/wiki/files/2024-10-30-tsc.pdf)
 * Oct  16, 2024 Meeting [PDF](https://github.com/openhpc/ohpc/wiki/files/2024-10-16-tsc.pdf)
 * Sep  04, 2024 Meeting [PDF](https://github.com/openhpc/ohpc/wiki/files/2024-09-04-tsc.pdf)
