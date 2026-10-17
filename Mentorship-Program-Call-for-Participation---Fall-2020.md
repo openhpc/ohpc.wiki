@@ -5,7 +5,7 @@ high performance computing, scientific computing, cluster management
 
 ### Mentorship Program:
 
-OpenHPC is currently accepting applications for a new mentorship program that aims to give  students practical experience contributing to an open-source project and an opportunity to work with volunteers from the project’s [Technical Steering Committee](https://github.com/openhpc/ohpc/wiki/Governance-Overview) (TSC). This initial program will occur during the Fall of 2020 with future versions expected to occur during the summer.  Potential student **project ideas** for the Fall 2020 variant are highlighted as follows:
+OpenHPC is currently accepting applications for a new mentorship program that aims to give  students practical experience contributing to an open-source project and an opportunity to work with volunteers from the project’s [Technical Steering Committee](https://github.com/openhpc/governance/blob/main/GOVERNANCE.md) (TSC). This initial program will occur during the Fall of 2020 with future versions expected to occur during the summer.  Potential student **project ideas** for the Fall 2020 variant are highlighted as follows:
 
 
 

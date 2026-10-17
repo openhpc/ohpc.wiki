@@ -1,6 +1,6 @@
 #### Roadmap
 
-The table below highlights expected future releases that are currently on the near term OpenHPC roadmap.  Note that these are dynamic in nature and will be updated based on directions from the OpenHPC [TSC](https://github.com/openhpc/ohpc/wiki/Governance-Overview). Approximate release date(s) are provided to aid in planning, but please be aware that these dates and releases are subject to change, YMMV, etc.
+The table below highlights expected future releases that are currently on the near term OpenHPC roadmap.  Note that these are dynamic in nature and will be updated based on directions from the OpenHPC [TSC](https://github.com/openhpc/governance/blob/main/TSC.md). Approximate release date(s) are provided to aid in planning, but please be aware that these dates and releases are subject to change, YMMV, etc.
 
 | Release | Target Release Date | Expectations
 | :----:  | :----: | :---- |

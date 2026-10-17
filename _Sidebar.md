@@ -15,11 +15,11 @@
 
 [Release History and Roadmap](https://github.com/openhpc/ohpc/wiki/Release-History-and-Roadmap)
 
-[Governance Overview](https://github.com/openhpc/ohpc/wiki/Governance-Overview)
+[Governance](https://github.com/openhpc/governance/blob/main/GOVERNANCE.md)
 
 [[System Registry]]
 
-[Technical Steering Committee Meeting Notes](https://github.com/openhpc/ohpc/wiki/Technical-Steering-Committee-Meetings)
+[Technical Steering Committee](https://github.com/openhpc/governance/blob/main/TSC.md)
 
 [[Developer Resources]]
 
