@@ -17,9 +17,9 @@
 
 [Governance](https://github.com/openhpc/governance/blob/main/GOVERNANCE.md)
 
-[[System Registry]]
-
 [Technical Steering Committee](https://github.com/openhpc/governance/blob/main/TSC.md)
+
+[[System Registry]]
 
 [[Developer Resources]]
 
