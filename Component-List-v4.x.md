@@ -3,6 +3,7 @@ This page summarizes the packaged components available in the OpenHPC repository
 ### Administrative Tools:
 - **`conman`** http://dun.github.io/conman
 - **`docs`** https://github.com/openhpc/ohpc
+- **`environment-modules`** https://envmodules.io
 - **`examples`** https://github.com/openhpc/ohpc
 - **`genders`** https://github.com/chaos/genders
 - **`hpc-workspace`** https://github.com/holgerBerger/hpc-workspace
@@ -12,6 +13,7 @@ This page summarizes the packaged components available in the OpenHPC repository
 - **`lmod-defaults`** https://github.com/openhpc/ohpc
 - **`lmod`** https://github.com/TACC/Lmod
 - **`losf`** https://github.com/hpcsi/losf
+- **`modules-defaults`** https://github.com/openhpc/ohpc
 - **`mrsh`** https://github.com/chaos/mrsh
 - **`nhc`** https://github.com/mej/nhc
 - **`pdsh`** https://github.com/chaos/pdsh
@@ -20,6 +22,7 @@ This page summarizes the packaged components available in the OpenHPC repository
 
 ### Compiler Families:
 - **`gnu15-compilers`** http://gcc.gnu.org/
+- **`gnu16-compilers`** http://gcc.gnu.org/
 - **`intel-oneapi-toolkit-release`** https://github.com/openhpc/ohpc
 - **`Intel Compiler Compatibility Package`** https://github.com/openhpc/ohpc
 
@@ -28,8 +31,11 @@ This page summarizes the packaged components available in the OpenHPC repository
 - **`automake`** http://www.gnu.org/software/automake
 - **`autoconf`** http://www.gnu.org/software/autoconf
 - **`cmake`** https://cmake.org/
+- **`cuda-devel`** https://github.com/openhpc/ohpc
+- **`golang`** https://go.dev/
 - **`hwloc`** http://www.open-mpi.org/projects/hwloc
 - **`libtool`** http://www.gnu.org/software/libtool
+- **`python3-Cython`** http://www.cython.org
 - **`python3-scipy`** http://www.scipy.org/
 - **`python3-numpy`** https://github.com/numpy/numpy
 - **`python3-mpi4py`** https://github.com/mpi4py/mpi4py
@@ -38,10 +44,12 @@ This page summarizes the packaged components available in the OpenHPC repository
 
 ### IO Libraries:
 - **`adios2`** https://adios2.readthedocs.io/en/latest/index.html
+- **`cubew`** http://www.scalasca.org/
 - **`hdf5`** http://www.hdfgroup.org/HDF5
 - **`netcdf-cxx`** http://www.unidata.ucar.edu/software/netcdf
 - **`netcdf-fortran`** http://www.unidata.ucar.edu/software/netcdf
 - **`netcdf`** http://www.unidata.ucar.edu/software/netcdf
+- **`otf2`** http://score-p.org
 - **`phdf5`** http://www.hdfgroup.org/HDF5
 - **`pnetcdf`** http://cucis.ece.northwestern.edu/projects/PnetCDF
 - **`sionlib`** https://apps.fz-juelich.de/jsc/sionlib/docu/index.html
@@ -70,6 +78,7 @@ This page summarizes the packaged components available in the OpenHPC repository
 - **`mumps`** http://graal.ens-lyon.fr/MUMPS
 - **`opencoarrays`** http://www.opencoarrays.org/
 - **`petsc`** http://www.mcs.anl.gov/petsc
+- **`ptscotch`** https://gitlab.inria.fr/scotch/scotch
 - **`scotch`** http://www.labri.fr/perso/pelegrin/scotch
 - **`scalapack`** https://netlib.org/scalapack
 - **`slepc`** http://slepc.upv.es/
@@ -94,8 +103,13 @@ This page summarizes the packaged components available in the OpenHPC repository
 - **`confluent`** https://hpc.lenovo.com/users/downloads/
 - **`openchami`** https://openchami.org/
 - **`warewulf`** https://github.com/warewulf/warewulf
+- **`xcat`** https://xcat.org/
 
 ### Resource Management:
+- **`flux-core`** https://github.com/flux-framework/flux-core
+- **`flux-pmix`** https://github.com/flux-framework/flux-pmix
+- **`flux-sched`** https://github.com/flux-framework/flux-sched
+- **`flux-security`** https://github.com/flux-framework/flux-security
 - **`magpie`** https://github.com/LLNL/magpie
 - **`OpenPBS`** http://www.openpbs.org/
 - **`pmix`** https://pmix.github.io/pmix
@@ -106,8 +120,11 @@ This page summarizes the packaged components available in the OpenHPC repository
 
 ### Serial / Threaded Libraries:
 - **`R`** http://www.r-project.org/
+- **`cubelib`** http://www.scalasca.org/
+- **`gotcha`** https://github.com/llnl/gotcha
 - **`gsl`** http://www.gnu.org/software/gsl
 - **`metis`** http://glaros.dtc.umn.edu/gkhome/metis/metis/overview
+- **`opari2`** https://www.vi-hps.org/projects/score-p/
 - **`openblas`** http://www.openblas.net/
 - **`plasma`** https://icl.utk.edu/plasma/overview/index.html
 - **`superlu`** http://crd.lbl.gov/~xiaoye/SuperLU
