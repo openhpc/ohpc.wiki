@@ -14,6 +14,7 @@ A history of OpenHPC releases is highlighted below. Clicking on the version stri
 
 | Release | Date |
 | :----: | :--- |
+| [3.7](https://github.com/openhpc/ohpc/releases/tag/v3.7.GA) | December 13, 2026 |
 | [3.6](https://github.com/openhpc/ohpc/releases/tag/v3.6.GA) | September 13, 2026 |
 | [3.5](https://github.com/openhpc/ohpc/releases/tag/v3.5.GA) | June 08, 2026 |
 | [3.4](https://github.com/openhpc/ohpc/releases/tag/v3.4.GA) | November 04, 2025 |
